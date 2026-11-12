@@ -1,4 +1,2 @@
-# Purr-anormal: Grave Danger
-## Parisa Soltanian and Britta Thomas
-## CSS 385: Intro to Game Development
-Fall 2026
+#Purr-anormal: Grave Danger
+##Parisa Soltanian and Britta Thomas<br>CSS 385: Intro to Game Development<br>Fall 2026
