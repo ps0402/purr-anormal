@@ -1,2 +1,45 @@
+
 # Purr-anormal: Grave Danger
-### Parisa Soltanian and Britta Thomas <br>CSS 385: Intro to Game Development <br>Fall 2026
+
+**Parisa Soltanian & Britta Thomas**  
+CSS 385: Introduction to Game Development  
+University of Washington Bothell | Fall 2026
+
+---
+
+## About the Game
+Join cat siblings Bibi and Percy on their quest to take back their beloved hometown!
+In this puzzle platformer, work together to fight ghosts & solve puzzles to set things right.
+
+---
+
+## Play the Game
+| Platform | Access |
+| --- | --- |
+| Web | [Play on Unity Play](https://play.unity.com/en/games/a9540407-5ec6-4899-82c7-5e7eb356be18/purr-anormalwebbuildfinal) |
+| Windows | [Download Windows Build](https://drive.google.com/file/d/1WQY3E5IVNZbi0CWIMsVBgE9vVM13usd0/view?usp=drive_link) |
+| macOS | [Download macOS Build](https://drive.google.com/file/d/1CIICJNNhMfdbfvP8QOmoDbrN3pf2oVZ5/view?usp=drive_link) |
+
+### Web Build:
+1.	Go to the following link: https://play.unity.com/en/games/a9540407-5ec6-4899-82c7-5e7eb356be18/purr-anormalwebbuildfinal
+2.	Hit "Play" to begin
+
+### Windows Build:
+1.	Download the zipped file
+a.	If security error, go to Windows Security Settings
+b.	Navigate to Virus & Threat Protection
+c.	Underneath "Quick Scan" button, select "allowed threats" 
+d.	Find the file you attempted to download and bypass any errors
+e.	Try the download again
+2.	Attempt to unzip and open it
+3.	Find application "Purr-anormal Grave Danger"
+4.	Double click and run the above application
+
+### macOS Build:
+1.	Download the zipped file
+2.	Attempt to open it
+3.	Go to the Settings application
+4.	Navigate to Privacy & Security
+5.	Scroll down to find the request to open Purr-anormal Grave Danger
+6.	Click Open Anyway
+The macOS build is compatible with both Intel and Apple Silicon devices.
