@@ -1,0 +1,5319 @@
+fileFormatVersion: 2
+guid: 4abc6fde8dab201488080e52e8c5187f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1034969265071607599
+    second: flame-wisp-orange_64px_top-down_outline_glow_0
+  - first:
+      213: 3913390948619049961
+    second: flame-wisp-orange_64px_top-down_outline_glow_1
+  - first:
+      213: -6012608194600767685
+    second: flame-wisp-orange_64px_top-down_outline_glow_2
+  - first:
+      213: -7824128866893631904
+    second: flame-wisp-orange_64px_top-down_outline_glow_3
+  - first:
+      213: -1487627271397356764
+    second: flame-wisp-orange_64px_top-down_outline_glow_4
+  - first:
+      213: 3215428267009259198
+    second: flame-wisp-orange_64px_top-down_outline_glow_5
+  - first:
+      213: -362808311052258213
+    second: flame-wisp-orange_64px_top-down_outline_glow_6
+  - first:
+      213: -3012109888005296400
+    second: flame-wisp-orange_64px_top-down_outline_glow_7
+  - first:
+      213: -1488422853968254955
+    second: flame-wisp-orange_64px_top-down_outline_glow_8
+  - first:
+      213: -174871193624830584
+    second: flame-wisp-orange_64px_top-down_outline_glow_9
+  - first:
+      213: 469596699608146319
+    second: flame-wisp-orange_64px_top-down_outline_glow_10
+  - first:
+      213: 3239239804760163777
+    second: flame-wisp-orange_64px_top-down_outline_glow_11
+  - first:
+      213: 7670957269202119935
+    second: flame-wisp-orange_64px_top-down_outline_glow_12
+  - first:
+      213: 1799962091272608676
+    second: flame-wisp-orange_64px_top-down_outline_glow_13
+  - first:
+      213: -364644192816737121
+    second: flame-wisp-orange_64px_top-down_outline_glow_14
+  - first:
+      213: -8461198325498892857
+    second: flame-wisp-orange_64px_top-down_outline_glow_15
+  - first:
+      213: 4039847583903344468
+    second: flame-wisp-orange_64px_top-down_outline_glow_16
+  - first:
+      213: 8383274957068924458
+    second: flame-wisp-orange_64px_top-down_outline_glow_17
+  - first:
+      213: 1395905335813238936
+    second: flame-wisp-orange_64px_top-down_outline_glow_18
+  - first:
+      213: 8804883041389434063
+    second: flame-wisp-orange_64px_top-down_outline_glow_19
+  - first:
+      213: 282972061210863921
+    second: flame-wisp-orange_64px_top-down_outline_glow_20
+  - first:
+      213: -2111378499770394742
+    second: flame-wisp-orange_64px_top-down_outline_glow_21
+  - first:
+      213: -8330369936563530914
+    second: flame-wisp-orange_64px_top-down_outline_glow_22
+  - first:
+      213: -6185573004984858035
+    second: flame-wisp-orange_64px_top-down_outline_glow_23
+  - first:
+      213: 2145055119276037152
+    second: flame-wisp-orange_64px_top-down_outline_glow_24
+  - first:
+      213: -5197662027060308331
+    second: flame-wisp-orange_64px_top-down_outline_glow_25
+  - first:
+      213: 5456993121697931397
+    second: flame-wisp-orange_64px_top-down_outline_glow_26
+  - first:
+      213: 8806268973646580561
+    second: flame-wisp-orange_64px_top-down_outline_glow_27
+  - first:
+      213: 3333942648892434817
+    second: flame-wisp-orange_64px_top-down_outline_glow_28
+  - first:
+      213: 6827521763299727615
+    second: flame-wisp-orange_64px_top-down_outline_glow_29
+  - first:
+      213: -4864085815265085193
+    second: flame-wisp-orange_64px_top-down_outline_glow_30
+  - first:
+      213: 6591255788916139837
+    second: flame-wisp-orange_64px_top-down_outline_glow_31
+  - first:
+      213: 9222600792756019569
+    second: flame-wisp-orange_64px_top-down_outline_glow_32
+  - first:
+      213: -560191432222226126
+    second: flame-wisp-orange_64px_top-down_outline_glow_33
+  - first:
+      213: 5316682078303329419
+    second: flame-wisp-orange_64px_top-down_outline_glow_34
+  - first:
+      213: 3276620190395349577
+    second: flame-wisp-orange_64px_top-down_outline_glow_35
+  - first:
+      213: -3275450859467736578
+    second: flame-wisp-orange_64px_top-down_outline_glow_36
+  - first:
+      213: 6074613535435888992
+    second: flame-wisp-orange_64px_top-down_outline_glow_37
+  - first:
+      213: -7380716156346604491
+    second: flame-wisp-orange_64px_top-down_outline_glow_38
+  - first:
+      213: -4596200521114026153
+    second: flame-wisp-orange_64px_top-down_outline_glow_39
+  - first:
+      213: -149915841432163089
+    second: flame-wisp-orange_64px_top-down_outline_glow_40
+  - first:
+      213: 7008445435223891234
+    second: flame-wisp-orange_64px_top-down_outline_glow_41
+  - first:
+      213: -3858049134006402080
+    second: flame-wisp-orange_64px_top-down_outline_glow_42
+  - first:
+      213: -8472512118898457088
+    second: flame-wisp-orange_64px_top-down_outline_glow_43
+  - first:
+      213: 2787184452255497649
+    second: flame-wisp-orange_64px_top-down_outline_glow_44
+  - first:
+      213: -1142562230948400104
+    second: flame-wisp-orange_64px_top-down_outline_glow_45
+  - first:
+      213: -6890538930544807684
+    second: flame-wisp-orange_64px_top-down_outline_glow_46
+  - first:
+      213: -6724006502379843277
+    second: flame-wisp-orange_64px_top-down_outline_glow_47
+  - first:
+      213: -7460998473537770812
+    second: flame-wisp-orange_64px_top-down_outline_glow_48
+  - first:
+      213: -6409537762453815428
+    second: flame-wisp-orange_64px_top-down_outline_glow_49
+  - first:
+      213: -2053204345637097719
+    second: flame-wisp-orange_64px_top-down_outline_glow_50
+  - first:
+      213: -6679021974577303767
+    second: flame-wisp-orange_64px_top-down_outline_glow_51
+  - first:
+      213: 3165389244459727869
+    second: flame-wisp-orange_64px_top-down_outline_glow_52
+  - first:
+      213: 7596027502412391226
+    second: flame-wisp-orange_64px_top-down_outline_glow_53
+  - first:
+      213: 8283789958249718909
+    second: flame-wisp-orange_64px_top-down_outline_glow_54
+  - first:
+      213: 1077010609327393861
+    second: flame-wisp-orange_64px_top-down_outline_glow_55
+  - first:
+      213: -2220756170953574716
+    second: flame-wisp-orange_64px_top-down_outline_glow_56
+  - first:
+      213: 9040617761104032650
+    second: flame-wisp-orange_64px_top-down_outline_glow_57
+  - first:
+      213: -5347358434329041604
+    second: flame-wisp-orange_64px_top-down_outline_glow_58
+  - first:
+      213: 611798893799561103
+    second: flame-wisp-orange_64px_top-down_outline_glow_59
+  - first:
+      213: 2301990161141566779
+    second: flame-wisp-orange_64px_top-down_outline_glow_60
+  - first:
+      213: 4433095741263689293
+    second: flame-wisp-orange_64px_top-down_outline_glow_61
+  - first:
+      213: 7886465164008129621
+    second: flame-wisp-orange_64px_top-down_outline_glow_62
+  - first:
+      213: -3705611844798524265
+    second: flame-wisp-orange_64px_top-down_outline_glow_63
+  - first:
+      213: -931633880064166993
+    second: flame-wisp-orange_64px_top-down_outline_glow_64
+  - first:
+      213: 3559873204174132707
+    second: flame-wisp-orange_64px_top-down_outline_glow_65
+  - first:
+      213: 9222893644948156332
+    second: flame-wisp-orange_64px_top-down_outline_glow_66
+  - first:
+      213: 3954312006806875077
+    second: flame-wisp-orange_64px_top-down_outline_glow_67
+  - first:
+      213: -1561742933139801819
+    second: flame-wisp-orange_64px_top-down_outline_glow_68
+  - first:
+      213: -6648000134708638412
+    second: flame-wisp-orange_64px_top-down_outline_glow_69
+  - first:
+      213: -4010201069917907045
+    second: flame-wisp-orange_64px_top-down_outline_glow_70
+  - first:
+      213: 4979539913648094861
+    second: flame-wisp-orange_64px_top-down_outline_glow_71
+  - first:
+      213: -5397093710051155695
+    second: flame-wisp-orange_64px_top-down_outline_glow_72
+  - first:
+      213: 4323129657652806885
+    second: flame-wisp-orange_64px_top-down_outline_glow_73
+  - first:
+      213: 7878622485266793405
+    second: flame-wisp-orange_64px_top-down_outline_glow_74
+  - first:
+      213: -6380685929839790900
+    second: flame-wisp-orange_64px_top-down_outline_glow_75
+  - first:
+      213: -1711253329012546307
+    second: flame-wisp-orange_64px_top-down_outline_glow_76
+  - first:
+      213: -294429900891609357
+    second: flame-wisp-orange_64px_top-down_outline_glow_77
+  - first:
+      213: 3629265792783019025
+    second: flame-wisp-orange_64px_top-down_outline_glow_78
+  - first:
+      213: -2705818537633601797
+    second: flame-wisp-orange_64px_top-down_outline_glow_79
+  - first:
+      213: -5567859793254846588
+    second: flame-wisp-orange_64px_top-down_outline_glow_80
+  - first:
+      213: 455279198205661514
+    second: flame-wisp-orange_64px_top-down_outline_glow_81
+  - first:
+      213: 300287442938230409
+    second: flame-wisp-orange_64px_top-down_outline_glow_82
+  - first:
+      213: 9158246858915970591
+    second: flame-wisp-orange_64px_top-down_outline_glow_83
+  - first:
+      213: -8351976297176464678
+    second: flame-wisp-orange_64px_top-down_outline_glow_84
+  - first:
+      213: 4991140837840176830
+    second: flame-wisp-orange_64px_top-down_outline_glow_85
+  - first:
+      213: 8233567634057841741
+    second: flame-wisp-orange_64px_top-down_outline_glow_86
+  - first:
+      213: -7561464383055020684
+    second: flame-wisp-orange_64px_top-down_outline_glow_87
+  - first:
+      213: 2700828265837456978
+    second: flame-wisp-orange_64px_top-down_outline_glow_88
+  - first:
+      213: 926524913223140405
+    second: flame-wisp-orange_64px_top-down_outline_glow_89
+  - first:
+      213: -4018912777976855729
+    second: flame-wisp-orange_64px_top-down_outline_glow_90
+  - first:
+      213: 5994566248463701471
+    second: flame-wisp-orange_64px_top-down_outline_glow_91
+  - first:
+      213: -5036915348091079092
+    second: flame-wisp-orange_64px_top-down_outline_glow_92
+  - first:
+      213: 2287795531801725638
+    second: flame-wisp-orange_64px_top-down_outline_glow_93
+  - first:
+      213: 8902919778851668904
+    second: flame-wisp-orange_64px_top-down_outline_glow_94
+  - first:
+      213: 7157670034895765390
+    second: flame-wisp-orange_64px_top-down_outline_glow_95
+  - first:
+      213: 8146337511620040719
+    second: flame-wisp-orange_64px_top-down_outline_glow_96
+  - first:
+      213: 5962351464067897489
+    second: flame-wisp-orange_64px_top-down_outline_glow_97
+  - first:
+      213: -2702660169059210818
+    second: flame-wisp-orange_64px_top-down_outline_glow_98
+  - first:
+      213: -9110916651458617831
+    second: flame-wisp-orange_64px_top-down_outline_glow_99
+  - first:
+      213: 843031334389415552
+    second: flame-wisp-orange_64px_top-down_outline_glow_100
+  - first:
+      213: 3477527094131831420
+    second: flame-wisp-orange_64px_top-down_outline_glow_101
+  - first:
+      213: -6135867594778289256
+    second: flame-wisp-orange_64px_top-down_outline_glow_102
+  - first:
+      213: -3379626023012509417
+    second: flame-wisp-orange_64px_top-down_outline_glow_103
+  - first:
+      213: 1783241655703214369
+    second: flame-wisp-orange_64px_top-down_outline_glow_104
+  - first:
+      213: 4700253722546809695
+    second: flame-wisp-orange_64px_top-down_outline_glow_105
+  - first:
+      213: -2511301064812943236
+    second: flame-wisp-orange_64px_top-down_outline_glow_106
+  - first:
+      213: 413914138000394333
+    second: flame-wisp-orange_64px_top-down_outline_glow_107
+  - first:
+      213: 5142053888215300925
+    second: flame-wisp-orange_64px_top-down_outline_glow_108
+  - first:
+      213: 672117717172734619
+    second: flame-wisp-orange_64px_top-down_outline_glow_109
+  - first:
+      213: 3962803505948009172
+    second: flame-wisp-orange_64px_top-down_outline_glow_110
+  - first:
+      213: -7204822689452296110
+    second: flame-wisp-orange_64px_top-down_outline_glow_111
+  - first:
+      213: 4106907451268054964
+    second: flame-wisp-orange_64px_top-down_outline_glow_112
+  - first:
+      213: -4947846581000971017
+    second: flame-wisp-orange_64px_top-down_outline_glow_113
+  - first:
+      213: 1895232970020992858
+    second: flame-wisp-orange_64px_top-down_outline_glow_114
+  - first:
+      213: -4834637311532811734
+    second: flame-wisp-orange_64px_top-down_outline_glow_115
+  - first:
+      213: 2713219400279039375
+    second: flame-wisp-orange_64px_top-down_outline_glow_116
+  - first:
+      213: -4649150406880527976
+    second: flame-wisp-orange_64px_top-down_outline_glow_117
+  - first:
+      213: 6024953326778285428
+    second: flame-wisp-orange_64px_top-down_outline_glow_118
+  - first:
+      213: -241749159115727639
+    second: flame-wisp-orange_64px_top-down_outline_glow_119
+  - first:
+      213: 6695193966346910928
+    second: flame-wisp-orange_64px_top-down_outline_glow_120
+  - first:
+      213: -6399855431296909009
+    second: flame-wisp-orange_64px_top-down_outline_glow_121
+  - first:
+      213: 2064375566114581342
+    second: flame-wisp-orange_64px_top-down_outline_glow_122
+  - first:
+      213: -2541851724577568996
+    second: flame-wisp-orange_64px_top-down_outline_glow_123
+  - first:
+      213: 5855344352753629015
+    second: flame-wisp-orange_64px_top-down_outline_glow_124
+  - first:
+      213: 149066541917414893
+    second: flame-wisp-orange_64px_top-down_outline_glow_125
+  - first:
+      213: -4421181462166823466
+    second: flame-wisp-orange_64px_top-down_outline_glow_126
+  - first:
+      213: -1410565230225988734
+    second: flame-wisp-orange_64px_top-down_outline_glow_127
+  - first:
+      213: 8238570355657322340
+    second: flame-wisp-orange_64px_top-down_outline_glow_128
+  - first:
+      213: 6594016161824783218
+    second: flame-wisp-orange_64px_top-down_outline_glow_129
+  - first:
+      213: 3761010492804410453
+    second: flame-wisp-orange_64px_top-down_outline_glow_130
+  - first:
+      213: 6735427973781847569
+    second: flame-wisp-orange_64px_top-down_outline_glow_131
+  - first:
+      213: 5586833674070719380
+    second: flame-wisp-orange_64px_top-down_outline_glow_132
+  - first:
+      213: 2729676669735267855
+    second: flame-wisp-orange_64px_top-down_outline_glow_133
+  - first:
+      213: 5637412986430318347
+    second: flame-wisp-orange_64px_top-down_outline_glow_134
+  - first:
+      213: 6478390814575539157
+    second: flame-wisp-orange_64px_top-down_outline_glow_135
+  - first:
+      213: -1646051850609582596
+    second: flame-wisp-orange_64px_top-down_outline_glow_136
+  - first:
+      213: 5268908757166923735
+    second: flame-wisp-orange_64px_top-down_outline_glow_137
+  - first:
+      213: 7957677193735170693
+    second: flame-wisp-orange_64px_top-down_outline_glow_138
+  - first:
+      213: 1162946621132803625
+    second: flame-wisp-orange_64px_top-down_outline_glow_139
+  - first:
+      213: -2582856185641405570
+    second: flame-wisp-orange_64px_top-down_outline_glow_140
+  - first:
+      213: -5740575944211538942
+    second: flame-wisp-orange_64px_top-down_outline_glow_141
+  - first:
+      213: -555988136376081708
+    second: flame-wisp-orange_64px_top-down_outline_glow_142
+  - first:
+      213: 9148028117558701114
+    second: flame-wisp-orange_64px_top-down_outline_glow_143
+  - first:
+      213: -3861248149697453983
+    second: flame-wisp-orange_64px_top-down_outline_glow_144
+  - first:
+      213: -3015976369857413502
+    second: flame-wisp-orange_64px_top-down_outline_glow_145
+  - first:
+      213: 1652141506041755977
+    second: flame-wisp-orange_64px_top-down_outline_glow_146
+  - first:
+      213: -8783939188931000912
+    second: flame-wisp-orange_64px_top-down_outline_glow_147
+  - first:
+      213: 2336446237024667677
+    second: flame-wisp-orange_64px_top-down_outline_glow_148
+  - first:
+      213: -1476742771404570252
+    second: flame-wisp-orange_64px_top-down_outline_glow_149
+  - first:
+      213: 3361023444120214935
+    second: flame-wisp-orange_64px_top-down_outline_glow_150
+  - first:
+      213: -8359567076270256370
+    second: flame-wisp-orange_64px_top-down_outline_glow_151
+  - first:
+      213: 3344794375045988092
+    second: flame-wisp-orange_64px_top-down_outline_glow_152
+  - first:
+      213: -246222591858908754
+    second: flame-wisp-orange_64px_top-down_outline_glow_153
+  - first:
+      213: -8327793328692413420
+    second: flame-wisp-orange_64px_top-down_outline_glow_154
+  - first:
+      213: 2040097903083018918
+    second: flame-wisp-orange_64px_top-down_outline_glow_155
+  - first:
+      213: 8647530164779701074
+    second: flame-wisp-orange_64px_top-down_outline_glow_156
+  - first:
+      213: -4986862325057196194
+    second: flame-wisp-orange_64px_top-down_outline_glow_157
+  - first:
+      213: 3985371629001560195
+    second: flame-wisp-orange_64px_top-down_outline_glow_158
+  - first:
+      213: -8543579456716419275
+    second: flame-wisp-orange_64px_top-down_outline_glow_159
+  - first:
+      213: 6315383952938851093
+    second: flame-wisp-orange_64px_top-down_outline_glow_160
+  - first:
+      213: -7480664130278525597
+    second: flame-wisp-orange_64px_top-down_outline_glow_161
+  - first:
+      213: -957526780866440028
+    second: flame-wisp-orange_64px_top-down_outline_glow_162
+  - first:
+      213: 7066369341560988145
+    second: flame-wisp-orange_64px_top-down_outline_glow_163
+  - first:
+      213: -5583217034634082640
+    second: flame-wisp-orange_64px_top-down_outline_glow_164
+  - first:
+      213: 8647000634987067788
+    second: flame-wisp-orange_64px_top-down_outline_glow_165
+  - first:
+      213: -3453391458225120705
+    second: flame-wisp-orange_64px_top-down_outline_glow_166
+  - first:
+      213: 8028122956398963789
+    second: flame-wisp-orange_64px_top-down_outline_glow_167
+  - first:
+      213: 1779188349496013346
+    second: flame-wisp-orange_64px_top-down_outline_glow_168
+  - first:
+      213: 7386645085077581121
+    second: flame-wisp-orange_64px_top-down_outline_glow_169
+  - first:
+      213: 3693624614062354494
+    second: flame-wisp-orange_64px_top-down_outline_glow_170
+  - first:
+      213: -1081456060323112086
+    second: flame-wisp-orange_64px_top-down_outline_glow_171
+  - first:
+      213: -6880715479827039696
+    second: flame-wisp-orange_64px_top-down_outline_glow_172
+  - first:
+      213: -7071248761615638541
+    second: flame-wisp-orange_64px_top-down_outline_glow_173
+  - first:
+      213: 2648656522881792058
+    second: flame-wisp-orange_64px_top-down_outline_glow_174
+  - first:
+      213: -2569101437336206860
+    second: flame-wisp-orange_64px_top-down_outline_glow_175
+  - first:
+      213: 717126460652710835
+    second: flame-wisp-orange_64px_top-down_outline_glow_176
+  - first:
+      213: -8902088865428440581
+    second: flame-wisp-orange_64px_top-down_outline_glow_177
+  - first:
+      213: -2675890460010130692
+    second: flame-wisp-orange_64px_top-down_outline_glow_178
+  - first:
+      213: -8388914278991672256
+    second: flame-wisp-orange_64px_top-down_outline_glow_179
+  - first:
+      213: -5222912031306392506
+    second: flame-wisp-orange_64px_top-down_outline_glow_180
+  - first:
+      213: -1335336151206316182
+    second: flame-wisp-orange_64px_top-down_outline_glow_181
+  - first:
+      213: -4014538125013752659
+    second: flame-wisp-orange_64px_top-down_outline_glow_182
+  - first:
+      213: 5124515021519625691
+    second: flame-wisp-orange_64px_top-down_outline_glow_183
+  - first:
+      213: 3340867098166486690
+    second: flame-wisp-orange_64px_top-down_outline_glow_184
+  - first:
+      213: -1660519823946966979
+    second: flame-wisp-orange_64px_top-down_outline_glow_185
+  - first:
+      213: -6226766216394819197
+    second: flame-wisp-orange_64px_top-down_outline_glow_186
+  - first:
+      213: -6338460500928977835
+    second: flame-wisp-orange_64px_top-down_outline_glow_187
+  - first:
+      213: -6071133075486329029
+    second: flame-wisp-orange_64px_top-down_outline_glow_188
+  - first:
+      213: 7741061017862880744
+    second: flame-wisp-orange_64px_top-down_outline_glow_189
+  - first:
+      213: -6824619725275551997
+    second: flame-wisp-orange_64px_top-down_outline_glow_190
+  - first:
+      213: -2059429674907518657
+    second: flame-wisp-orange_64px_top-down_outline_glow_191
+  - first:
+      213: 1142862297943404653
+    second: flame-wisp-orange_64px_top-down_outline_glow_192
+  - first:
+      213: 953727553843341810
+    second: flame-wisp-orange_64px_top-down_outline_glow_193
+  - first:
+      213: 8518968761780488917
+    second: flame-wisp-orange_64px_top-down_outline_glow_194
+  - first:
+      213: 411853949489132999
+    second: flame-wisp-orange_64px_top-down_outline_glow_195
+  - first:
+      213: 1410518411155998883
+    second: flame-wisp-orange_64px_top-down_outline_glow_196
+  - first:
+      213: -1364305487482314224
+    second: flame-wisp-orange_64px_top-down_outline_glow_197
+  - first:
+      213: -2793585330973190609
+    second: flame-wisp-orange_64px_top-down_outline_glow_198
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 720
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2f4a062013fc5e00800000000000000
+      internalID: 1034969265071607599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_1
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 719
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ebdaaf65582f4630800000000000000
+      internalID: 3913390948619049961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_2
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 722
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3fe73304bcee8ca0800000000000000
+      internalID: -6012608194600767685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_3
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 720
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06eece3ef3c1b6390800000000000000
+      internalID: -7824128866893631904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_4
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 719
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42b4d22e0e2ea5be0800000000000000
+      internalID: -1487627271397356764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_5
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 723
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb636d709fe7f9c20800000000000000
+      internalID: 3215428267009259198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_6
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 723
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b54bb2a63cb07faf0800000000000000
+      internalID: -362808311052258213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_7
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 720
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fea0050406d236d0800000000000000
+      internalID: -3012109888005296400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_8
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 724
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51826a1ec4f085be0800000000000000
+      internalID: -1488422853968254955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_9
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 717
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88d1b8e639bb29df0800000000000000
+      internalID: -174871193624830584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_10
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 716
+        width: 28
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f81e6d3d5b7548600800000000000000
+      internalID: 469596699608146319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_11
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 716
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c50901b07714fc20800000000000000
+      internalID: 3239239804760163777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_12
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 710
+        width: 32
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffc2efd6ef6b47a60800000000000000
+      internalID: 7670957269202119935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_13
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 710
+        width: 32
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ab19734cffbaf810800000000000000
+      internalID: 1799962091272608676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_14
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 714
+        width: 30
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f94dfb1e90680faf0800000000000000
+      internalID: -364644192816737121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_15
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 719
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cd228ac3f8c39a80800000000000000
+      internalID: -8461198325498892857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_16
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 718
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 457674939fb601830800000000000000
+      internalID: 4039847583903344468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_17
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 720
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a26758e2820675470800000000000000
+      internalID: 8383274957068924458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_18
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 710
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8907831d1804f5310800000000000000
+      internalID: 1395905335813238936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_19
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 707
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc4d0e2d97a313a70800000000000000
+      internalID: 8804883041389434063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_20
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 710
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13965d527915de300800000000000000
+      internalID: 282972061210863921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_21
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 707
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a87d9c6e070e2b2e0800000000000000
+      internalID: -2111378499770394742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_22
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 714
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e53998bcda4946c80800000000000000
+      internalID: -8330369936563530914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_23
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 712
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4ac1a1ef1e682aa0800000000000000
+      internalID: -6185573004984858035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_24
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 654
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 024d4181444c4cd10800000000000000
+      internalID: 2145055119276037152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_25
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 654
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 596988ebce13ed7b0800000000000000
+      internalID: -5197662027060308331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_26
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 653
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5802e80f4522bbb40800000000000000
+      internalID: 5456993121697931397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_27
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 651
+        width: 28
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15b8fb259f6263a70800000000000000
+      internalID: 8806268973646580561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_28
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 653
+        width: 31
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18922c8dc2b844e20800000000000000
+      internalID: 3333942648892434817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_29
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 672
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff89ab5beda30ce50800000000000000
+      internalID: 6827521763299727615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_30
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 653
+        width: 35
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f8bb18d8bb4f7cb0800000000000000
+      internalID: -4864085815265085193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_31
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 672
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d376512d738d87b50800000000000000
+      internalID: 6591255788916139837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_32
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 651
+        width: 32
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 171657dbe824dff70800000000000000
+      internalID: 9222600792756019569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_33
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 654
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2394d244cdcc938f0800000000000000
+      internalID: -560191432222226126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_34
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 647
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8c94f46e26a8c940800000000000000
+      internalID: 5316682078303329419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_35
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 647
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a3360f3b4e87d20800000000000000
+      internalID: 3276620190395349577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_36
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 647
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef97d222cc24b82d0800000000000000
+      internalID: -3275450859467736578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_37
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 655
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0699f6763dc5d4450800000000000000
+      internalID: 6074613535435888992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_38
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 654
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53469f0b2cd629990800000000000000
+      internalID: -7380716156346604491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_39
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 648
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75f788e4af30730c0800000000000000
+      internalID: -4596200521114026153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_40
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 585
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fec6b3526546bedf0800000000000000
+      internalID: -149915841432163089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_41
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 583
+        width: 24
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22d5a32bdfff24160800000000000000
+      internalID: 7008445435223891234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_42
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 580
+        width: 24
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e38b81e0c4757ac0800000000000000
+      internalID: -3858049134006402080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_43
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 587
+        width: 38
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0068dddfd179b6a80800000000000000
+      internalID: -8472512118898457088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_44
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 594
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd3e200e711ea620800000000000000
+      internalID: 2787184452255497649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_45
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 619
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 814fa8a54bdc420f0800000000000000
+      internalID: -1142562230948400104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_46
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 594
+        width: 36
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf070eda953ef50a0800000000000000
+      internalID: -6890538930544807684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_47
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 591
+        width: 38
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3319b3e16b78fa2a0800000000000000
+      internalID: -6724006502379843277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_48
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 586
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4caac0b1b65357890800000000000000
+      internalID: -7460998473537770812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_49
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 601
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7ffc7e3d5fbc07a0800000000000000
+      internalID: -6409537762453815428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_50
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 598
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90f2307a68d8183e0800000000000000
+      internalID: -2053204345637097719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_51
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 597
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92faa4ea6e85f43a0800000000000000
+      internalID: -6679021974577303767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_52
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 597
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfb3dd33fb8bdeb20800000000000000
+      internalID: 3165389244459727869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_53
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 603
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a33636994c28a6960800000000000000
+      internalID: 7596027502412391226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_54
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 600
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d742c6fd31fe5f270800000000000000
+      internalID: 8283789958249718909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_55
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 593
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c4944617f42fe00800000000000000
+      internalID: 1077010609327393861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_56
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 595
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c63e81570a4e21e0800000000000000
+      internalID: -2220756170953574716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_57
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 522
+        width: 26
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8371b854f9b67d70800000000000000
+      internalID: 9040617761104032650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_58
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 521
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c35e023e5dd5ac5b0800000000000000
+      internalID: -5347358434329041604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_59
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 525
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8756ea3adb8d7800800000000000000
+      internalID: 611798893799561103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_60
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 526
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3d8947eadf42ff10800000000000000
+      internalID: 2301990161141566779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_61
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 547
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d46b151d615858d30800000000000000
+      internalID: 4433095741263689293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_62
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 525
+        width: 31
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 554823a484a527d60800000000000000
+      internalID: 7886465164008129621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_63
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 546
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 794dd4b09a5039cc0800000000000000
+      internalID: -3705611844798524265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_64
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 525
+        width: 35
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa37e0e0ceb2213f0800000000000000
+      internalID: -931633880064166993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_65
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 525
+        width: 29
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e51b3471d5376130800000000000000
+      internalID: 3559873204174132707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_66
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 522
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cafa754b7ec4eff70800000000000000
+      internalID: 9222893644948156332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_67
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 519
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cb29c0c1d980e630800000000000000
+      internalID: 3954312006806875077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_68
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 521
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 529b9b7a313935ae0800000000000000
+      internalID: -1561742933139801819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_69
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 524
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43d41ff991f8db3a0800000000000000
+      internalID: -6648000134708638412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_70
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 524
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b97d6a5bf57e858c0800000000000000
+      internalID: -4010201069917907045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_71
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 523
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8ebfd13b21ea1540800000000000000
+      internalID: 4979539913648094861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_72
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 463
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 111e7e0addba915b0800000000000000
+      internalID: -5397093710051155695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_73
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 479
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e40a5ac487defb30800000000000000
+      internalID: 4323129657652806885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_74
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 474
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db38bb9586d765d60800000000000000
+      internalID: 7878622485266793405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_75
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 486
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc4f09004ff3377a0800000000000000
+      internalID: -6380685929839790900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_76
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 480
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df4a083f9286048e0800000000000000
+      internalID: -1711253329012546307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_77
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 472
+        width: 28
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f62a1aa099f9ebf0800000000000000
+      internalID: -294429900891609357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_78
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 479
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11cee46820ebd5230800000000000000
+      internalID: 3629265792783019025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_79
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 483
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf6aea54060037ad0800000000000000
+      internalID: -2705818537633601797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_80
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 472
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48f6ddf840dfab2b0800000000000000
+      internalID: -5567859793254846588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_81
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 476
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a415ca2c40a715600800000000000000
+      internalID: 455279198205661514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_82
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 467
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 986f7de96d5da2400800000000000000
+      internalID: 300287442938230409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_83
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 464
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1ef507eef0a81f70800000000000000
+      internalID: 9158246858915970591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_84
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 464
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad28052fec1d71c80800000000000000
+      internalID: -8351976297176464678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_85
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 466
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb6c867d528144540800000000000000
+      internalID: 4991140837840176830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_86
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 473
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4ccb2ec322834270800000000000000
+      internalID: 8233567634057841741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_87
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 469
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47dbc3ab438401790800000000000000
+      internalID: -7561464383055020684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_88
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 466
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25e63988ff44b7520800000000000000
+      internalID: 2700828265837456978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_89
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 466
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5340738ef7dabdc00800000000000000
+      internalID: 926524913223140405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_90
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 398
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f43496d1f14f938c0800000000000000
+      internalID: -4018912777976855729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_91
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 391
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd5993e0e3af03350800000000000000
+      internalID: 5994566248463701471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_92
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 399
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4671597d28491ab0800000000000000
+      internalID: -5036915348091079092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_93
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 394
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ca84c73ae1efbf10800000000000000
+      internalID: 2287795531801725638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_94
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 397
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a3c0428e568d8b70800000000000000
+      internalID: 8902919778851668904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_95
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 398
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8f7b6949f6255360800000000000000
+      internalID: 7157670034895765390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_96
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 395
+        width: 27
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f085d804eca9d0170800000000000000
+      internalID: 8146337511620040719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_97
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 398
+        width: 27
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1981cc111178eb250800000000000000
+      internalID: 5962351464067897489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_98
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 392
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb9e0a245e83e7ad0800000000000000
+      internalID: -2702660169059210818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_99
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 345
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91e1e93c3958f8180800000000000000
+      internalID: -9110916651458617831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_100
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 329
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08efdc4388c03bb00800000000000000
+      internalID: 843031334389415552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_101
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 342
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c723686a778a24030800000000000000
+      internalID: 3477527094131831420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_102
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 322
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89bd8688ee409daa0800000000000000
+      internalID: -6135867594778289256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_103
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 323
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7195ca0c9082911d0800000000000000
+      internalID: -3379626023012509417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_104
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 340
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1299edc76d85fb810800000000000000
+      internalID: 1783241655703214369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_105
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 323
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5b2c9e8bd7aa3140800000000000000
+      internalID: 4700253722546809695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_106
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 339
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c78a3cbacf0162dd0800000000000000
+      internalID: -2511301064812943236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_107
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 341
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d58860b27b48eb500800000000000000
+      internalID: 413914138000394333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_108
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 326
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3b3dfe74ce3c5740800000000000000
+      internalID: 5142053888215300925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_109
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 341
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9ac353b087d35900800000000000000
+      internalID: 672117717172734619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_110
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 344
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d224b6fac4bef630800000000000000
+      internalID: 3962803505948009172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_111
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 328
+        width: 26
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 258758dcfe3530c90800000000000000
+      internalID: -7204822689452296110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_112
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 341
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bfbc3e419aaef830800000000000000
+      internalID: 4106907451268054964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_113
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 333
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc5e48dfb7b55bb0800000000000000
+      internalID: -4947846581000971017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_114
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 336
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a57b5b848583d4a10800000000000000
+      internalID: 1895232970020992858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_115
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 333
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2abc3ceafae7ecb0800000000000000
+      internalID: -4834637311532811734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_116
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 334
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8d94575baa47a520800000000000000
+      internalID: 2713219400279039375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_117
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 266
+        width: 26
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 899f5825656ea7fb0800000000000000
+      internalID: -4649150406880527976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_118
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 268
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47d7dee012fec9350800000000000000
+      internalID: 6024953326778285428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_119
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 265
+        width: 29
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ec582eab6225acf0800000000000000
+      internalID: -241749159115727639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_120
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 270
+        width: 29
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dc3272907b1aec50800000000000000
+      internalID: 6695193966346910928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_121
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 264
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2181b3a4652f27a0800000000000000
+      internalID: -6399855431296909009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_122
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 270
+        width: 27
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5b614dc3a226ac10800000000000000
+      internalID: 2064375566114581342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_123
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 265
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1707d4e25789bcd0800000000000000
+      internalID: -2541851724577568996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_124
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 266
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75738777aac524150800000000000000
+      internalID: 5855344352753629015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_125
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 208
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de522e6ea37911200800000000000000
+      internalID: 149066541917414893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_126
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 207
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dd110472eec4a2c0800000000000000
+      internalID: -4421181462166823466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_127
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 210
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 283ecd7856aac6ce0800000000000000
+      internalID: -1410565230225988734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_128
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 210
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46fa402b618455270800000000000000
+      internalID: 8238570355657322340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_129
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 208
+        width: 25
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27b30c833c6a28b50800000000000000
+      internalID: 6594016161824783218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_130
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 211
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55caf14dd1bc13430800000000000000
+      internalID: 3761010492804410453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_131
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 211
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11efe7b6e0c097d50800000000000000
+      internalID: 6735427973781847569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_132
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 209
+        width: 26
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49bfc2250ab688d40800000000000000
+      internalID: 5586833674070719380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_133
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 211
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0eed3bf772c1e520800000000000000
+      internalID: 2729676669735267855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_134
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 211
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b076a5c2e3d1c3e40800000000000000
+      internalID: 5637412986430318347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_135
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 208
+        width: 27
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d3bde23f1ed7e950800000000000000
+      internalID: 6478390814575539157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_136
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 209
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfd9a82209c0829e0800000000000000
+      internalID: -1646051850609582596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_137
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 210
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7df11e8499cee1940800000000000000
+      internalID: 5268908757166923735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_138
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 207
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58aefc10f395f6e60800000000000000
+      internalID: 7957677193735170693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_139
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 208
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92e8c555acd932010800000000000000
+      internalID: 1162946621132803625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_140
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 208
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e737ce4dbf9d72cd0800000000000000
+      internalID: -2582856185641405570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_141
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 205
+        width: 25
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20c5e17f7906550b0800000000000000
+      internalID: -5740575944211538942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_142
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 207
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d2e8f75cbbb848f0800000000000000
+      internalID: -555988136376081708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_143
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 206
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3c2f56ca1354fe70800000000000000
+      internalID: 9148028117558701114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_144
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 204
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16026aff3471a6ac0800000000000000
+      internalID: -3861248149697453983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_145
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 207
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28e3daf88791526d0800000000000000
+      internalID: -3015976369857413502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_146
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 206
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9493c4242f59de610800000000000000
+      internalID: 1652141506041755977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_147
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 205
+        width: 27
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b58223d8dd291680800000000000000
+      internalID: -8783939188931000912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_148
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 209
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1847aa3979bc6020800000000000000
+      internalID: 2336446237024667677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_149
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 142
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4710ec5064e818be0800000000000000
+      internalID: -1476742771404570252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_150
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 135
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79d9b84d301c4ae20800000000000000
+      internalID: 3361023444120214935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_151
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 143
+        width: 26
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0f4cd6f80adcfb80800000000000000
+      internalID: -8359567076270256370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_152
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 138
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfe375b33c81b6e20800000000000000
+      internalID: 3344794375045988092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_153
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 140
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea1e2947bdd359cf0800000000000000
+      internalID: -246222591858908754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_154
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 140
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41cbb60171cbd6c80800000000000000
+      internalID: -8327793328692413420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_155
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 138
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aa5844eb32ef4c10800000000000000
+      internalID: 2040097903083018918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_156
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 141
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2535b284ed2320870800000000000000
+      internalID: 8647530164779701074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_157
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 140
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5fef2b032b1bcab0800000000000000
+      internalID: -4986862325057196194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_158
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 141
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 380de849162ee4730800000000000000
+      internalID: 3985371629001560195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_159
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 135
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53fc71cffbb1f6980800000000000000
+      internalID: -8543579456716419275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_160
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 133
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51b5f1fae30c4a750800000000000000
+      internalID: 6315383952938851093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_161
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 133
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 365fdb69b975f2890800000000000000
+      internalID: -7480664130278525597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_162
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 89
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a4588b477e26b2f0800000000000000
+      internalID: -957526780866440028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_163
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 73
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f124771a79c01260800000000000000
+      internalID: 7066369341560988145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_164
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 86
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b6c9ba20bd6482b0800000000000000
+      internalID: -5583217034634082640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_165
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 88
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c893bf48341500870800000000000000
+      internalID: 8647000634987067788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_166
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 74
+        width: 25
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3a9f1ef3c61310d0800000000000000
+      internalID: -3453391458225120705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_167
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 89
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4ca1554b4f996f60800000000000000
+      internalID: 8028122956398963789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_168
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 87
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22239389062f0b810800000000000000
+      internalID: 1779188349496013346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_169
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 75
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d2fe99192a28660800000000000000
+      internalID: 7386645085077581121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_170
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 91
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3073de4404624330800000000000000
+      internalID: 3693624614062354494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_171
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 86
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6b5f346175edf0f0800000000000000
+      internalID: -1081456060323112086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_172
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 74
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03ab0680ab9c280a0800000000000000
+      internalID: -6880715479827039696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_173
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 91
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ff9a7567b0eddd90800000000000000
+      internalID: -7071248761615638541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_174
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 86
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a38f36a031be1c420800000000000000
+      internalID: 2648656522881792058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_175
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 73
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f141abbad7b85cd0800000000000000
+      internalID: -2569101437336206860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_176
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 89
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bbec3a67beb3f900800000000000000
+      internalID: 717126460652710835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_177
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 86
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf97d29975d657480800000000000000
+      internalID: -8902088865428440581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_178
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 71
+        width: 25
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf25d39ddc35ddad0800000000000000
+      internalID: -2675890460010130692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_179
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 85
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04ccf7dd8e6949b80800000000000000
+      internalID: -8388914278991672256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_180
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 87
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64c5ed00e2d7487b0800000000000000
+      internalID: -5222912031306392506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_181
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 71
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a673c9b68dee77de0800000000000000
+      internalID: -1335336151206316182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_182
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 83
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da4ea4168de7948c0800000000000000
+      internalID: -4014538125013752659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_183
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 88
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdd94dfd24fed1740800000000000000
+      internalID: 5124515021519625691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_184
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 71
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a6e004dce42d5e20800000000000000
+      internalID: 3340867098166486690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_185
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 83
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3895279406a4f8e0800000000000000
+      internalID: -1660519823946966979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_186
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 10
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3893264fd151699a0800000000000000
+      internalID: -6226766216394819197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_187
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 16
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 554a84bc1c34908a0800000000000000
+      internalID: -6338460500928977835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_188
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 10
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b37338352a00fbba0800000000000000
+      internalID: -6071133075486329029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_189
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 16
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ed375a5bf5cd6b60800000000000000
+      internalID: 7741061017862880744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_190
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 9
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 307a3dba4841a41a0800000000000000
+      internalID: -6824619725275551997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_191
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 16
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f393d3b3f9f6b63e0800000000000000
+      internalID: -2059429674907518657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_192
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 8
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d607a1074334cdf00800000000000000
+      internalID: 1142862297943404653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_193
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 14
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f9a55b38225c3d00800000000000000
+      internalID: 953727553843341810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_194
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 12
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5da439214f4793670800000000000000
+      internalID: 8518968761780488917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_195
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 8
+        width: 26
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c534a62cf237b500800000000000000
+      internalID: 411853949489132999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_196
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 9
+        width: 26
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a80a1e850b239310800000000000000
+      internalID: 1410518411155998883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_197
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 7
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01220853363011de0800000000000000
+      internalID: -1364305487482314224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame-wisp-orange_64px_top-down_outline_glow_198
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 7
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f26d99941f03b39d0800000000000000
+      internalID: -2793585330973190609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      flame-wisp-orange_64px_top-down_outline_glow_0: 1034969265071607599
+      flame-wisp-orange_64px_top-down_outline_glow_1: 3913390948619049961
+      flame-wisp-orange_64px_top-down_outline_glow_10: 469596699608146319
+      flame-wisp-orange_64px_top-down_outline_glow_100: 843031334389415552
+      flame-wisp-orange_64px_top-down_outline_glow_101: 3477527094131831420
+      flame-wisp-orange_64px_top-down_outline_glow_102: -6135867594778289256
+      flame-wisp-orange_64px_top-down_outline_glow_103: -3379626023012509417
+      flame-wisp-orange_64px_top-down_outline_glow_104: 1783241655703214369
+      flame-wisp-orange_64px_top-down_outline_glow_105: 4700253722546809695
+      flame-wisp-orange_64px_top-down_outline_glow_106: -2511301064812943236
+      flame-wisp-orange_64px_top-down_outline_glow_107: 413914138000394333
+      flame-wisp-orange_64px_top-down_outline_glow_108: 5142053888215300925
+      flame-wisp-orange_64px_top-down_outline_glow_109: 672117717172734619
+      flame-wisp-orange_64px_top-down_outline_glow_11: 3239239804760163777
+      flame-wisp-orange_64px_top-down_outline_glow_110: 3962803505948009172
+      flame-wisp-orange_64px_top-down_outline_glow_111: -7204822689452296110
+      flame-wisp-orange_64px_top-down_outline_glow_112: 4106907451268054964
+      flame-wisp-orange_64px_top-down_outline_glow_113: -4947846581000971017
+      flame-wisp-orange_64px_top-down_outline_glow_114: 1895232970020992858
+      flame-wisp-orange_64px_top-down_outline_glow_115: -4834637311532811734
+      flame-wisp-orange_64px_top-down_outline_glow_116: 2713219400279039375
+      flame-wisp-orange_64px_top-down_outline_glow_117: -4649150406880527976
+      flame-wisp-orange_64px_top-down_outline_glow_118: 6024953326778285428
+      flame-wisp-orange_64px_top-down_outline_glow_119: -241749159115727639
+      flame-wisp-orange_64px_top-down_outline_glow_12: 7670957269202119935
+      flame-wisp-orange_64px_top-down_outline_glow_120: 6695193966346910928
+      flame-wisp-orange_64px_top-down_outline_glow_121: -6399855431296909009
+      flame-wisp-orange_64px_top-down_outline_glow_122: 2064375566114581342
+      flame-wisp-orange_64px_top-down_outline_glow_123: -2541851724577568996
+      flame-wisp-orange_64px_top-down_outline_glow_124: 5855344352753629015
+      flame-wisp-orange_64px_top-down_outline_glow_125: 149066541917414893
+      flame-wisp-orange_64px_top-down_outline_glow_126: -4421181462166823466
+      flame-wisp-orange_64px_top-down_outline_glow_127: -1410565230225988734
+      flame-wisp-orange_64px_top-down_outline_glow_128: 8238570355657322340
+      flame-wisp-orange_64px_top-down_outline_glow_129: 6594016161824783218
+      flame-wisp-orange_64px_top-down_outline_glow_13: 1799962091272608676
+      flame-wisp-orange_64px_top-down_outline_glow_130: 3761010492804410453
+      flame-wisp-orange_64px_top-down_outline_glow_131: 6735427973781847569
+      flame-wisp-orange_64px_top-down_outline_glow_132: 5586833674070719380
+      flame-wisp-orange_64px_top-down_outline_glow_133: 2729676669735267855
+      flame-wisp-orange_64px_top-down_outline_glow_134: 5637412986430318347
+      flame-wisp-orange_64px_top-down_outline_glow_135: 6478390814575539157
+      flame-wisp-orange_64px_top-down_outline_glow_136: -1646051850609582596
+      flame-wisp-orange_64px_top-down_outline_glow_137: 5268908757166923735
+      flame-wisp-orange_64px_top-down_outline_glow_138: 7957677193735170693
+      flame-wisp-orange_64px_top-down_outline_glow_139: 1162946621132803625
+      flame-wisp-orange_64px_top-down_outline_glow_14: -364644192816737121
+      flame-wisp-orange_64px_top-down_outline_glow_140: -2582856185641405570
+      flame-wisp-orange_64px_top-down_outline_glow_141: -5740575944211538942
+      flame-wisp-orange_64px_top-down_outline_glow_142: -555988136376081708
+      flame-wisp-orange_64px_top-down_outline_glow_143: 9148028117558701114
+      flame-wisp-orange_64px_top-down_outline_glow_144: -3861248149697453983
+      flame-wisp-orange_64px_top-down_outline_glow_145: -3015976369857413502
+      flame-wisp-orange_64px_top-down_outline_glow_146: 1652141506041755977
+      flame-wisp-orange_64px_top-down_outline_glow_147: -8783939188931000912
+      flame-wisp-orange_64px_top-down_outline_glow_148: 2336446237024667677
+      flame-wisp-orange_64px_top-down_outline_glow_149: -1476742771404570252
+      flame-wisp-orange_64px_top-down_outline_glow_15: -8461198325498892857
+      flame-wisp-orange_64px_top-down_outline_glow_150: 3361023444120214935
+      flame-wisp-orange_64px_top-down_outline_glow_151: -8359567076270256370
+      flame-wisp-orange_64px_top-down_outline_glow_152: 3344794375045988092
+      flame-wisp-orange_64px_top-down_outline_glow_153: -246222591858908754
+      flame-wisp-orange_64px_top-down_outline_glow_154: -8327793328692413420
+      flame-wisp-orange_64px_top-down_outline_glow_155: 2040097903083018918
+      flame-wisp-orange_64px_top-down_outline_glow_156: 8647530164779701074
+      flame-wisp-orange_64px_top-down_outline_glow_157: -4986862325057196194
+      flame-wisp-orange_64px_top-down_outline_glow_158: 3985371629001560195
+      flame-wisp-orange_64px_top-down_outline_glow_159: -8543579456716419275
+      flame-wisp-orange_64px_top-down_outline_glow_16: 4039847583903344468
+      flame-wisp-orange_64px_top-down_outline_glow_160: 6315383952938851093
+      flame-wisp-orange_64px_top-down_outline_glow_161: -7480664130278525597
+      flame-wisp-orange_64px_top-down_outline_glow_162: -957526780866440028
+      flame-wisp-orange_64px_top-down_outline_glow_163: 7066369341560988145
+      flame-wisp-orange_64px_top-down_outline_glow_164: -5583217034634082640
+      flame-wisp-orange_64px_top-down_outline_glow_165: 8647000634987067788
+      flame-wisp-orange_64px_top-down_outline_glow_166: -3453391458225120705
+      flame-wisp-orange_64px_top-down_outline_glow_167: 8028122956398963789
+      flame-wisp-orange_64px_top-down_outline_glow_168: 1779188349496013346
+      flame-wisp-orange_64px_top-down_outline_glow_169: 7386645085077581121
+      flame-wisp-orange_64px_top-down_outline_glow_17: 8383274957068924458
+      flame-wisp-orange_64px_top-down_outline_glow_170: 3693624614062354494
+      flame-wisp-orange_64px_top-down_outline_glow_171: -1081456060323112086
+      flame-wisp-orange_64px_top-down_outline_glow_172: -6880715479827039696
+      flame-wisp-orange_64px_top-down_outline_glow_173: -7071248761615638541
+      flame-wisp-orange_64px_top-down_outline_glow_174: 2648656522881792058
+      flame-wisp-orange_64px_top-down_outline_glow_175: -2569101437336206860
+      flame-wisp-orange_64px_top-down_outline_glow_176: 717126460652710835
+      flame-wisp-orange_64px_top-down_outline_glow_177: -8902088865428440581
+      flame-wisp-orange_64px_top-down_outline_glow_178: -2675890460010130692
+      flame-wisp-orange_64px_top-down_outline_glow_179: -8388914278991672256
+      flame-wisp-orange_64px_top-down_outline_glow_18: 1395905335813238936
+      flame-wisp-orange_64px_top-down_outline_glow_180: -5222912031306392506
+      flame-wisp-orange_64px_top-down_outline_glow_181: -1335336151206316182
+      flame-wisp-orange_64px_top-down_outline_glow_182: -4014538125013752659
+      flame-wisp-orange_64px_top-down_outline_glow_183: 5124515021519625691
+      flame-wisp-orange_64px_top-down_outline_glow_184: 3340867098166486690
+      flame-wisp-orange_64px_top-down_outline_glow_185: -1660519823946966979
+      flame-wisp-orange_64px_top-down_outline_glow_186: -6226766216394819197
+      flame-wisp-orange_64px_top-down_outline_glow_187: -6338460500928977835
+      flame-wisp-orange_64px_top-down_outline_glow_188: -6071133075486329029
+      flame-wisp-orange_64px_top-down_outline_glow_189: 7741061017862880744
+      flame-wisp-orange_64px_top-down_outline_glow_19: 8804883041389434063
+      flame-wisp-orange_64px_top-down_outline_glow_190: -6824619725275551997
+      flame-wisp-orange_64px_top-down_outline_glow_191: -2059429674907518657
+      flame-wisp-orange_64px_top-down_outline_glow_192: 1142862297943404653
+      flame-wisp-orange_64px_top-down_outline_glow_193: 953727553843341810
+      flame-wisp-orange_64px_top-down_outline_glow_194: 8518968761780488917
+      flame-wisp-orange_64px_top-down_outline_glow_195: 411853949489132999
+      flame-wisp-orange_64px_top-down_outline_glow_196: 1410518411155998883
+      flame-wisp-orange_64px_top-down_outline_glow_197: -1364305487482314224
+      flame-wisp-orange_64px_top-down_outline_glow_198: -2793585330973190609
+      flame-wisp-orange_64px_top-down_outline_glow_2: -6012608194600767685
+      flame-wisp-orange_64px_top-down_outline_glow_20: 282972061210863921
+      flame-wisp-orange_64px_top-down_outline_glow_21: -2111378499770394742
+      flame-wisp-orange_64px_top-down_outline_glow_22: -8330369936563530914
+      flame-wisp-orange_64px_top-down_outline_glow_23: -6185573004984858035
+      flame-wisp-orange_64px_top-down_outline_glow_24: 2145055119276037152
+      flame-wisp-orange_64px_top-down_outline_glow_25: -5197662027060308331
+      flame-wisp-orange_64px_top-down_outline_glow_26: 5456993121697931397
+      flame-wisp-orange_64px_top-down_outline_glow_27: 8806268973646580561
+      flame-wisp-orange_64px_top-down_outline_glow_28: 3333942648892434817
+      flame-wisp-orange_64px_top-down_outline_glow_29: 6827521763299727615
+      flame-wisp-orange_64px_top-down_outline_glow_3: -7824128866893631904
+      flame-wisp-orange_64px_top-down_outline_glow_30: -4864085815265085193
+      flame-wisp-orange_64px_top-down_outline_glow_31: 6591255788916139837
+      flame-wisp-orange_64px_top-down_outline_glow_32: 9222600792756019569
+      flame-wisp-orange_64px_top-down_outline_glow_33: -560191432222226126
+      flame-wisp-orange_64px_top-down_outline_glow_34: 5316682078303329419
+      flame-wisp-orange_64px_top-down_outline_glow_35: 3276620190395349577
+      flame-wisp-orange_64px_top-down_outline_glow_36: -3275450859467736578
+      flame-wisp-orange_64px_top-down_outline_glow_37: 6074613535435888992
+      flame-wisp-orange_64px_top-down_outline_glow_38: -7380716156346604491
+      flame-wisp-orange_64px_top-down_outline_glow_39: -4596200521114026153
+      flame-wisp-orange_64px_top-down_outline_glow_4: -1487627271397356764
+      flame-wisp-orange_64px_top-down_outline_glow_40: -149915841432163089
+      flame-wisp-orange_64px_top-down_outline_glow_41: 7008445435223891234
+      flame-wisp-orange_64px_top-down_outline_glow_42: -3858049134006402080
+      flame-wisp-orange_64px_top-down_outline_glow_43: -8472512118898457088
+      flame-wisp-orange_64px_top-down_outline_glow_44: 2787184452255497649
+      flame-wisp-orange_64px_top-down_outline_glow_45: -1142562230948400104
+      flame-wisp-orange_64px_top-down_outline_glow_46: -6890538930544807684
+      flame-wisp-orange_64px_top-down_outline_glow_47: -6724006502379843277
+      flame-wisp-orange_64px_top-down_outline_glow_48: -7460998473537770812
+      flame-wisp-orange_64px_top-down_outline_glow_49: -6409537762453815428
+      flame-wisp-orange_64px_top-down_outline_glow_5: 3215428267009259198
+      flame-wisp-orange_64px_top-down_outline_glow_50: -2053204345637097719
+      flame-wisp-orange_64px_top-down_outline_glow_51: -6679021974577303767
+      flame-wisp-orange_64px_top-down_outline_glow_52: 3165389244459727869
+      flame-wisp-orange_64px_top-down_outline_glow_53: 7596027502412391226
+      flame-wisp-orange_64px_top-down_outline_glow_54: 8283789958249718909
+      flame-wisp-orange_64px_top-down_outline_glow_55: 1077010609327393861
+      flame-wisp-orange_64px_top-down_outline_glow_56: -2220756170953574716
+      flame-wisp-orange_64px_top-down_outline_glow_57: 9040617761104032650
+      flame-wisp-orange_64px_top-down_outline_glow_58: -5347358434329041604
+      flame-wisp-orange_64px_top-down_outline_glow_59: 611798893799561103
+      flame-wisp-orange_64px_top-down_outline_glow_6: -362808311052258213
+      flame-wisp-orange_64px_top-down_outline_glow_60: 2301990161141566779
+      flame-wisp-orange_64px_top-down_outline_glow_61: 4433095741263689293
+      flame-wisp-orange_64px_top-down_outline_glow_62: 7886465164008129621
+      flame-wisp-orange_64px_top-down_outline_glow_63: -3705611844798524265
+      flame-wisp-orange_64px_top-down_outline_glow_64: -931633880064166993
+      flame-wisp-orange_64px_top-down_outline_glow_65: 3559873204174132707
+      flame-wisp-orange_64px_top-down_outline_glow_66: 9222893644948156332
+      flame-wisp-orange_64px_top-down_outline_glow_67: 3954312006806875077
+      flame-wisp-orange_64px_top-down_outline_glow_68: -1561742933139801819
+      flame-wisp-orange_64px_top-down_outline_glow_69: -6648000134708638412
+      flame-wisp-orange_64px_top-down_outline_glow_7: -3012109888005296400
+      flame-wisp-orange_64px_top-down_outline_glow_70: -4010201069917907045
+      flame-wisp-orange_64px_top-down_outline_glow_71: 4979539913648094861
+      flame-wisp-orange_64px_top-down_outline_glow_72: -5397093710051155695
+      flame-wisp-orange_64px_top-down_outline_glow_73: 4323129657652806885
+      flame-wisp-orange_64px_top-down_outline_glow_74: 7878622485266793405
+      flame-wisp-orange_64px_top-down_outline_glow_75: -6380685929839790900
+      flame-wisp-orange_64px_top-down_outline_glow_76: -1711253329012546307
+      flame-wisp-orange_64px_top-down_outline_glow_77: -294429900891609357
+      flame-wisp-orange_64px_top-down_outline_glow_78: 3629265792783019025
+      flame-wisp-orange_64px_top-down_outline_glow_79: -2705818537633601797
+      flame-wisp-orange_64px_top-down_outline_glow_8: -1488422853968254955
+      flame-wisp-orange_64px_top-down_outline_glow_80: -5567859793254846588
+      flame-wisp-orange_64px_top-down_outline_glow_81: 455279198205661514
+      flame-wisp-orange_64px_top-down_outline_glow_82: 300287442938230409
+      flame-wisp-orange_64px_top-down_outline_glow_83: 9158246858915970591
+      flame-wisp-orange_64px_top-down_outline_glow_84: -8351976297176464678
+      flame-wisp-orange_64px_top-down_outline_glow_85: 4991140837840176830
+      flame-wisp-orange_64px_top-down_outline_glow_86: 8233567634057841741
+      flame-wisp-orange_64px_top-down_outline_glow_87: -7561464383055020684
+      flame-wisp-orange_64px_top-down_outline_glow_88: 2700828265837456978
+      flame-wisp-orange_64px_top-down_outline_glow_89: 926524913223140405
+      flame-wisp-orange_64px_top-down_outline_glow_9: -174871193624830584
+      flame-wisp-orange_64px_top-down_outline_glow_90: -4018912777976855729
+      flame-wisp-orange_64px_top-down_outline_glow_91: 5994566248463701471
+      flame-wisp-orange_64px_top-down_outline_glow_92: -5036915348091079092
+      flame-wisp-orange_64px_top-down_outline_glow_93: 2287795531801725638
+      flame-wisp-orange_64px_top-down_outline_glow_94: 8902919778851668904
+      flame-wisp-orange_64px_top-down_outline_glow_95: 7157670034895765390
+      flame-wisp-orange_64px_top-down_outline_glow_96: 8146337511620040719
+      flame-wisp-orange_64px_top-down_outline_glow_97: 5962351464067897489
+      flame-wisp-orange_64px_top-down_outline_glow_98: -2702660169059210818
+      flame-wisp-orange_64px_top-down_outline_glow_99: -9110916651458617831
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

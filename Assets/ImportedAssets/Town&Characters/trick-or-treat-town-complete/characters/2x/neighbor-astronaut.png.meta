@@ -1,0 +1,1159 @@
+fileFormatVersion: 2
+guid: 3e117691f15cece47a84c275e120c0eb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4258245690084002398
+    second: neighbor-astronaut_0
+  - first:
+      213: 812359803895396096
+    second: neighbor-astronaut_1
+  - first:
+      213: -6734373749982354324
+    second: neighbor-astronaut_2
+  - first:
+      213: -7591083436555150772
+    second: neighbor-astronaut_3
+  - first:
+      213: -5463323526459323232
+    second: neighbor-astronaut_4
+  - first:
+      213: 6944105433705004827
+    second: neighbor-astronaut_5
+  - first:
+      213: 5393257242055718598
+    second: neighbor-astronaut_6
+  - first:
+      213: 1334754151442138797
+    second: neighbor-astronaut_7
+  - first:
+      213: -223376576504034160
+    second: neighbor-astronaut_8
+  - first:
+      213: 8184071623573487478
+    second: neighbor-astronaut_9
+  - first:
+      213: -6081701516070204324
+    second: neighbor-astronaut_10
+  - first:
+      213: 7985299284205704370
+    second: neighbor-astronaut_11
+  - first:
+      213: -7213570575576565984
+    second: neighbor-astronaut_12
+  - first:
+      213: -8127368518406640363
+    second: neighbor-astronaut_13
+  - first:
+      213: -6826182602238682573
+    second: neighbor-astronaut_14
+  - first:
+      213: -4480838342137337691
+    second: neighbor-astronaut_15
+  - first:
+      213: -6156373354203699309
+    second: neighbor-astronaut_16
+  - first:
+      213: -4247092760359015763
+    second: neighbor-astronaut_17
+  - first:
+      213: -2142933967609486518
+    second: neighbor-astronaut_18
+  - first:
+      213: 5524154885116770517
+    second: neighbor-astronaut_19
+  - first:
+      213: -2595958587162941053
+    second: neighbor-astronaut_20
+  - first:
+      213: 8732644374705635697
+    second: neighbor-astronaut_21
+  - first:
+      213: -1379727848445737664
+    second: neighbor-astronaut_22
+  - first:
+      213: -1448975681216470677
+    second: neighbor-astronaut_23
+  - first:
+      213: 5117960814231746689
+    second: neighbor-astronaut_24
+  - first:
+      213: -6813381050321349667
+    second: neighbor-astronaut_25
+  - first:
+      213: -8485752380523477557
+    second: neighbor-astronaut_26
+  - first:
+      213: -2354842216111176795
+    second: neighbor-astronaut_27
+  - first:
+      213: 157526611033071020
+    second: neighbor-astronaut_28
+  - first:
+      213: -8232362303900635111
+    second: neighbor-astronaut_29
+  - first:
+      213: 3181454829353867063
+    second: neighbor-astronaut_30
+  - first:
+      213: 3851717271860223159
+    second: neighbor-astronaut_31
+  - first:
+      213: -1879719573597657178
+    second: neighbor-astronaut_32
+  - first:
+      213: -1793454632960109791
+    second: neighbor-astronaut_33
+  - first:
+      213: 4166294303837625600
+    second: neighbor-astronaut_34
+  - first:
+      213: -3786420112071709995
+    second: neighbor-astronaut_35
+  - first:
+      213: -237426437368315608
+    second: neighbor-astronaut_36
+  - first:
+      213: 2421857582626016666
+    second: neighbor-astronaut_37
+  - first:
+      213: 4733631397083502441
+    second: neighbor-astronaut_38
+  - first:
+      213: -4228949256830761329
+    second: neighbor-astronaut_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: neighbor-astronaut_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 337
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5a8bcbd4e3581b30800000000000000
+      internalID: 4258245690084002398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-astronaut_1
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 337
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 007bdf400f4164b00800000000000000
+      internalID: 812359803895396096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-astronaut_2
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 337
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c64269f21c2ba82a0800000000000000
+      internalID: -6734373749982354324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-astronaut_3
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 337
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4a57cf65dd07a690800000000000000
+      internalID: -7591083436555150772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-astronaut_4
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 289
+        width: 24
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ac8b58d2306e24b0800000000000000
+      internalID: -5463323526459323232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-astronaut_5
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 289
+        width: 24
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1fb8dab91b6e5060800000000000000
+      internalID: 6944105433705004827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-astronaut_6
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 289
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c6b80f03e2b8da40800000000000000
+      internalID: 5393257242055718598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-astronaut_7
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 289
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da6cf2334dff58210800000000000000
+      internalID: 1334754151442138797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-astronaut_8
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 241
+        width: 24
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09c855aef2866ecf0800000000000000
+      internalID: -223376576504034160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-astronaut_9
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 241
+        width: 24
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67fb373d7c9a39170800000000000000
+      internalID: 8184071623573487478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-astronaut_10
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 241
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5c4ea081b4799ba0800000000000000
+      internalID: -6081701516070204324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-astronaut_11
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 241
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b4134c146b71de60800000000000000
+      internalID: 7985299284205704370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-astronaut_12
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 193
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0277c88d7cf34eb90800000000000000
+      internalID: -7213570575576565984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-astronaut_13
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 193
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51deda5a469c53f80800000000000000
+      internalID: -8127368518406640363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-astronaut_14
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 193
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33a9c9507178441a0800000000000000
+      internalID: -6826182602238682573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-astronaut_15
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 193
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a824f0b44dd0d1c0800000000000000
+      internalID: -4480838342137337691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-astronaut_16
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 143
+        width: 26
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 397220e5d0b209aa0800000000000000
+      internalID: -6156373354203699309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-astronaut_17
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 145
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daaeaa2f2ab4f05c0800000000000000
+      internalID: -4247092760359015763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-astronaut_18
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 145
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a43a48309e4c242e0800000000000000
+      internalID: -2142933967609486518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-astronaut_19
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 143
+        width: 26
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d8bf9b899db9ac40800000000000000
+      internalID: 5524154885116770517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-astronaut_20
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 145
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38927804b6d49fbd0800000000000000
+      internalID: -2595958587162941053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-astronaut_21
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 145
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17184209ac5903970800000000000000
+      internalID: 8732644374705635697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-astronaut_22
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 97
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0458daaf4d83adce0800000000000000
+      internalID: -1379727848445737664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-astronaut_23
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 97
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b61a9e08b4434ebe0800000000000000
+      internalID: -1448975681216470677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-astronaut_24
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 97
+        width: 24
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 188f6a29e36a60740800000000000000
+      internalID: 5117960814231746689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-astronaut_25
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 97
+        width: 24
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd3d73898020271a0800000000000000
+      internalID: -6813381050321349667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-astronaut_26
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 97
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc509fa5b2d8c3a80800000000000000
+      internalID: -8485752380523477557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-astronaut_27
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 97
+        width: 24
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a3899e1b7be15fd0800000000000000
+      internalID: -2354842216111176795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-astronaut_28
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 49
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cad1c4d3e95af2200800000000000000
+      internalID: 157526611033071020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-astronaut_29
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 49
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 910bfadf916c0cd80800000000000000
+      internalID: -8232362303900635111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-astronaut_30
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 49
+        width: 24
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 737969caf4cc62c20800000000000000
+      internalID: 3181454829353867063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-astronaut_31
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 49
+        width: 24
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bc1774937c047530800000000000000
+      internalID: 3851717271860223159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-astronaut_32
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 49
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a7ec5ac105e9e5e0800000000000000
+      internalID: -1879719573597657178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-astronaut_33
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 49
+        width: 24
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12352a1738e5c17e0800000000000000
+      internalID: -1793454632960109791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-astronaut_34
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 0
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00d99f96896a1d930800000000000000
+      internalID: 4166294303837625600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-astronaut_35
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 0
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5da229928fee37bc0800000000000000
+      internalID: -3786420112071709995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-astronaut_36
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 0
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8210064c9ed74bcf0800000000000000
+      internalID: -237426437368315608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-astronaut_37
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 0
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9d820dc3aa2c9120800000000000000
+      internalID: 2421857582626016666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-astronaut_38
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 0
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9675cc00dac31b140800000000000000
+      internalID: 4733631397083502441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-astronaut_39
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 0
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f86437d8e01cf45c0800000000000000
+      internalID: -4228949256830761329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      neighbor-astronaut_0: 4258245690084002398
+      neighbor-astronaut_1: 812359803895396096
+      neighbor-astronaut_10: -6081701516070204324
+      neighbor-astronaut_11: 7985299284205704370
+      neighbor-astronaut_12: -7213570575576565984
+      neighbor-astronaut_13: -8127368518406640363
+      neighbor-astronaut_14: -6826182602238682573
+      neighbor-astronaut_15: -4480838342137337691
+      neighbor-astronaut_16: -6156373354203699309
+      neighbor-astronaut_17: -4247092760359015763
+      neighbor-astronaut_18: -2142933967609486518
+      neighbor-astronaut_19: 5524154885116770517
+      neighbor-astronaut_2: -6734373749982354324
+      neighbor-astronaut_20: -2595958587162941053
+      neighbor-astronaut_21: 8732644374705635697
+      neighbor-astronaut_22: -1379727848445737664
+      neighbor-astronaut_23: -1448975681216470677
+      neighbor-astronaut_24: 5117960814231746689
+      neighbor-astronaut_25: -6813381050321349667
+      neighbor-astronaut_26: -8485752380523477557
+      neighbor-astronaut_27: -2354842216111176795
+      neighbor-astronaut_28: 157526611033071020
+      neighbor-astronaut_29: -8232362303900635111
+      neighbor-astronaut_3: -7591083436555150772
+      neighbor-astronaut_30: 3181454829353867063
+      neighbor-astronaut_31: 3851717271860223159
+      neighbor-astronaut_32: -1879719573597657178
+      neighbor-astronaut_33: -1793454632960109791
+      neighbor-astronaut_34: 4166294303837625600
+      neighbor-astronaut_35: -3786420112071709995
+      neighbor-astronaut_36: -237426437368315608
+      neighbor-astronaut_37: 2421857582626016666
+      neighbor-astronaut_38: 4733631397083502441
+      neighbor-astronaut_39: -4228949256830761329
+      neighbor-astronaut_4: -5463323526459323232
+      neighbor-astronaut_5: 6944105433705004827
+      neighbor-astronaut_6: 5393257242055718598
+      neighbor-astronaut_7: 1334754151442138797
+      neighbor-astronaut_8: -223376576504034160
+      neighbor-astronaut_9: 8184071623573487478
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

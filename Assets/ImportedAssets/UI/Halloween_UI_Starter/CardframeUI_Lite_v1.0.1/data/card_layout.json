@@ -1,0 +1,348 @@
+{
+ "_about": {
+  "units": "1x pixels, relative to the card's top-left corner; multiply by 4 for the 4x sprites",
+  "rect": "x, y, w, h",
+  "draw_order": "frame_<rarity>_<size> -> your art inside art.content -> art_window is part of the template (draw art_window_<size> first if you build from parts) -> desc_box -> header_<type> -> type_tag_<type> (large only) -> crest_<rarity> -> gem_<size>_<cost> -> text",
+  "templates": "card_<rarity>_<type>_<size> = frame + art window + description box + banner + type plate + crest already merged (no gem, no text, no art). If you add art to a template, redraw the gem on top.",
+  "states": "state_<kind>_<size> and glow_<size>_<n> are 4 px larger than the card on every side: draw at card - 4"
+ },
+ "playing": {
+  "s": {
+   "card_size": [
+    32,
+    44
+   ],
+   "face": "card_blank_s",
+   "index": {
+    "top_left": [
+     3,
+     3
+    ],
+    "layout": "rank_black|red_bold_<rank> then pip_<suit>_s 1 px to its right, tops aligned",
+    "bottom_right": "the same block rotated 180 degrees, mirrored to the opposite corner"
+   },
+   "centre": "number cards and aces: pip_<suit>_l centred (x 8, y 15); J / Q / K: emblem_sword|flower|crown_s centred (x 9, y 16)"
+  },
+  "l": {
+   "card_size": [
+    64,
+    88
+   ],
+   "face": "card_blank_l",
+   "index": {
+    "centre_x": 7,
+    "top": 4,
+    "layout": "rank_<colour>_bold_<rank> centred on centre_x, pip_<suit>_s centred 2 px below it",
+    "bottom_right": "the same block rotated 180 degrees in the opposite corner"
+   },
+   "ace": {
+    "pip": "pip_<suit>_l",
+    "x": 24,
+    "y": 36
+   },
+   "number_pips": {
+    "sprite": "pip_<suit>_m (9x9); upside_down = rotate 180 degrees",
+    "positions": {
+     "2": [
+      {
+       "x": 27,
+       "y": 12,
+       "upside_down": false
+      },
+      {
+       "x": 27,
+       "y": 68,
+       "upside_down": true
+      }
+     ],
+     "3": [
+      {
+       "x": 27,
+       "y": 12,
+       "upside_down": false
+      },
+      {
+       "x": 27,
+       "y": 40,
+       "upside_down": false
+      },
+      {
+       "x": 27,
+       "y": 68,
+       "upside_down": true
+      }
+     ],
+     "4": [
+      {
+       "x": 16,
+       "y": 12,
+       "upside_down": false
+      },
+      {
+       "x": 38,
+       "y": 12,
+       "upside_down": false
+      },
+      {
+       "x": 16,
+       "y": 68,
+       "upside_down": true
+      },
+      {
+       "x": 38,
+       "y": 68,
+       "upside_down": true
+      }
+     ],
+     "5": [
+      {
+       "x": 16,
+       "y": 12,
+       "upside_down": false
+      },
+      {
+       "x": 38,
+       "y": 12,
+       "upside_down": false
+      },
+      {
+       "x": 27,
+       "y": 40,
+       "upside_down": false
+      },
+      {
+       "x": 16,
+       "y": 68,
+       "upside_down": true
+      },
+      {
+       "x": 38,
+       "y": 68,
+       "upside_down": true
+      }
+     ],
+     "6": [
+      {
+       "x": 16,
+       "y": 12,
+       "upside_down": false
+      },
+      {
+       "x": 38,
+       "y": 12,
+       "upside_down": false
+      },
+      {
+       "x": 16,
+       "y": 40,
+       "upside_down": false
+      },
+      {
+       "x": 38,
+       "y": 40,
+       "upside_down": false
+      },
+      {
+       "x": 16,
+       "y": 68,
+       "upside_down": true
+      },
+      {
+       "x": 38,
+       "y": 68,
+       "upside_down": true
+      }
+     ],
+     "7": [
+      {
+       "x": 16,
+       "y": 12,
+       "upside_down": false
+      },
+      {
+       "x": 38,
+       "y": 12,
+       "upside_down": false
+      },
+      {
+       "x": 27,
+       "y": 26,
+       "upside_down": false
+      },
+      {
+       "x": 16,
+       "y": 40,
+       "upside_down": false
+      },
+      {
+       "x": 38,
+       "y": 40,
+       "upside_down": false
+      },
+      {
+       "x": 16,
+       "y": 68,
+       "upside_down": true
+      },
+      {
+       "x": 38,
+       "y": 68,
+       "upside_down": true
+      }
+     ],
+     "8": [
+      {
+       "x": 16,
+       "y": 12,
+       "upside_down": false
+      },
+      {
+       "x": 38,
+       "y": 12,
+       "upside_down": false
+      },
+      {
+       "x": 27,
+       "y": 26,
+       "upside_down": false
+      },
+      {
+       "x": 16,
+       "y": 40,
+       "upside_down": false
+      },
+      {
+       "x": 38,
+       "y": 40,
+       "upside_down": false
+      },
+      {
+       "x": 27,
+       "y": 54,
+       "upside_down": true
+      },
+      {
+       "x": 16,
+       "y": 68,
+       "upside_down": true
+      },
+      {
+       "x": 38,
+       "y": 68,
+       "upside_down": true
+      }
+     ],
+     "9": [
+      {
+       "x": 16,
+       "y": 12,
+       "upside_down": false
+      },
+      {
+       "x": 38,
+       "y": 12,
+       "upside_down": false
+      },
+      {
+       "x": 16,
+       "y": 30,
+       "upside_down": false
+      },
+      {
+       "x": 38,
+       "y": 30,
+       "upside_down": false
+      },
+      {
+       "x": 27,
+       "y": 40,
+       "upside_down": false
+      },
+      {
+       "x": 16,
+       "y": 49,
+       "upside_down": true
+      },
+      {
+       "x": 38,
+       "y": 49,
+       "upside_down": true
+      },
+      {
+       "x": 16,
+       "y": 68,
+       "upside_down": true
+      },
+      {
+       "x": 38,
+       "y": 68,
+       "upside_down": true
+      }
+     ],
+     "10": [
+      {
+       "x": 16,
+       "y": 12,
+       "upside_down": false
+      },
+      {
+       "x": 38,
+       "y": 12,
+       "upside_down": false
+      },
+      {
+       "x": 27,
+       "y": 21,
+       "upside_down": false
+      },
+      {
+       "x": 16,
+       "y": 30,
+       "upside_down": false
+      },
+      {
+       "x": 38,
+       "y": 30,
+       "upside_down": false
+      },
+      {
+       "x": 16,
+       "y": 49,
+       "upside_down": true
+      },
+      {
+       "x": 38,
+       "y": 49,
+       "upside_down": true
+      },
+      {
+       "x": 27,
+       "y": 58,
+       "upside_down": true
+      },
+      {
+       "x": 16,
+       "y": 68,
+       "upside_down": true
+      },
+      {
+       "x": 38,
+       "y": 68,
+       "upside_down": true
+      }
+     ]
+    }
+   },
+   "court": {
+    "frame_rect": {
+     "x": 13,
+     "y": 12,
+     "w": 38,
+     "h": 64
+    },
+    "layout": "1 px suit-coloured line, emblem_<kind>_l centred in the top half, the top half rotated 180 degrees for the bottom half, pip_<suit>_s at (frame.x + 3, frame.y + 3)"
+   },
+   "joker": "joker_word_<colour> at (6, 5) and rotated at the bottom right; gold court frame with emblem_jester_<colour>_l"
+  }
+ }
+}

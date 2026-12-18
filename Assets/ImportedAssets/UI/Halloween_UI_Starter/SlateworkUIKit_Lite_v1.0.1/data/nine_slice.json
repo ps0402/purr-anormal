@@ -1,0 +1,1021 @@
+{
+ "_about": {
+  "pack": "Slatework UI Kit Lite v1.0",
+  "scale": 1,
+  "sheet": "sheets/<palette>/slatework_uikit_<palette>_1x.png (same layout for every palette)",
+  "rect": "x, y, w, h on the sheet; single PNGs are png/<palette>/1x/<category>/<name>.png",
+  "margins": "fixed border widths (left, top, right, bottom); corners are drawn 1:1",
+  "content": "insets for text / icons inside the sprite",
+  "stretch": "every edge and centre slice is uniform along its axis, so 'stretch' is pixel-perfect at any size"
+ },
+ "sprites": {
+  "panel_plain": {
+   "category": "panels",
+   "rect": [
+    2,
+    2,
+    16,
+    16
+   ],
+   "size": [
+    16,
+    16
+   ],
+   "margins": {
+    "left": 2,
+    "top": 2,
+    "right": 2,
+    "bottom": 2
+   },
+   "content": {
+    "left": 4,
+    "top": 4,
+    "right": 4,
+    "bottom": 4
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    5,
+    5
+   ],
+   "note": "general window / box"
+  },
+  "panel_inset": {
+   "category": "panels",
+   "rect": [
+    20,
+    2,
+    16,
+    16
+   ],
+   "size": [
+    16,
+    16
+   ],
+   "margins": {
+    "left": 2,
+    "top": 2,
+    "right": 2,
+    "bottom": 2
+   },
+   "content": {
+    "left": 3,
+    "top": 3,
+    "right": 3,
+    "bottom": 3
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    5,
+    5
+   ],
+   "note": "sunken well: text field, list, log"
+  },
+  "panel_tooltip": {
+   "category": "panels",
+   "rect": [
+    38,
+    2,
+    12,
+    12
+   ],
+   "size": [
+    12,
+    12
+   ],
+   "margins": {
+    "left": 2,
+    "top": 2,
+    "right": 2,
+    "bottom": 2
+   },
+   "content": {
+    "left": 3,
+    "top": 3,
+    "right": 3,
+    "bottom": 3
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    5,
+    5
+   ],
+   "note": "compact dark tooltip / popup"
+  },
+  "panel_dialogue": {
+   "category": "panels",
+   "rect": [
+    52,
+    2,
+    24,
+    24
+   ],
+   "size": [
+    24,
+    24
+   ],
+   "margins": {
+    "left": 4,
+    "top": 4,
+    "right": 4,
+    "bottom": 4
+   },
+   "content": {
+    "left": 6,
+    "top": 5,
+    "right": 6,
+    "bottom": 5
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    9,
+    9
+   ],
+   "note": "RPG dialogue box, double border"
+  },
+  "button_slate_normal": {
+   "category": "buttons",
+   "rect": [
+    2,
+    30,
+    16,
+    16
+   ],
+   "size": [
+    16,
+    16
+   ],
+   "margins": {
+    "left": 2,
+    "top": 4,
+    "right": 2,
+    "bottom": 4
+   },
+   "content": {
+    "left": 3,
+    "top": 3,
+    "right": 3,
+    "bottom": 3
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    5,
+    9
+   ],
+   "note": "neutral default"
+  },
+  "button_slate_hover": {
+   "category": "buttons",
+   "rect": [
+    20,
+    30,
+    16,
+    16
+   ],
+   "size": [
+    16,
+    16
+   ],
+   "margins": {
+    "left": 2,
+    "top": 4,
+    "right": 2,
+    "bottom": 4
+   },
+   "content": {
+    "left": 3,
+    "top": 2,
+    "right": 3,
+    "bottom": 4
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    5,
+    9
+   ],
+   "note": "neutral default"
+  },
+  "button_slate_pressed": {
+   "category": "buttons",
+   "rect": [
+    38,
+    30,
+    16,
+    16
+   ],
+   "size": [
+    16,
+    16
+   ],
+   "margins": {
+    "left": 2,
+    "top": 4,
+    "right": 2,
+    "bottom": 4
+   },
+   "content": {
+    "left": 3,
+    "top": 4,
+    "right": 3,
+    "bottom": 2
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    5,
+    9
+   ],
+   "note": "neutral default"
+  },
+  "button_slate_disabled": {
+   "category": "buttons",
+   "rect": [
+    56,
+    30,
+    16,
+    16
+   ],
+   "size": [
+    16,
+    16
+   ],
+   "margins": {
+    "left": 2,
+    "top": 4,
+    "right": 2,
+    "bottom": 4
+   },
+   "content": {
+    "left": 3,
+    "top": 3,
+    "right": 3,
+    "bottom": 3
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    5,
+    9
+   ],
+   "note": "neutral default"
+  },
+  "button_gold_normal": {
+   "category": "buttons",
+   "rect": [
+    74,
+    30,
+    16,
+    16
+   ],
+   "size": [
+    16,
+    16
+   ],
+   "margins": {
+    "left": 1,
+    "top": 4,
+    "right": 1,
+    "bottom": 4
+   },
+   "content": {
+    "left": 3,
+    "top": 3,
+    "right": 3,
+    "bottom": 3
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    3,
+    9
+   ],
+   "note": "primary / call to action"
+  },
+  "button_gold_hover": {
+   "category": "buttons",
+   "rect": [
+    92,
+    30,
+    16,
+    16
+   ],
+   "size": [
+    16,
+    16
+   ],
+   "margins": {
+    "left": 1,
+    "top": 4,
+    "right": 1,
+    "bottom": 4
+   },
+   "content": {
+    "left": 3,
+    "top": 2,
+    "right": 3,
+    "bottom": 4
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    3,
+    9
+   ],
+   "note": "primary / call to action"
+  },
+  "button_gold_pressed": {
+   "category": "buttons",
+   "rect": [
+    110,
+    30,
+    16,
+    16
+   ],
+   "size": [
+    16,
+    16
+   ],
+   "margins": {
+    "left": 1,
+    "top": 4,
+    "right": 1,
+    "bottom": 4
+   },
+   "content": {
+    "left": 3,
+    "top": 4,
+    "right": 3,
+    "bottom": 2
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    3,
+    9
+   ],
+   "note": "primary / call to action"
+  },
+  "button_gold_disabled": {
+   "category": "buttons",
+   "rect": [
+    128,
+    30,
+    16,
+    16
+   ],
+   "size": [
+    16,
+    16
+   ],
+   "margins": {
+    "left": 1,
+    "top": 4,
+    "right": 1,
+    "bottom": 4
+   },
+   "content": {
+    "left": 3,
+    "top": 3,
+    "right": 3,
+    "bottom": 3
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    3,
+    9
+   ],
+   "note": "primary / call to action"
+  },
+  "bar_hp_frame": {
+   "category": "bars",
+   "rect": [
+    2,
+    50,
+    16,
+    8
+   ],
+   "size": [
+    16,
+    8
+   ],
+   "margins": {
+    "left": 2,
+    "top": 2,
+    "right": 2,
+    "bottom": 2
+   },
+   "content": {
+    "left": 0,
+    "top": 0,
+    "right": 0,
+    "bottom": 0
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    5,
+    5
+   ],
+   "note": "standard hp bar, 8 px tall, 4 px fill"
+  },
+  "bar_hp_fill": {
+   "category": "bars",
+   "rect": [
+    20,
+    50,
+    8,
+    4
+   ],
+   "size": [
+    8,
+    4
+   ],
+   "margins": {
+    "left": 1,
+    "top": 1,
+    "right": 1,
+    "bottom": 1
+   },
+   "content": {
+    "left": 0,
+    "top": 0,
+    "right": 0,
+    "bottom": 0
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    3,
+    3
+   ]
+  },
+  "bar_hp_ghost": {
+   "category": "bars",
+   "rect": [
+    30,
+    50,
+    8,
+    4
+   ],
+   "size": [
+    8,
+    4
+   ],
+   "margins": {
+    "left": 1,
+    "top": 1,
+    "right": 1,
+    "bottom": 1
+   },
+   "content": {
+    "left": 0,
+    "top": 0,
+    "right": 0,
+    "bottom": 0
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    3,
+    3
+   ]
+  },
+  "bar_hp_flash": {
+   "category": "bars",
+   "rect": [
+    40,
+    50,
+    16,
+    8
+   ],
+   "size": [
+    16,
+    8
+   ],
+   "margins": {
+    "left": 2,
+    "top": 2,
+    "right": 2,
+    "bottom": 2
+   },
+   "content": {
+    "left": 0,
+    "top": 0,
+    "right": 0,
+    "bottom": 0
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    5,
+    5
+   ]
+  },
+  "bar_mp_frame": {
+   "category": "bars",
+   "rect": [
+    58,
+    50,
+    16,
+    8
+   ],
+   "size": [
+    16,
+    8
+   ],
+   "margins": {
+    "left": 2,
+    "top": 2,
+    "right": 2,
+    "bottom": 2
+   },
+   "content": {
+    "left": 0,
+    "top": 0,
+    "right": 0,
+    "bottom": 0
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    5,
+    5
+   ],
+   "note": "standard mp bar, 8 px tall, 4 px fill"
+  },
+  "bar_mp_fill": {
+   "category": "bars",
+   "rect": [
+    76,
+    50,
+    8,
+    4
+   ],
+   "size": [
+    8,
+    4
+   ],
+   "margins": {
+    "left": 1,
+    "top": 1,
+    "right": 1,
+    "bottom": 1
+   },
+   "content": {
+    "left": 0,
+    "top": 0,
+    "right": 0,
+    "bottom": 0
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    3,
+    3
+   ]
+  },
+  "bar_mp_ghost": {
+   "category": "bars",
+   "rect": [
+    86,
+    50,
+    8,
+    4
+   ],
+   "size": [
+    8,
+    4
+   ],
+   "margins": {
+    "left": 1,
+    "top": 1,
+    "right": 1,
+    "bottom": 1
+   },
+   "content": {
+    "left": 0,
+    "top": 0,
+    "right": 0,
+    "bottom": 0
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    3,
+    3
+   ]
+  },
+  "bar_mp_flash": {
+   "category": "bars",
+   "rect": [
+    96,
+    50,
+    16,
+    8
+   ],
+   "size": [
+    16,
+    8
+   ],
+   "margins": {
+    "left": 2,
+    "top": 2,
+    "right": 2,
+    "bottom": 2
+   },
+   "content": {
+    "left": 0,
+    "top": 0,
+    "right": 0,
+    "bottom": 0
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    5,
+    5
+   ]
+  },
+  "bar_stamina_frame": {
+   "category": "bars",
+   "rect": [
+    114,
+    50,
+    16,
+    8
+   ],
+   "size": [
+    16,
+    8
+   ],
+   "margins": {
+    "left": 2,
+    "top": 2,
+    "right": 2,
+    "bottom": 2
+   },
+   "content": {
+    "left": 0,
+    "top": 0,
+    "right": 0,
+    "bottom": 0
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    5,
+    5
+   ],
+   "note": "standard stamina bar, 8 px tall, 4 px fill"
+  },
+  "bar_stamina_fill": {
+   "category": "bars",
+   "rect": [
+    132,
+    50,
+    8,
+    4
+   ],
+   "size": [
+    8,
+    4
+   ],
+   "margins": {
+    "left": 1,
+    "top": 1,
+    "right": 1,
+    "bottom": 1
+   },
+   "content": {
+    "left": 0,
+    "top": 0,
+    "right": 0,
+    "bottom": 0
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    3,
+    3
+   ]
+  },
+  "bar_stamina_ghost": {
+   "category": "bars",
+   "rect": [
+    142,
+    50,
+    8,
+    4
+   ],
+   "size": [
+    8,
+    4
+   ],
+   "margins": {
+    "left": 1,
+    "top": 1,
+    "right": 1,
+    "bottom": 1
+   },
+   "content": {
+    "left": 0,
+    "top": 0,
+    "right": 0,
+    "bottom": 0
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    3,
+    3
+   ]
+  },
+  "bar_stamina_flash": {
+   "category": "bars",
+   "rect": [
+    152,
+    50,
+    16,
+    8
+   ],
+   "size": [
+    16,
+    8
+   ],
+   "margins": {
+    "left": 2,
+    "top": 2,
+    "right": 2,
+    "bottom": 2
+   },
+   "content": {
+    "left": 0,
+    "top": 0,
+    "right": 0,
+    "bottom": 0
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    5,
+    5
+   ]
+  },
+  "bar_xp_frame": {
+   "category": "bars",
+   "rect": [
+    170,
+    50,
+    16,
+    7
+   ],
+   "size": [
+    16,
+    7
+   ],
+   "margins": {
+    "left": 2,
+    "top": 2,
+    "right": 2,
+    "bottom": 2
+   },
+   "content": {
+    "left": 0,
+    "top": 0,
+    "right": 0,
+    "bottom": 0
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    5,
+    5
+   ],
+   "note": "experience bar, 7 px tall, 3 px fill"
+  },
+  "bar_xp_fill": {
+   "category": "bars",
+   "rect": [
+    188,
+    50,
+    8,
+    3
+   ],
+   "size": [
+    8,
+    3
+   ],
+   "margins": {
+    "left": 1,
+    "top": 1,
+    "right": 1,
+    "bottom": 1
+   },
+   "content": {
+    "left": 0,
+    "top": 0,
+    "right": 0,
+    "bottom": 0
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    3,
+    3
+   ]
+  },
+  "bar_xp_ghost": {
+   "category": "bars",
+   "rect": [
+    198,
+    50,
+    8,
+    3
+   ],
+   "size": [
+    8,
+    3
+   ],
+   "margins": {
+    "left": 1,
+    "top": 1,
+    "right": 1,
+    "bottom": 1
+   },
+   "content": {
+    "left": 0,
+    "top": 0,
+    "right": 0,
+    "bottom": 0
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    3,
+    3
+   ]
+  },
+  "bar_xp_flash": {
+   "category": "bars",
+   "rect": [
+    208,
+    50,
+    16,
+    7
+   ],
+   "size": [
+    16,
+    7
+   ],
+   "margins": {
+    "left": 2,
+    "top": 2,
+    "right": 2,
+    "bottom": 2
+   },
+   "content": {
+    "left": 0,
+    "top": 0,
+    "right": 0,
+    "bottom": 0
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    5,
+    5
+   ]
+  },
+  "slider_track": {
+   "category": "widgets",
+   "rect": [
+    2,
+    62,
+    16,
+    7
+   ],
+   "size": [
+    16,
+    7
+   ],
+   "margins": {
+    "left": 2,
+    "top": 2,
+    "right": 2,
+    "bottom": 2
+   },
+   "content": {
+    "left": 2,
+    "top": 2,
+    "right": 2,
+    "bottom": 2
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    5,
+    5
+   ],
+   "note": "slider groove; fill drawn at inset (2,2,2,2)"
+  },
+  "slider_fill": {
+   "category": "widgets",
+   "rect": [
+    20,
+    62,
+    6,
+    3
+   ],
+   "size": [
+    6,
+    3
+   ],
+   "margins": {
+    "left": 1,
+    "top": 1,
+    "right": 1,
+    "bottom": 1
+   },
+   "content": {
+    "left": 0,
+    "top": 0,
+    "right": 0,
+    "bottom": 0
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    3,
+    3
+   ],
+   "note": "filled part of the groove (left of the knob)"
+  }
+ }
+}

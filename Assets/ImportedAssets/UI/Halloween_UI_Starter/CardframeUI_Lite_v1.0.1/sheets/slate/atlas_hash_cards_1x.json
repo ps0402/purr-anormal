@@ -1,0 +1,95 @@
+{
+ "frames": {
+  "card_blank_s": {
+   "frame": {
+    "x": 2,
+    "y": 2,
+    "w": 32,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 32,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 32,
+    "h": 44
+   }
+  },
+  "card_blank_l": {
+   "frame": {
+    "x": 36,
+    "y": 2,
+    "w": 64,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 88
+   }
+  },
+  "back_royal_s": {
+   "frame": {
+    "x": 2,
+    "y": 94,
+    "w": 32,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 32,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 32,
+    "h": 44
+   }
+  },
+  "back_royal_l": {
+   "frame": {
+    "x": 36,
+    "y": 94,
+    "w": 64,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 88
+   }
+  }
+ },
+ "meta": {
+  "app": "Cardframe UI gen.py",
+  "version": "1.0",
+  "image": "cardframe_ui_cards_slate_1x.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 512,
+   "h": 184
+  },
+  "scale": "1"
+ }
+}

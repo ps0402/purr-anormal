@@ -1,0 +1,148 @@
+{
+ "image": "gravelight_halloween_ui_pumpkin_4x.png",
+ "size": [
+  1024,
+  480
+ ],
+ "scale": 4,
+ "frames": {
+  "icon_pumpkin": {
+   "x": 8,
+   "y": 8,
+   "w": 64,
+   "h": 64
+  },
+  "icon_jack_grin": {
+   "x": 80,
+   "y": 8,
+   "w": 64,
+   "h": 64
+  },
+  "icon_ghost": {
+   "x": 152,
+   "y": 8,
+   "w": 64,
+   "h": 64
+  },
+  "icon_bat_up": {
+   "x": 224,
+   "y": 8,
+   "w": 64,
+   "h": 64
+  },
+  "icon_skull": {
+   "x": 296,
+   "y": 8,
+   "w": 64,
+   "h": 64
+  },
+  "icon_candle_lit": {
+   "x": 368,
+   "y": 8,
+   "w": 64,
+   "h": 64
+  },
+  "icon_potion_round": {
+   "x": 440,
+   "y": 8,
+   "w": 64,
+   "h": 64
+  },
+  "icon_witch_hat": {
+   "x": 512,
+   "y": 8,
+   "w": 64,
+   "h": 64
+  },
+  "icon_tombstone": {
+   "x": 584,
+   "y": 8,
+   "w": 64,
+   "h": 64
+  },
+  "icon_moon_crescent": {
+   "x": 656,
+   "y": 8,
+   "w": 64,
+   "h": 64
+  },
+  "icon_black_cat": {
+   "x": 728,
+   "y": 8,
+   "w": 64,
+   "h": 64
+  },
+  "icon_candy_corn": {
+   "x": 800,
+   "y": 8,
+   "w": 64,
+   "h": 64
+  },
+  "panel_tombstone": {
+   "x": 8,
+   "y": 88,
+   "w": 136,
+   "h": 152
+  },
+  "panel_cobweb": {
+   "x": 152,
+   "y": 88,
+   "w": 144,
+   "h": 128
+  },
+  "button_pumpkin_normal": {
+   "x": 8,
+   "y": 256,
+   "w": 72,
+   "h": 64
+  },
+  "button_pumpkin_hover": {
+   "x": 88,
+   "y": 256,
+   "w": 72,
+   "h": 64
+  },
+  "button_pumpkin_pressed": {
+   "x": 168,
+   "y": 256,
+   "w": 72,
+   "h": 64
+  },
+  "button_pumpkin_disabled": {
+   "x": 248,
+   "y": 256,
+   "w": 72,
+   "h": 64
+  },
+  "bar_pumpkin_hp_frame": {
+   "x": 8,
+   "y": 336,
+   "w": 120,
+   "h": 48
+  },
+  "bar_pumpkin_hp_fill": {
+   "x": 136,
+   "y": 336,
+   "w": 32,
+   "h": 16
+  },
+  "bar_pumpkin_hp_ghost": {
+   "x": 176,
+   "y": 336,
+   "w": 32,
+   "h": 16
+  },
+  "bar_pumpkin_hp_flash": {
+   "x": 216,
+   "y": 336,
+   "w": 120,
+   "h": 48
+  },
+  "cursor_bone_pointer": {
+   "x": 8,
+   "y": 400,
+   "w": 64,
+   "h": 64
+  }
+ }
+}

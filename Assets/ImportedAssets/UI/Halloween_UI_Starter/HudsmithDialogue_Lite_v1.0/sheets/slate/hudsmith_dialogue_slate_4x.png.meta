@@ -1,0 +1,639 @@
+fileFormatVersion: 2
+guid: 9494ff2b76a3fdd49b535267e3ccbf9a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5799729920745779638
+    second: hudsmith_dialogue_slate_4x_0
+  - first:
+      213: -6517824370067560837
+    second: hudsmith_dialogue_slate_4x_1
+  - first:
+      213: 2160995492232598987
+    second: hudsmith_dialogue_slate_4x_2
+  - first:
+      213: -7862269310453508527
+    second: hudsmith_dialogue_slate_4x_3
+  - first:
+      213: 6624344236359297018
+    second: hudsmith_dialogue_slate_4x_4
+  - first:
+      213: -5730499103498615942
+    second: hudsmith_dialogue_slate_4x_5
+  - first:
+      213: 1948980965591461222
+    second: hudsmith_dialogue_slate_4x_6
+  - first:
+      213: 2886398060629346896
+    second: hudsmith_dialogue_slate_4x_7
+  - first:
+      213: 7479214169308903084
+    second: hudsmith_dialogue_slate_4x_8
+  - first:
+      213: 3381431239407416529
+    second: hudsmith_dialogue_slate_4x_9
+  - first:
+      213: 9011109611597348729
+    second: hudsmith_dialogue_slate_4x_10
+  - first:
+      213: 5686087579019709306
+    second: hudsmith_dialogue_slate_4x_11
+  - first:
+      213: 1756024867541446296
+    second: hudsmith_dialogue_slate_4x_12
+  - first:
+      213: -8221046439945021233
+    second: hudsmith_dialogue_slate_4x_13
+  - first:
+      213: -7722167607828917867
+    second: hudsmith_dialogue_slate_4x_14
+  - first:
+      213: 330696620737060920
+    second: hudsmith_dialogue_slate_4x_15
+  - first:
+      213: -7283378024436096615
+    second: hudsmith_dialogue_slate_4x_16
+  - first:
+      213: 8751364030304426
+    second: hudsmith_dialogue_slate_4x_17
+  - first:
+      213: 4278000129880180058
+    second: hudsmith_dialogue_slate_4x_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hudsmith_dialogue_slate_4x_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 295
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b1b14772a7cc7050800000000000000
+      internalID: 5799729920745779638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hudsmith_dialogue_slate_4x_1
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 295
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b762db1b4490c85a0800000000000000
+      internalID: -6517824370067560837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hudsmith_dialogue_slate_4x_2
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 347
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc59eb363f56dfd10800000000000000
+      internalID: 2160995492232598987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hudsmith_dialogue_slate_4x_3
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 219
+        width: 98
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15696fdd7bb93e290800000000000000
+      internalID: -7862269310453508527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hudsmith_dialogue_slate_4x_4
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 143
+        width: 98
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af72a165cf56eeb50800000000000000
+      internalID: 6624344236359297018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hudsmith_dialogue_slate_4x_5
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 143
+        width: 98
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7345464d6d2970b0800000000000000
+      internalID: -5730499103498615942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hudsmith_dialogue_slate_4x_6
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 143
+        width: 98
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66da310bcdb2c0b10800000000000000
+      internalID: 1948980965591461222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hudsmith_dialogue_slate_4x_7
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 143
+        width: 98
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05a403c4ebb8e0820800000000000000
+      internalID: 2886398060629346896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hudsmith_dialogue_slate_4x_8
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 103
+        width: 38
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca6b9b019a18bc760800000000000000
+      internalID: 7479214169308903084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hudsmith_dialogue_slate_4x_9
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 99
+        width: 38
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d4b941fbc14dee20800000000000000
+      internalID: 3381431239407416529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hudsmith_dialogue_slate_4x_10
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 95
+        width: 38
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97f3e57e274ed0d70800000000000000
+      internalID: 9011109611597348729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hudsmith_dialogue_slate_4x_11
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 99
+        width: 38
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b0b35e68a09ee40800000000000000
+      internalID: 5686087579019709306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hudsmith_dialogue_slate_4x_12
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 23
+        width: 22
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89e6f8e2057ae5810800000000000000
+      internalID: 1756024867541446296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hudsmith_dialogue_slate_4x_13
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 23
+        width: 46
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc85611e1d9f8ed80800000000000000
+      internalID: -8221046439945021233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hudsmith_dialogue_slate_4x_14
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 19
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5915457797955d490800000000000000
+      internalID: -7722167607828917867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hudsmith_dialogue_slate_4x_15
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 19
+        width: 30
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 830647f03ded69400800000000000000
+      internalID: 330696620737060920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hudsmith_dialogue_slate_4x_16
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 19
+        width: 30
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 991a998964e3cea90800000000000000
+      internalID: -7283378024436096615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hudsmith_dialogue_slate_4x_17
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 19
+        width: 38
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa09358b1571f1000800000000000000
+      internalID: 8751364030304426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hudsmith_dialogue_slate_4x_18
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 19
+        width: 54
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a55459ac3728e5b30800000000000000
+      internalID: 4278000129880180058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hudsmith_dialogue_slate_4x_0: 5799729920745779638
+      hudsmith_dialogue_slate_4x_1: -6517824370067560837
+      hudsmith_dialogue_slate_4x_10: 9011109611597348729
+      hudsmith_dialogue_slate_4x_11: 5686087579019709306
+      hudsmith_dialogue_slate_4x_12: 1756024867541446296
+      hudsmith_dialogue_slate_4x_13: -8221046439945021233
+      hudsmith_dialogue_slate_4x_14: -7722167607828917867
+      hudsmith_dialogue_slate_4x_15: 330696620737060920
+      hudsmith_dialogue_slate_4x_16: -7283378024436096615
+      hudsmith_dialogue_slate_4x_17: 8751364030304426
+      hudsmith_dialogue_slate_4x_18: 4278000129880180058
+      hudsmith_dialogue_slate_4x_2: 2160995492232598987
+      hudsmith_dialogue_slate_4x_3: -7862269310453508527
+      hudsmith_dialogue_slate_4x_4: 6624344236359297018
+      hudsmith_dialogue_slate_4x_5: -5730499103498615942
+      hudsmith_dialogue_slate_4x_6: 1948980965591461222
+      hudsmith_dialogue_slate_4x_7: 2886398060629346896
+      hudsmith_dialogue_slate_4x_8: 7479214169308903084
+      hudsmith_dialogue_slate_4x_9: 3381431239407416529
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

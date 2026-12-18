@@ -1,0 +1,613 @@
+fileFormatVersion: 2
+guid: 258fcc31900d4a04a8eca28280d21387
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5635129849505413880
+    second: mushroom-monster-red_64px_scroller_no-outline_glow_0
+  - first:
+      213: 6559731083333888326
+    second: mushroom-monster-red_64px_scroller_no-outline_glow_1
+  - first:
+      213: -8487115686997075040
+    second: mushroom-monster-red_64px_scroller_no-outline_glow_2
+  - first:
+      213: -1208748141971186922
+    second: mushroom-monster-red_64px_scroller_no-outline_glow_3
+  - first:
+      213: -4760875651059009816
+    second: mushroom-monster-red_64px_scroller_no-outline_glow_4
+  - first:
+      213: 6179997556554091816
+    second: mushroom-monster-red_64px_scroller_no-outline_glow_5
+  - first:
+      213: -7836599906952349255
+    second: mushroom-monster-red_64px_scroller_no-outline_glow_6
+  - first:
+      213: 7788874683793923168
+    second: mushroom-monster-red_64px_scroller_no-outline_glow_7
+  - first:
+      213: -7982923032648710857
+    second: mushroom-monster-red_64px_scroller_no-outline_glow_8
+  - first:
+      213: -6258126309412822695
+    second: mushroom-monster-red_64px_scroller_no-outline_glow_9
+  - first:
+      213: 4070063609422986387
+    second: mushroom-monster-red_64px_scroller_no-outline_glow_10
+  - first:
+      213: -5129305928310610642
+    second: mushroom-monster-red_64px_scroller_no-outline_glow_11
+  - first:
+      213: 7908020613861263788
+    second: mushroom-monster-red_64px_scroller_no-outline_glow_12
+  - first:
+      213: 7164207294823650760
+    second: mushroom-monster-red_64px_scroller_no-outline_glow_13
+  - first:
+      213: 4162023017322720282
+    second: mushroom-monster-red_64px_scroller_no-outline_glow_14
+  - first:
+      213: -1309504638343492772
+    second: mushroom-monster-red_64px_scroller_no-outline_glow_15
+  - first:
+      213: 4854302548455818042
+    second: mushroom-monster-red_64px_scroller_no-outline_glow_16
+  - first:
+      213: -6782392547036058093
+    second: mushroom-monster-red_64px_scroller_no-outline_glow_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: mushroom-monster-red_64px_scroller_no-outline_glow_0
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 970
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fa78feedb0043e40800000000000000
+      internalID: 5635129849505413880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom-monster-red_64px_scroller_no-outline_glow_1
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 968
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64964345aa8d80b50800000000000000
+      internalID: 6559731083333888326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom-monster-red_64px_scroller_no-outline_glow_2
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 967
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0abd4e4df35b73a80800000000000000
+      internalID: -8487115686997075040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom-monster-red_64px_scroller_no-outline_glow_3
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 967
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61bd4e618f9a93fe0800000000000000
+      internalID: -1208748141971186922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom-monster-red_64px_scroller_no-outline_glow_4
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 970
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e632dec1d8fdedb0800000000000000
+      internalID: -4760875651059009816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom-monster-red_64px_scroller_no-outline_glow_5
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 966
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82d403fd803c3c550800000000000000
+      internalID: 6179997556554091816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom-monster-red_64px_scroller_no-outline_glow_6
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 974
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b9fe3b97edce3390800000000000000
+      internalID: -7836599906952349255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom-monster-red_64px_scroller_no-outline_glow_7
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 969
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06cd197f144a71c60800000000000000
+      internalID: 7788874683793923168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom-monster-red_64px_scroller_no-outline_glow_8
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 976
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73580b11cc5f63190800000000000000
+      internalID: -7982923032648710857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom-monster-red_64px_scroller_no-outline_glow_9
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 971
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9512cef474ba629a0800000000000000
+      internalID: -6258126309412822695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom-monster-red_64px_scroller_no-outline_glow_10
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 913
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39cb6e4e945cb7830800000000000000
+      internalID: 4070063609422986387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom-monster-red_64px_scroller_no-outline_glow_11
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 922
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e25adb63f6b01d8b0800000000000000
+      internalID: -5129305928310610642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom-monster-red_64px_scroller_no-outline_glow_12
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 924
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca9caad89deeebd60800000000000000
+      internalID: 7908020613861263788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom-monster-red_64px_scroller_no-outline_glow_13
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 915
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c5d939b3906c6360800000000000000
+      internalID: 7164207294823650760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom-monster-red_64px_scroller_no-outline_glow_14
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 862
+        width: 83
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1c258602e972c930800000000000000
+      internalID: 4162023017322720282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom-monster-red_64px_scroller_no-outline_glow_15
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 784
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5b4fcf2874b3dde0800000000000000
+      internalID: -1309504638343492772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom-monster-red_64px_scroller_no-outline_glow_16
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 784
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a338bf8d272fd5340800000000000000
+      internalID: 4854302548455818042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom-monster-red_64px_scroller_no-outline_glow_17
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 786
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31ea8a2c9e910e1a0800000000000000
+      internalID: -6782392547036058093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      mushroom-monster-red_64px_scroller_no-outline_glow_0: 5635129849505413880
+      mushroom-monster-red_64px_scroller_no-outline_glow_1: 6559731083333888326
+      mushroom-monster-red_64px_scroller_no-outline_glow_10: 4070063609422986387
+      mushroom-monster-red_64px_scroller_no-outline_glow_11: -5129305928310610642
+      mushroom-monster-red_64px_scroller_no-outline_glow_12: 7908020613861263788
+      mushroom-monster-red_64px_scroller_no-outline_glow_13: 7164207294823650760
+      mushroom-monster-red_64px_scroller_no-outline_glow_14: 4162023017322720282
+      mushroom-monster-red_64px_scroller_no-outline_glow_15: -1309504638343492772
+      mushroom-monster-red_64px_scroller_no-outline_glow_16: 4854302548455818042
+      mushroom-monster-red_64px_scroller_no-outline_glow_17: -6782392547036058093
+      mushroom-monster-red_64px_scroller_no-outline_glow_2: -8487115686997075040
+      mushroom-monster-red_64px_scroller_no-outline_glow_3: -1208748141971186922
+      mushroom-monster-red_64px_scroller_no-outline_glow_4: -4760875651059009816
+      mushroom-monster-red_64px_scroller_no-outline_glow_5: 6179997556554091816
+      mushroom-monster-red_64px_scroller_no-outline_glow_6: -7836599906952349255
+      mushroom-monster-red_64px_scroller_no-outline_glow_7: 7788874683793923168
+      mushroom-monster-red_64px_scroller_no-outline_glow_8: -7982923032648710857
+      mushroom-monster-red_64px_scroller_no-outline_glow_9: -6258126309412822695
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

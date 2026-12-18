@@ -1,0 +1,3291 @@
+fileFormatVersion: 2
+guid: 360b173f33eb7614487852672cd774b3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4798411366542192157
+    second: bomb-walker-black_48px_top-down_no-outline_lit_0
+  - first:
+      213: 8400441598234706870
+    second: bomb-walker-black_48px_top-down_no-outline_lit_1
+  - first:
+      213: 7362651814788643104
+    second: bomb-walker-black_48px_top-down_no-outline_lit_2
+  - first:
+      213: 2392106517416850329
+    second: bomb-walker-black_48px_top-down_no-outline_lit_3
+  - first:
+      213: 7100203130544567782
+    second: bomb-walker-black_48px_top-down_no-outline_lit_4
+  - first:
+      213: -5863450112496683339
+    second: bomb-walker-black_48px_top-down_no-outline_lit_5
+  - first:
+      213: 1549200698049900889
+    second: bomb-walker-black_48px_top-down_no-outline_lit_6
+  - first:
+      213: 4446054868544132057
+    second: bomb-walker-black_48px_top-down_no-outline_lit_7
+  - first:
+      213: 9200666651580616855
+    second: bomb-walker-black_48px_top-down_no-outline_lit_8
+  - first:
+      213: -6559622398145045716
+    second: bomb-walker-black_48px_top-down_no-outline_lit_9
+  - first:
+      213: 4661037151826364581
+    second: bomb-walker-black_48px_top-down_no-outline_lit_10
+  - first:
+      213: -8876410438874563110
+    second: bomb-walker-black_48px_top-down_no-outline_lit_11
+  - first:
+      213: -5457690755679017131
+    second: bomb-walker-black_48px_top-down_no-outline_lit_12
+  - first:
+      213: -1452462163946520435
+    second: bomb-walker-black_48px_top-down_no-outline_lit_13
+  - first:
+      213: -4043577891675306652
+    second: bomb-walker-black_48px_top-down_no-outline_lit_14
+  - first:
+      213: 5981115727173182571
+    second: bomb-walker-black_48px_top-down_no-outline_lit_15
+  - first:
+      213: 1844332628274052661
+    second: bomb-walker-black_48px_top-down_no-outline_lit_16
+  - first:
+      213: -5948252310285696986
+    second: bomb-walker-black_48px_top-down_no-outline_lit_17
+  - first:
+      213: -3823856695011630725
+    second: bomb-walker-black_48px_top-down_no-outline_lit_18
+  - first:
+      213: 326118170892235429
+    second: bomb-walker-black_48px_top-down_no-outline_lit_19
+  - first:
+      213: 509013000379402278
+    second: bomb-walker-black_48px_top-down_no-outline_lit_20
+  - first:
+      213: 6516298583914159277
+    second: bomb-walker-black_48px_top-down_no-outline_lit_21
+  - first:
+      213: -5574634008374594802
+    second: bomb-walker-black_48px_top-down_no-outline_lit_22
+  - first:
+      213: -4482967750268785513
+    second: bomb-walker-black_48px_top-down_no-outline_lit_23
+  - first:
+      213: 6042744401958569132
+    second: bomb-walker-black_48px_top-down_no-outline_lit_24
+  - first:
+      213: 4003244268145901160
+    second: bomb-walker-black_48px_top-down_no-outline_lit_25
+  - first:
+      213: 6828015039397086609
+    second: bomb-walker-black_48px_top-down_no-outline_lit_26
+  - first:
+      213: -4943792736102347426
+    second: bomb-walker-black_48px_top-down_no-outline_lit_27
+  - first:
+      213: 5529338094683381724
+    second: bomb-walker-black_48px_top-down_no-outline_lit_28
+  - first:
+      213: 5214714453051548676
+    second: bomb-walker-black_48px_top-down_no-outline_lit_29
+  - first:
+      213: -3427419249235873984
+    second: bomb-walker-black_48px_top-down_no-outline_lit_30
+  - first:
+      213: -7393775823587775659
+    second: bomb-walker-black_48px_top-down_no-outline_lit_31
+  - first:
+      213: 1011905240456145869
+    second: bomb-walker-black_48px_top-down_no-outline_lit_32
+  - first:
+      213: 5964941981168636807
+    second: bomb-walker-black_48px_top-down_no-outline_lit_33
+  - first:
+      213: 4363670160645452905
+    second: bomb-walker-black_48px_top-down_no-outline_lit_34
+  - first:
+      213: -1269368389485693577
+    second: bomb-walker-black_48px_top-down_no-outline_lit_35
+  - first:
+      213: 2817130376087608722
+    second: bomb-walker-black_48px_top-down_no-outline_lit_36
+  - first:
+      213: 8095062382224169540
+    second: bomb-walker-black_48px_top-down_no-outline_lit_37
+  - first:
+      213: -5647073130922441801
+    second: bomb-walker-black_48px_top-down_no-outline_lit_38
+  - first:
+      213: 317414810159756095
+    second: bomb-walker-black_48px_top-down_no-outline_lit_39
+  - first:
+      213: 7262036594461910573
+    second: bomb-walker-black_48px_top-down_no-outline_lit_40
+  - first:
+      213: 2117667725803660619
+    second: bomb-walker-black_48px_top-down_no-outline_lit_41
+  - first:
+      213: 7483800728542090603
+    second: bomb-walker-black_48px_top-down_no-outline_lit_42
+  - first:
+      213: -4177050055505970083
+    second: bomb-walker-black_48px_top-down_no-outline_lit_43
+  - first:
+      213: -3781859806219324492
+    second: bomb-walker-black_48px_top-down_no-outline_lit_44
+  - first:
+      213: 6358945335666377401
+    second: bomb-walker-black_48px_top-down_no-outline_lit_45
+  - first:
+      213: -2313043372332509397
+    second: bomb-walker-black_48px_top-down_no-outline_lit_46
+  - first:
+      213: 8704275240417763288
+    second: bomb-walker-black_48px_top-down_no-outline_lit_47
+  - first:
+      213: -4022579769828642329
+    second: bomb-walker-black_48px_top-down_no-outline_lit_48
+  - first:
+      213: -2829555445294541221
+    second: bomb-walker-black_48px_top-down_no-outline_lit_49
+  - first:
+      213: -8845748657687059059
+    second: bomb-walker-black_48px_top-down_no-outline_lit_50
+  - first:
+      213: -7808092282823316736
+    second: bomb-walker-black_48px_top-down_no-outline_lit_51
+  - first:
+      213: -847674742472274305
+    second: bomb-walker-black_48px_top-down_no-outline_lit_52
+  - first:
+      213: 1365079903146411906
+    second: bomb-walker-black_48px_top-down_no-outline_lit_53
+  - first:
+      213: -4222444728972560101
+    second: bomb-walker-black_48px_top-down_no-outline_lit_54
+  - first:
+      213: -151323819795272602
+    second: bomb-walker-black_48px_top-down_no-outline_lit_55
+  - first:
+      213: 3076028885437074029
+    second: bomb-walker-black_48px_top-down_no-outline_lit_56
+  - first:
+      213: 1409098570370780369
+    second: bomb-walker-black_48px_top-down_no-outline_lit_57
+  - first:
+      213: -3898654659075063851
+    second: bomb-walker-black_48px_top-down_no-outline_lit_58
+  - first:
+      213: 6814348582193874678
+    second: bomb-walker-black_48px_top-down_no-outline_lit_59
+  - first:
+      213: 8991008633546411578
+    second: bomb-walker-black_48px_top-down_no-outline_lit_60
+  - first:
+      213: -89151842336173369
+    second: bomb-walker-black_48px_top-down_no-outline_lit_61
+  - first:
+      213: -4720665721337034530
+    second: bomb-walker-black_48px_top-down_no-outline_lit_62
+  - first:
+      213: -9031163997967210543
+    second: bomb-walker-black_48px_top-down_no-outline_lit_63
+  - first:
+      213: 2514201224705471387
+    second: bomb-walker-black_48px_top-down_no-outline_lit_64
+  - first:
+      213: 7471387965283505518
+    second: bomb-walker-black_48px_top-down_no-outline_lit_65
+  - first:
+      213: -4778514973463699052
+    second: bomb-walker-black_48px_top-down_no-outline_lit_66
+  - first:
+      213: -5497774158623643795
+    second: bomb-walker-black_48px_top-down_no-outline_lit_67
+  - first:
+      213: 4175937466028687229
+    second: bomb-walker-black_48px_top-down_no-outline_lit_68
+  - first:
+      213: -3970147730735670611
+    second: bomb-walker-black_48px_top-down_no-outline_lit_69
+  - first:
+      213: -4586201757785394686
+    second: bomb-walker-black_48px_top-down_no-outline_lit_70
+  - first:
+      213: 1512320627066629416
+    second: bomb-walker-black_48px_top-down_no-outline_lit_71
+  - first:
+      213: -2162860441936841712
+    second: bomb-walker-black_48px_top-down_no-outline_lit_72
+  - first:
+      213: 6196467453532167241
+    second: bomb-walker-black_48px_top-down_no-outline_lit_73
+  - first:
+      213: -499377903387737535
+    second: bomb-walker-black_48px_top-down_no-outline_lit_74
+  - first:
+      213: 4378759148919104999
+    second: bomb-walker-black_48px_top-down_no-outline_lit_75
+  - first:
+      213: 1629285762781769568
+    second: bomb-walker-black_48px_top-down_no-outline_lit_76
+  - first:
+      213: 1482942990545850496
+    second: bomb-walker-black_48px_top-down_no-outline_lit_77
+  - first:
+      213: 6911493828941708780
+    second: bomb-walker-black_48px_top-down_no-outline_lit_78
+  - first:
+      213: 4438474207516015474
+    second: bomb-walker-black_48px_top-down_no-outline_lit_79
+  - first:
+      213: 2507506917649477316
+    second: bomb-walker-black_48px_top-down_no-outline_lit_80
+  - first:
+      213: -5787807864239062621
+    second: bomb-walker-black_48px_top-down_no-outline_lit_81
+  - first:
+      213: -2763632565929462221
+    second: bomb-walker-black_48px_top-down_no-outline_lit_82
+  - first:
+      213: -1971093017194576161
+    second: bomb-walker-black_48px_top-down_no-outline_lit_83
+  - first:
+      213: 6796163384046299618
+    second: bomb-walker-black_48px_top-down_no-outline_lit_84
+  - first:
+      213: 7745000824309888427
+    second: bomb-walker-black_48px_top-down_no-outline_lit_85
+  - first:
+      213: -6452829990792550037
+    second: bomb-walker-black_48px_top-down_no-outline_lit_86
+  - first:
+      213: 6577280616776114824
+    second: bomb-walker-black_48px_top-down_no-outline_lit_87
+  - first:
+      213: 2345249146196508707
+    second: bomb-walker-black_48px_top-down_no-outline_lit_88
+  - first:
+      213: -7685732054559311973
+    second: bomb-walker-black_48px_top-down_no-outline_lit_89
+  - first:
+      213: 6362974786415053699
+    second: bomb-walker-black_48px_top-down_no-outline_lit_90
+  - first:
+      213: -8909353676569973502
+    second: bomb-walker-black_48px_top-down_no-outline_lit_91
+  - first:
+      213: -1122426938190483747
+    second: bomb-walker-black_48px_top-down_no-outline_lit_92
+  - first:
+      213: -2521915076170138699
+    second: bomb-walker-black_48px_top-down_no-outline_lit_93
+  - first:
+      213: -5891080838477851602
+    second: bomb-walker-black_48px_top-down_no-outline_lit_94
+  - first:
+      213: -4183776311447089096
+    second: bomb-walker-black_48px_top-down_no-outline_lit_95
+  - first:
+      213: -8660907856142349231
+    second: bomb-walker-black_48px_top-down_no-outline_lit_96
+  - first:
+      213: -72982129322840227
+    second: bomb-walker-black_48px_top-down_no-outline_lit_97
+  - first:
+      213: 2899342993828937766
+    second: bomb-walker-black_48px_top-down_no-outline_lit_98
+  - first:
+      213: -4353039153542470913
+    second: bomb-walker-black_48px_top-down_no-outline_lit_99
+  - first:
+      213: 5052608737161444984
+    second: bomb-walker-black_48px_top-down_no-outline_lit_100
+  - first:
+      213: 2940815973652108133
+    second: bomb-walker-black_48px_top-down_no-outline_lit_101
+  - first:
+      213: -2174059669343698930
+    second: bomb-walker-black_48px_top-down_no-outline_lit_102
+  - first:
+      213: -84134467845967049
+    second: bomb-walker-black_48px_top-down_no-outline_lit_103
+  - first:
+      213: -6038484132126048912
+    second: bomb-walker-black_48px_top-down_no-outline_lit_104
+  - first:
+      213: 7198280253810670053
+    second: bomb-walker-black_48px_top-down_no-outline_lit_105
+  - first:
+      213: -683867859840052212
+    second: bomb-walker-black_48px_top-down_no-outline_lit_106
+  - first:
+      213: -8383782086152739117
+    second: bomb-walker-black_48px_top-down_no-outline_lit_107
+  - first:
+      213: -231545823683731646
+    second: bomb-walker-black_48px_top-down_no-outline_lit_108
+  - first:
+      213: -8750048762432362721
+    second: bomb-walker-black_48px_top-down_no-outline_lit_109
+  - first:
+      213: -116509861474332760
+    second: bomb-walker-black_48px_top-down_no-outline_lit_110
+  - first:
+      213: -5297790151587780754
+    second: bomb-walker-black_48px_top-down_no-outline_lit_111
+  - first:
+      213: -5460340284800172087
+    second: bomb-walker-black_48px_top-down_no-outline_lit_112
+  - first:
+      213: -3700444769464657723
+    second: bomb-walker-black_48px_top-down_no-outline_lit_113
+  - first:
+      213: 3627804327746388548
+    second: bomb-walker-black_48px_top-down_no-outline_lit_114
+  - first:
+      213: 1841319255982139898
+    second: bomb-walker-black_48px_top-down_no-outline_lit_115
+  - first:
+      213: -7732950445043841745
+    second: bomb-walker-black_48px_top-down_no-outline_lit_116
+  - first:
+      213: 2431482090951408091
+    second: bomb-walker-black_48px_top-down_no-outline_lit_117
+  - first:
+      213: 9183064381403789121
+    second: bomb-walker-black_48px_top-down_no-outline_lit_118
+  - first:
+      213: 8380586135810582353
+    second: bomb-walker-black_48px_top-down_no-outline_lit_119
+  - first:
+      213: 6273247116781968974
+    second: bomb-walker-black_48px_top-down_no-outline_lit_120
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_0
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 725
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1ea1fcf6b1679240800000000000000
+      internalID: 4798411366542192157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_1
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 725
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b3c13b402d549470800000000000000
+      internalID: 8400441598234706870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_2
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 725
+        width: 20
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 029bc5901d46d2660800000000000000
+      internalID: 7362651814788643104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_3
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 724
+        width: 23
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99337832438723120800000000000000
+      internalID: 2392106517416850329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_4
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 722
+        width: 22
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e5b935f02df88260800000000000000
+      internalID: 7100203130544567782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_5
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 722
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b639664037d0aea0800000000000000
+      internalID: -5863450112496683339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_6
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 724
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9513d0da3dddf7510800000000000000
+      internalID: 1549200698049900889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_7
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 725
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d31873c85f83bd30800000000000000
+      internalID: 4446054868544132057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_8
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 676
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 790de3882955faf70800000000000000
+      internalID: 9200666651580616855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_9
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 676
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2b5ed9ee2a87f4a0800000000000000
+      internalID: -6559622398145045716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_10
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 676
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a8428728945fa040800000000000000
+      internalID: 4661037151826364581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_11
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 676
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: addff4e2cb7a0d480800000000000000
+      internalID: -8876410438874563110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_12
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 676
+        width: 23
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 557a1dd7c236244b0800000000000000
+      internalID: -5457690755679017131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_13
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 676
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d80c54c7b51d7dbe0800000000000000
+      internalID: -1452462163946520435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_14
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 676
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4650211d45352e7c0800000000000000
+      internalID: -4043577891675306652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_15
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 676
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b64e8a68011310350800000000000000
+      internalID: 5981115727173182571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_16
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 630
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53effe3f0c2689910800000000000000
+      internalID: 1844332628274052661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_17
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 630
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 620460bf900937da0800000000000000
+      internalID: -5948252310285696986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_18
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 630
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7125d5789eeeeac0800000000000000
+      internalID: -3823856695011630725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_19
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 631
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a2f4d2afba968400800000000000000
+      internalID: 326118170892235429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_20
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 631
+        width: 22
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6288ba180a0601700800000000000000
+      internalID: 509013000379402278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_21
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 631
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac9598890b8e6a50800000000000000
+      internalID: 6516298583914159277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_22
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 631
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e033502b7ebe2a2b0800000000000000
+      internalID: -5574634008374594802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_23
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 631
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79c62b9359c49c1c0800000000000000
+      internalID: -4482967750268785513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_24
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 580
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca4883b84042cd350800000000000000
+      internalID: 6042744401958569132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_25
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 580
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86e74f7a3716e8730800000000000000
+      internalID: 4003244268145901160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_26
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 580
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 195c940808bf1ce50800000000000000
+      internalID: 6828015039397086609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_27
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 580
+        width: 25
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5d867923be146bb0800000000000000
+      internalID: -4943792736102347426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_28
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 580
+        width: 23
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdf53a093b72cbc40800000000000000
+      internalID: 5529338094683381724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_29
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 580
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 404ab339a236e5840800000000000000
+      internalID: 5214714453051548676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_30
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 580
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04fa5f02a5c5f60d0800000000000000
+      internalID: -3427419249235873984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_31
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 580
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55bed26ff08046990800000000000000
+      internalID: -7393775823587775659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_32
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 533
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcbaeb374720b0e00800000000000000
+      internalID: 1011905240456145869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_33
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 536
+        width: 16
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7831f55d02bb7c250800000000000000
+      internalID: 5964941981168636807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_34
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 536
+        width: 16
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9647e3234eede8c30800000000000000
+      internalID: 4363670160645452905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_35
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 536
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7757897dc2c426ee0800000000000000
+      internalID: -1269368389485693577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_36
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 557
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29d1aa8b625781720800000000000000
+      internalID: 2817130376087608722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_37
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 534
+        width: 16
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a591fd850775070800000000000000
+      internalID: 8095062382224169540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_38
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 533
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b307ba28e091a1b0800000000000000
+      internalID: -5647073130922441801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_39
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 484
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f33350e861fa76400800000000000000
+      internalID: 317414810159756095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_40
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 484
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d262ac68ecfe7c460800000000000000
+      internalID: 7262036594461910573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_41
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 484
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4526d4a397736d10800000000000000
+      internalID: 2117667725803660619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_42
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 484
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b659f8a9c1dcbd760800000000000000
+      internalID: 7483800728542090603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_43
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 484
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5c7a800b132806c0800000000000000
+      internalID: -4177050055505970083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_44
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 484
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b338fb1b82248bc0800000000000000
+      internalID: -3781859806219324492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_45
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 438
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b2858677138f3850800000000000000
+      internalID: 6358945335666377401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_46
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 434
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b279c02de4b66efd0800000000000000
+      internalID: -2313043372332509397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_47
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 435
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8df1454c63ccbc870800000000000000
+      internalID: 8704275240417763288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_48
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 435
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e1f0ba030dec28c0800000000000000
+      internalID: -4022579769828642329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_49
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 437
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5652fa60566bb8d0800000000000000
+      internalID: -2829555445294541221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_50
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 438
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d85ac2e66769d3580800000000000000
+      internalID: -8845748657687059059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_51
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 388
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00be8d4107514a390800000000000000
+      internalID: -7808092282823316736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_52
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 388
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e8ed910547c34f0800000000000000
+      internalID: -847674742472274305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_53
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 388
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 287011d70fcb1f210800000000000000
+      internalID: 1365079903146411906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_54
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 388
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b19bed5f3ecd665c0800000000000000
+      internalID: -4222444728972560101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_55
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 388
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66c2c03a9c366edf0800000000000000
+      internalID: -151323819795272602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_56
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 388
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6a415b49ff30ba20800000000000000
+      internalID: 3076028885437074029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_57
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 341
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc067c1faf1e8310800000000000000
+      internalID: 1409098570370780369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_58
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 341
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dfb8e75e3235e9c0800000000000000
+      internalID: -3898654659075063851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_59
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 341
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f64a597eed619e50800000000000000
+      internalID: 6814348582193874678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_60
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 341
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e010f37ba76cc70800000000000000
+      internalID: 8991008633546411578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_61
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 341
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c21b7a2fd443cef0800000000000000
+      internalID: -89151842336173369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_62
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 341
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed8c750a983dc7eb0800000000000000
+      internalID: -4720665721337034530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_63
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 341
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d72ed8613cdaa280800000000000000
+      internalID: -9031163997967210543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_64
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 341
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b93fb6c61bc34e220800000000000000
+      internalID: 2514201224705471387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_65
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 292
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e651ad1f4c3bfa760800000000000000
+      internalID: 7471387965283505518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_66
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 292
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 491afc403fd4fadb0800000000000000
+      internalID: -4778514973463699052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_67
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 292
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d676aebf78bf3b3b0800000000000000
+      internalID: -5497774158623643795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_68
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 292
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7f72e21009e3f930800000000000000
+      internalID: 4175937466028687229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_69
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 292
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daa5da37ca337e8c0800000000000000
+      internalID: -3970147730735670611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_70
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 292
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 202fdeeccc98a50c0800000000000000
+      internalID: -4586201757785394686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_71
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 292
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82d6dc20997dcf410800000000000000
+      internalID: 1512320627066629416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_72
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 292
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0143c9b23e9fbf1e0800000000000000
+      internalID: -2162860441936841712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_73
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 246
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94cdd0691564ef550800000000000000
+      internalID: 6196467453532167241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_74
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 247
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14205e3517ad119f0800000000000000
+      internalID: -499377903387737535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_75
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 247
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e5a05c0f3a74cc30800000000000000
+      internalID: 4378759148919104999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_76
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 247
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06f6538d4c26c9610800000000000000
+      internalID: 1629285762781769568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_77
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 246
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08014adfac8749410800000000000000
+      internalID: 1482942990545850496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_78
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 247
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cedff5dc40f8aef50800000000000000
+      internalID: 6911493828941708780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_79
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 247
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27bb9b396c0a89d30800000000000000
+      internalID: 4438474207516015474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_80
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 247
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cee45a91447cc220800000000000000
+      internalID: 2507506917649477316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_81
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 196
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a181df99639dafa0800000000000000
+      internalID: -5787807864239062621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_82
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 196
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 336b21ad2da95a9d0800000000000000
+      internalID: -2763632565929462221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_83
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 196
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd64dda185545a4e0800000000000000
+      internalID: -1971093017194576161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_84
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 196
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e9a8951792d05e50800000000000000
+      internalID: 6796163384046299618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_85
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 196
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba539160735cb7b60800000000000000
+      internalID: 7745000824309888427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_86
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 196
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b69a2dadf41f276a0800000000000000
+      internalID: -6452829990792550037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_87
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 196
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 882a00f7fd1374b50800000000000000
+      internalID: 6577280616776114824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_88
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 196
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 320c4dc3caffb8020800000000000000
+      internalID: 2345249146196508707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_89
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 149
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b97b829ca6bc65590800000000000000
+      internalID: -7685732054559311973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_90
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 149
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38b49031bd3dd4850800000000000000
+      internalID: 6362974786415053699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_91
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 149
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20de9b1f80e9b5480800000000000000
+      internalID: -8909353676569973502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_92
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 149
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddea3d685a65c60f0800000000000000
+      internalID: -1122426938190483747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_93
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 149
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bb3d23999b500dd0800000000000000
+      internalID: -2521915076170138699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_94
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 149
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e24da6f803dae3ea0800000000000000
+      internalID: -5891080838477851602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_95
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 149
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83090808c9d30f5c0800000000000000
+      internalID: -4183776311447089096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_96
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 149
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15cce3a31364ec780800000000000000
+      internalID: -8660907856142349231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_97
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 100
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5fa2cad327bcfef0800000000000000
+      internalID: -72982129322840227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_98
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 100
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 620013d67198c3820800000000000000
+      internalID: 2899342993828937766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_99
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 100
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff2ebb704f5e693c0800000000000000
+      internalID: -4353039153542470913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_100
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 100
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87efa8760e87e1640800000000000000
+      internalID: 5052608737161444984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_101
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 100
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56314530c80efc820800000000000000
+      internalID: 2940815973652108133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_102
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 101
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e000448df3034d1e0800000000000000
+      internalID: -2174059669343698930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_103
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 101
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 733bca2b52815def0800000000000000
+      internalID: -84134467845967049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_104
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 101
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07d3bc2dcaef23ca0800000000000000
+      internalID: -6038484132126048912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_105
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 55
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e9f712b0cd65e360800000000000000
+      internalID: 7198280253810670053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_106
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 55
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c045de40ec96286f0800000000000000
+      internalID: -683867859840052212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_107
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 55
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d62590ac92d6ab80800000000000000
+      internalID: -8383782086152739117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_108
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 55
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24f1b16dc4269ccf0800000000000000
+      internalID: -231545823683731646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_109
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 55
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f176fd3a205919680800000000000000
+      internalID: -8750048762432362721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_110
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 55
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8af0ef5f5e2126ef0800000000000000
+      internalID: -116509861474332760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_111
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 55
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e672c001de77a76b0800000000000000
+      internalID: -5297790151587780754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_112
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 55
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cffabbe079f834b0800000000000000
+      internalID: -5460340284800172087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_113
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 4
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c85b15861165acc0800000000000000
+      internalID: -3700444769464657723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_114
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 5
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 442c2fda0dc885230800000000000000
+      internalID: 3627804327746388548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_115
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 5
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af9e6ea8b1ead8910800000000000000
+      internalID: 1841319255982139898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_116
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 5
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2586798a8a0fa490800000000000000
+      internalID: -7732950445043841745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_117
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 4
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd9f1e4441c5eb120800000000000000
+      internalID: 2431482090951408091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_118
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 4
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1477d13a66cc07f70800000000000000
+      internalID: 9183064381403789121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_119
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 4
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 157ad8230b2dd4470800000000000000
+      internalID: 8380586135810582353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomb-walker-black_48px_top-down_no-outline_lit_120
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 4
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4e5800040d0f0750800000000000000
+      internalID: 6273247116781968974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bomb-walker-black_48px_top-down_no-outline_lit_0: 4798411366542192157
+      bomb-walker-black_48px_top-down_no-outline_lit_1: 8400441598234706870
+      bomb-walker-black_48px_top-down_no-outline_lit_10: 4661037151826364581
+      bomb-walker-black_48px_top-down_no-outline_lit_100: 5052608737161444984
+      bomb-walker-black_48px_top-down_no-outline_lit_101: 2940815973652108133
+      bomb-walker-black_48px_top-down_no-outline_lit_102: -2174059669343698930
+      bomb-walker-black_48px_top-down_no-outline_lit_103: -84134467845967049
+      bomb-walker-black_48px_top-down_no-outline_lit_104: -6038484132126048912
+      bomb-walker-black_48px_top-down_no-outline_lit_105: 7198280253810670053
+      bomb-walker-black_48px_top-down_no-outline_lit_106: -683867859840052212
+      bomb-walker-black_48px_top-down_no-outline_lit_107: -8383782086152739117
+      bomb-walker-black_48px_top-down_no-outline_lit_108: -231545823683731646
+      bomb-walker-black_48px_top-down_no-outline_lit_109: -8750048762432362721
+      bomb-walker-black_48px_top-down_no-outline_lit_11: -8876410438874563110
+      bomb-walker-black_48px_top-down_no-outline_lit_110: -116509861474332760
+      bomb-walker-black_48px_top-down_no-outline_lit_111: -5297790151587780754
+      bomb-walker-black_48px_top-down_no-outline_lit_112: -5460340284800172087
+      bomb-walker-black_48px_top-down_no-outline_lit_113: -3700444769464657723
+      bomb-walker-black_48px_top-down_no-outline_lit_114: 3627804327746388548
+      bomb-walker-black_48px_top-down_no-outline_lit_115: 1841319255982139898
+      bomb-walker-black_48px_top-down_no-outline_lit_116: -7732950445043841745
+      bomb-walker-black_48px_top-down_no-outline_lit_117: 2431482090951408091
+      bomb-walker-black_48px_top-down_no-outline_lit_118: 9183064381403789121
+      bomb-walker-black_48px_top-down_no-outline_lit_119: 8380586135810582353
+      bomb-walker-black_48px_top-down_no-outline_lit_12: -5457690755679017131
+      bomb-walker-black_48px_top-down_no-outline_lit_120: 6273247116781968974
+      bomb-walker-black_48px_top-down_no-outline_lit_13: -1452462163946520435
+      bomb-walker-black_48px_top-down_no-outline_lit_14: -4043577891675306652
+      bomb-walker-black_48px_top-down_no-outline_lit_15: 5981115727173182571
+      bomb-walker-black_48px_top-down_no-outline_lit_16: 1844332628274052661
+      bomb-walker-black_48px_top-down_no-outline_lit_17: -5948252310285696986
+      bomb-walker-black_48px_top-down_no-outline_lit_18: -3823856695011630725
+      bomb-walker-black_48px_top-down_no-outline_lit_19: 326118170892235429
+      bomb-walker-black_48px_top-down_no-outline_lit_2: 7362651814788643104
+      bomb-walker-black_48px_top-down_no-outline_lit_20: 509013000379402278
+      bomb-walker-black_48px_top-down_no-outline_lit_21: 6516298583914159277
+      bomb-walker-black_48px_top-down_no-outline_lit_22: -5574634008374594802
+      bomb-walker-black_48px_top-down_no-outline_lit_23: -4482967750268785513
+      bomb-walker-black_48px_top-down_no-outline_lit_24: 6042744401958569132
+      bomb-walker-black_48px_top-down_no-outline_lit_25: 4003244268145901160
+      bomb-walker-black_48px_top-down_no-outline_lit_26: 6828015039397086609
+      bomb-walker-black_48px_top-down_no-outline_lit_27: -4943792736102347426
+      bomb-walker-black_48px_top-down_no-outline_lit_28: 5529338094683381724
+      bomb-walker-black_48px_top-down_no-outline_lit_29: 5214714453051548676
+      bomb-walker-black_48px_top-down_no-outline_lit_3: 2392106517416850329
+      bomb-walker-black_48px_top-down_no-outline_lit_30: -3427419249235873984
+      bomb-walker-black_48px_top-down_no-outline_lit_31: -7393775823587775659
+      bomb-walker-black_48px_top-down_no-outline_lit_32: 1011905240456145869
+      bomb-walker-black_48px_top-down_no-outline_lit_33: 5964941981168636807
+      bomb-walker-black_48px_top-down_no-outline_lit_34: 4363670160645452905
+      bomb-walker-black_48px_top-down_no-outline_lit_35: -1269368389485693577
+      bomb-walker-black_48px_top-down_no-outline_lit_36: 2817130376087608722
+      bomb-walker-black_48px_top-down_no-outline_lit_37: 8095062382224169540
+      bomb-walker-black_48px_top-down_no-outline_lit_38: -5647073130922441801
+      bomb-walker-black_48px_top-down_no-outline_lit_39: 317414810159756095
+      bomb-walker-black_48px_top-down_no-outline_lit_4: 7100203130544567782
+      bomb-walker-black_48px_top-down_no-outline_lit_40: 7262036594461910573
+      bomb-walker-black_48px_top-down_no-outline_lit_41: 2117667725803660619
+      bomb-walker-black_48px_top-down_no-outline_lit_42: 7483800728542090603
+      bomb-walker-black_48px_top-down_no-outline_lit_43: -4177050055505970083
+      bomb-walker-black_48px_top-down_no-outline_lit_44: -3781859806219324492
+      bomb-walker-black_48px_top-down_no-outline_lit_45: 6358945335666377401
+      bomb-walker-black_48px_top-down_no-outline_lit_46: -2313043372332509397
+      bomb-walker-black_48px_top-down_no-outline_lit_47: 8704275240417763288
+      bomb-walker-black_48px_top-down_no-outline_lit_48: -4022579769828642329
+      bomb-walker-black_48px_top-down_no-outline_lit_49: -2829555445294541221
+      bomb-walker-black_48px_top-down_no-outline_lit_5: -5863450112496683339
+      bomb-walker-black_48px_top-down_no-outline_lit_50: -8845748657687059059
+      bomb-walker-black_48px_top-down_no-outline_lit_51: -7808092282823316736
+      bomb-walker-black_48px_top-down_no-outline_lit_52: -847674742472274305
+      bomb-walker-black_48px_top-down_no-outline_lit_53: 1365079903146411906
+      bomb-walker-black_48px_top-down_no-outline_lit_54: -4222444728972560101
+      bomb-walker-black_48px_top-down_no-outline_lit_55: -151323819795272602
+      bomb-walker-black_48px_top-down_no-outline_lit_56: 3076028885437074029
+      bomb-walker-black_48px_top-down_no-outline_lit_57: 1409098570370780369
+      bomb-walker-black_48px_top-down_no-outline_lit_58: -3898654659075063851
+      bomb-walker-black_48px_top-down_no-outline_lit_59: 6814348582193874678
+      bomb-walker-black_48px_top-down_no-outline_lit_6: 1549200698049900889
+      bomb-walker-black_48px_top-down_no-outline_lit_60: 8991008633546411578
+      bomb-walker-black_48px_top-down_no-outline_lit_61: -89151842336173369
+      bomb-walker-black_48px_top-down_no-outline_lit_62: -4720665721337034530
+      bomb-walker-black_48px_top-down_no-outline_lit_63: -9031163997967210543
+      bomb-walker-black_48px_top-down_no-outline_lit_64: 2514201224705471387
+      bomb-walker-black_48px_top-down_no-outline_lit_65: 7471387965283505518
+      bomb-walker-black_48px_top-down_no-outline_lit_66: -4778514973463699052
+      bomb-walker-black_48px_top-down_no-outline_lit_67: -5497774158623643795
+      bomb-walker-black_48px_top-down_no-outline_lit_68: 4175937466028687229
+      bomb-walker-black_48px_top-down_no-outline_lit_69: -3970147730735670611
+      bomb-walker-black_48px_top-down_no-outline_lit_7: 4446054868544132057
+      bomb-walker-black_48px_top-down_no-outline_lit_70: -4586201757785394686
+      bomb-walker-black_48px_top-down_no-outline_lit_71: 1512320627066629416
+      bomb-walker-black_48px_top-down_no-outline_lit_72: -2162860441936841712
+      bomb-walker-black_48px_top-down_no-outline_lit_73: 6196467453532167241
+      bomb-walker-black_48px_top-down_no-outline_lit_74: -499377903387737535
+      bomb-walker-black_48px_top-down_no-outline_lit_75: 4378759148919104999
+      bomb-walker-black_48px_top-down_no-outline_lit_76: 1629285762781769568
+      bomb-walker-black_48px_top-down_no-outline_lit_77: 1482942990545850496
+      bomb-walker-black_48px_top-down_no-outline_lit_78: 6911493828941708780
+      bomb-walker-black_48px_top-down_no-outline_lit_79: 4438474207516015474
+      bomb-walker-black_48px_top-down_no-outline_lit_8: 9200666651580616855
+      bomb-walker-black_48px_top-down_no-outline_lit_80: 2507506917649477316
+      bomb-walker-black_48px_top-down_no-outline_lit_81: -5787807864239062621
+      bomb-walker-black_48px_top-down_no-outline_lit_82: -2763632565929462221
+      bomb-walker-black_48px_top-down_no-outline_lit_83: -1971093017194576161
+      bomb-walker-black_48px_top-down_no-outline_lit_84: 6796163384046299618
+      bomb-walker-black_48px_top-down_no-outline_lit_85: 7745000824309888427
+      bomb-walker-black_48px_top-down_no-outline_lit_86: -6452829990792550037
+      bomb-walker-black_48px_top-down_no-outline_lit_87: 6577280616776114824
+      bomb-walker-black_48px_top-down_no-outline_lit_88: 2345249146196508707
+      bomb-walker-black_48px_top-down_no-outline_lit_89: -7685732054559311973
+      bomb-walker-black_48px_top-down_no-outline_lit_9: -6559622398145045716
+      bomb-walker-black_48px_top-down_no-outline_lit_90: 6362974786415053699
+      bomb-walker-black_48px_top-down_no-outline_lit_91: -8909353676569973502
+      bomb-walker-black_48px_top-down_no-outline_lit_92: -1122426938190483747
+      bomb-walker-black_48px_top-down_no-outline_lit_93: -2521915076170138699
+      bomb-walker-black_48px_top-down_no-outline_lit_94: -5891080838477851602
+      bomb-walker-black_48px_top-down_no-outline_lit_95: -4183776311447089096
+      bomb-walker-black_48px_top-down_no-outline_lit_96: -8660907856142349231
+      bomb-walker-black_48px_top-down_no-outline_lit_97: -72982129322840227
+      bomb-walker-black_48px_top-down_no-outline_lit_98: 2899342993828937766
+      bomb-walker-black_48px_top-down_no-outline_lit_99: -4353039153542470913
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

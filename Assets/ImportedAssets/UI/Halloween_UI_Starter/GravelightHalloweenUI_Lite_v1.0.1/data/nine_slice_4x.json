@@ -1,0 +1,350 @@
+{
+ "_about": {
+  "pack": "Gravelight Halloween UI Lite v1.0",
+  "scale": 4,
+  "sheet": "sheets/<palette>/gravelight_halloween_ui_<palette>_4x.png (same layout for every palette)",
+  "rect": "x, y, w, h on the sheet; single PNGs are png/<palette>/4x/<category>/<name>.png",
+  "margins": "fixed border widths (left, top, right, bottom); corners are drawn 1:1",
+  "content": "insets for text / icons inside the sprite",
+  "stretch": "every edge and centre slice is uniform along its axis, so 'stretch' is pixel-perfect at any size"
+ },
+ "sprites": {
+  "panel_tombstone": {
+   "category": "panels",
+   "rect": [
+    8,
+    88,
+    136,
+    152
+   ],
+   "size": [
+    136,
+    152
+   ],
+   "margins": {
+    "left": 48,
+    "top": 60,
+    "right": 48,
+    "bottom": 36
+   },
+   "content": {
+    "left": 32,
+    "top": 44,
+    "right": 32,
+    "bottom": 36
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    100,
+    100
+   ],
+   "note": "tombstone: arched top, engraved border, crack, chip and moss in the corners"
+  },
+  "panel_cobweb": {
+   "category": "panels",
+   "rect": [
+    152,
+    88,
+    144,
+    128
+   ],
+   "size": [
+    144,
+    128
+   ],
+   "margins": {
+    "left": 64,
+    "top": 64,
+    "right": 64,
+    "bottom": 16
+   },
+   "content": {
+    "left": 20,
+    "top": 20,
+    "right": 20,
+    "bottom": 20
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    132,
+    84
+   ],
+   "note": "dark frame with cobwebs in both top corners (text may run between the webs)"
+  },
+  "button_pumpkin_normal": {
+   "category": "buttons",
+   "rect": [
+    8,
+    256,
+    72,
+    64
+   ],
+   "size": [
+    72,
+    64
+   ],
+   "margins": {
+    "left": 20,
+    "top": 20,
+    "right": 20,
+    "bottom": 20
+   },
+   "content": {
+    "left": 16,
+    "top": 12,
+    "right": 16,
+    "bottom": 12
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    44,
+    44
+   ],
+   "note": "pumpkin orange, rib grooves at both ends (primary / start)"
+  },
+  "button_pumpkin_hover": {
+   "category": "buttons",
+   "rect": [
+    88,
+    256,
+    72,
+    64
+   ],
+   "size": [
+    72,
+    64
+   ],
+   "margins": {
+    "left": 20,
+    "top": 20,
+    "right": 20,
+    "bottom": 20
+   },
+   "content": {
+    "left": 16,
+    "top": 8,
+    "right": 16,
+    "bottom": 16
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    44,
+    44
+   ],
+   "note": "pumpkin orange, rib grooves at both ends (primary / start)"
+  },
+  "button_pumpkin_pressed": {
+   "category": "buttons",
+   "rect": [
+    168,
+    256,
+    72,
+    64
+   ],
+   "size": [
+    72,
+    64
+   ],
+   "margins": {
+    "left": 20,
+    "top": 20,
+    "right": 20,
+    "bottom": 20
+   },
+   "content": {
+    "left": 16,
+    "top": 16,
+    "right": 16,
+    "bottom": 8
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    44,
+    44
+   ],
+   "note": "pumpkin orange, rib grooves at both ends (primary / start)"
+  },
+  "button_pumpkin_disabled": {
+   "category": "buttons",
+   "rect": [
+    248,
+    256,
+    72,
+    64
+   ],
+   "size": [
+    72,
+    64
+   ],
+   "margins": {
+    "left": 20,
+    "top": 20,
+    "right": 20,
+    "bottom": 20
+   },
+   "content": {
+    "left": 16,
+    "top": 12,
+    "right": 16,
+    "bottom": 12
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    44,
+    44
+   ],
+   "note": "pumpkin orange, rib grooves at both ends (primary / start)"
+  },
+  "bar_pumpkin_hp_frame": {
+   "category": "bars",
+   "rect": [
+    8,
+    336,
+    120,
+    48
+   ],
+   "size": [
+    120,
+    48
+   ],
+   "margins": {
+    "left": 44,
+    "top": 20,
+    "right": 44,
+    "bottom": 24
+   },
+   "content": {
+    "left": 0,
+    "top": 0,
+    "right": 0,
+    "bottom": 0
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    92,
+    48
+   ],
+   "note": "pumpkin HP: jack-o'-lantern cap on the left, 4 px fill"
+  },
+  "bar_pumpkin_hp_fill": {
+   "category": "bars",
+   "rect": [
+    136,
+    336,
+    32,
+    16
+   ],
+   "size": [
+    32,
+    16
+   ],
+   "margins": {
+    "left": 4,
+    "top": 4,
+    "right": 4,
+    "bottom": 4
+   },
+   "content": {
+    "left": 0,
+    "top": 0,
+    "right": 0,
+    "bottom": 0
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    12,
+    12
+   ]
+  },
+  "bar_pumpkin_hp_ghost": {
+   "category": "bars",
+   "rect": [
+    176,
+    336,
+    32,
+    16
+   ],
+   "size": [
+    32,
+    16
+   ],
+   "margins": {
+    "left": 4,
+    "top": 4,
+    "right": 4,
+    "bottom": 4
+   },
+   "content": {
+    "left": 0,
+    "top": 0,
+    "right": 0,
+    "bottom": 0
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    12,
+    12
+   ]
+  },
+  "bar_pumpkin_hp_flash": {
+   "category": "bars",
+   "rect": [
+    216,
+    336,
+    120,
+    48
+   ],
+   "size": [
+    120,
+    48
+   ],
+   "margins": {
+    "left": 44,
+    "top": 20,
+    "right": 44,
+    "bottom": 24
+   },
+   "content": {
+    "left": 0,
+    "top": 0,
+    "right": 0,
+    "bottom": 0
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    92,
+    48
+   ]
+  }
+ }
+}

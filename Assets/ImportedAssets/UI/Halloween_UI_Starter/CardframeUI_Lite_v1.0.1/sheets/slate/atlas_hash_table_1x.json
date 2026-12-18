@@ -1,0 +1,115 @@
+{
+ "frames": {
+  "table_felt_green": {
+   "frame": {
+    "x": 2,
+    "y": 2,
+    "w": 24,
+    "h": 24
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 24,
+    "h": 24
+   },
+   "sourceSize": {
+    "w": 24,
+    "h": 24
+   }
+  },
+  "end_turn_normal": {
+   "frame": {
+    "x": 2,
+    "y": 30,
+    "w": 48,
+    "h": 18
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 18
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 18
+   }
+  },
+  "end_turn_hover": {
+   "frame": {
+    "x": 52,
+    "y": 30,
+    "w": 48,
+    "h": 18
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 18
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 18
+   }
+  },
+  "end_turn_pressed": {
+   "frame": {
+    "x": 102,
+    "y": 30,
+    "w": 48,
+    "h": 18
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 18
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 18
+   }
+  },
+  "end_turn_disabled": {
+   "frame": {
+    "x": 152,
+    "y": 30,
+    "w": 48,
+    "h": 18
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 18
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 18
+   }
+  }
+ },
+ "meta": {
+  "app": "Cardframe UI gen.py",
+  "version": "1.0",
+  "image": "cardframe_ui_table_slate_1x.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 512,
+   "h": 52
+  },
+  "scale": "1"
+ }
+}

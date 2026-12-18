@@ -1,0 +1,587 @@
+fileFormatVersion: 2
+guid: 498db2ec91b05484fa3b61c3a52cf3bb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4782523253808200228
+    second: biter-plant-red_32px_scroller_outline_shine_0
+  - first:
+      213: 5419320998428785703
+    second: biter-plant-red_32px_scroller_outline_shine_1
+  - first:
+      213: -8035156812644925293
+    second: biter-plant-red_32px_scroller_outline_shine_2
+  - first:
+      213: 4554127514829524899
+    second: biter-plant-red_32px_scroller_outline_shine_3
+  - first:
+      213: -1980507684503391208
+    second: biter-plant-red_32px_scroller_outline_shine_4
+  - first:
+      213: -143567053766762548
+    second: biter-plant-red_32px_scroller_outline_shine_5
+  - first:
+      213: 7509715111400644747
+    second: biter-plant-red_32px_scroller_outline_shine_6
+  - first:
+      213: -2302107479369265001
+    second: biter-plant-red_32px_scroller_outline_shine_7
+  - first:
+      213: 315972027751912755
+    second: biter-plant-red_32px_scroller_outline_shine_8
+  - first:
+      213: -3701411244329390658
+    second: biter-plant-red_32px_scroller_outline_shine_9
+  - first:
+      213: 5135732124600605917
+    second: biter-plant-red_32px_scroller_outline_shine_10
+  - first:
+      213: 9157737154588830662
+    second: biter-plant-red_32px_scroller_outline_shine_11
+  - first:
+      213: -2252278450277304560
+    second: biter-plant-red_32px_scroller_outline_shine_12
+  - first:
+      213: -3147785106961774363
+    second: biter-plant-red_32px_scroller_outline_shine_13
+  - first:
+      213: -6725551964841527463
+    second: biter-plant-red_32px_scroller_outline_shine_14
+  - first:
+      213: 6904545017109785392
+    second: biter-plant-red_32px_scroller_outline_shine_15
+  - first:
+      213: -2589148265962751884
+    second: biter-plant-red_32px_scroller_outline_shine_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: biter-plant-red_32px_scroller_outline_shine_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 149
+        width: 103
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd587b6807011adb0800000000000000
+      internalID: -4782523253808200228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: biter-plant-red_32px_scroller_outline_shine_1
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 341
+        width: 14
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72cb92b3cbb453b40800000000000000
+      internalID: 5419320998428785703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: biter-plant-red_32px_scroller_outline_shine_2
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 244
+        width: 113
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3904db373736d7090800000000000000
+      internalID: -8035156812644925293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: biter-plant-red_32px_scroller_outline_shine_3
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 363
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3af0f3f88d2833f30800000000000000
+      internalID: 4554127514829524899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: biter-plant-red_32px_scroller_outline_shine_4
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 308
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8147e3e01c2d384e0800000000000000
+      internalID: -1980507684503391208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: biter-plant-red_32px_scroller_outline_shine_5
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 310
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccf58c67682f10ef0800000000000000
+      internalID: -143567053766762548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: biter-plant-red_32px_scroller_outline_shine_6
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 15
+        width: 138
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b802b6b0b1ed73860800000000000000
+      internalID: 7509715111400644747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: biter-plant-red_32px_scroller_outline_shine_7
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 210
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 790dc61d1754d00e0800000000000000
+      internalID: -2302107479369265001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: biter-plant-red_32px_scroller_outline_shine_8
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 179
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 335dc1992ee826400800000000000000
+      internalID: 315972027751912755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: biter-plant-red_32px_scroller_outline_shine_9
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 149
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebd2c1e8512f1acc0800000000000000
+      internalID: -3701411244329390658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: biter-plant-red_32px_scroller_outline_shine_10
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 149
+        width: 33
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddc91643829c54740800000000000000
+      internalID: 5135732124600605917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: biter-plant-red_32px_scroller_outline_shine_11
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 19
+        width: 77
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cbe9ad1c61d61f70800000000000000
+      internalID: 9157737154588830662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: biter-plant-red_32px_scroller_outline_shine_12
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 108
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01734fbbeac4eb0e0800000000000000
+      internalID: -2252278450277304560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: biter-plant-red_32px_scroller_outline_shine_13
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 83
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e847467f12d054d0800000000000000
+      internalID: -3147785106961774363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: biter-plant-red_32px_scroller_outline_shine_14
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 84
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 957b0391f1a0aa2a0800000000000000
+      internalID: -6725551964841527463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: biter-plant-red_32px_scroller_outline_shine_15
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 52
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03ba5887c1fd1df50800000000000000
+      internalID: 6904545017109785392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: biter-plant-red_32px_scroller_outline_shine_16
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 52
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 478b878be5f711cd0800000000000000
+      internalID: -2589148265962751884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      biter-plant-red_32px_scroller_outline_shine_0: -4782523253808200228
+      biter-plant-red_32px_scroller_outline_shine_1: 5419320998428785703
+      biter-plant-red_32px_scroller_outline_shine_10: 5135732124600605917
+      biter-plant-red_32px_scroller_outline_shine_11: 9157737154588830662
+      biter-plant-red_32px_scroller_outline_shine_12: -2252278450277304560
+      biter-plant-red_32px_scroller_outline_shine_13: -3147785106961774363
+      biter-plant-red_32px_scroller_outline_shine_14: -6725551964841527463
+      biter-plant-red_32px_scroller_outline_shine_15: 6904545017109785392
+      biter-plant-red_32px_scroller_outline_shine_16: -2589148265962751884
+      biter-plant-red_32px_scroller_outline_shine_2: -8035156812644925293
+      biter-plant-red_32px_scroller_outline_shine_3: 4554127514829524899
+      biter-plant-red_32px_scroller_outline_shine_4: -1980507684503391208
+      biter-plant-red_32px_scroller_outline_shine_5: -143567053766762548
+      biter-plant-red_32px_scroller_outline_shine_6: 7509715111400644747
+      biter-plant-red_32px_scroller_outline_shine_7: -2302107479369265001
+      biter-plant-red_32px_scroller_outline_shine_8: 315972027751912755
+      biter-plant-red_32px_scroller_outline_shine_9: -3701411244329390658
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

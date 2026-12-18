@@ -1,0 +1,2355 @@
+fileFormatVersion: 2
+guid: eecf1c55cb1648d4db6621daac3182a5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6264185318628928235
+    second: player-vampire_0
+  - first:
+      213: -4938204347534166147
+    second: player-vampire_1
+  - first:
+      213: 961994194348922039
+    second: player-vampire_2
+  - first:
+      213: 2662826647420129173
+    second: player-vampire_3
+  - first:
+      213: 722985834130011343
+    second: player-vampire_4
+  - first:
+      213: -8306496573712835601
+    second: player-vampire_5
+  - first:
+      213: 3334252487230481446
+    second: player-vampire_6
+  - first:
+      213: 7900161768113959579
+    second: player-vampire_7
+  - first:
+      213: 2186874938002649315
+    second: player-vampire_8
+  - first:
+      213: -6432464763010769738
+    second: player-vampire_9
+  - first:
+      213: -3400184078323616788
+    second: player-vampire_10
+  - first:
+      213: 6916733221985177136
+    second: player-vampire_11
+  - first:
+      213: 7353985276082417676
+    second: player-vampire_12
+  - first:
+      213: -1433017296802535682
+    second: player-vampire_13
+  - first:
+      213: -883628835454967482
+    second: player-vampire_14
+  - first:
+      213: -9094371034415075081
+    second: player-vampire_15
+  - first:
+      213: -7027714312332258805
+    second: player-vampire_16
+  - first:
+      213: -8648890562685106076
+    second: player-vampire_17
+  - first:
+      213: -5285169970444878552
+    second: player-vampire_18
+  - first:
+      213: 8445573770239061637
+    second: player-vampire_19
+  - first:
+      213: 5723780083303603012
+    second: player-vampire_20
+  - first:
+      213: 5497762889589412788
+    second: player-vampire_21
+  - first:
+      213: 6194413230104073248
+    second: player-vampire_22
+  - first:
+      213: -6690265426041031769
+    second: player-vampire_23
+  - first:
+      213: 589107250314050832
+    second: player-vampire_24
+  - first:
+      213: -5031676642394578672
+    second: player-vampire_25
+  - first:
+      213: -6848260842931711566
+    second: player-vampire_26
+  - first:
+      213: -7216610317194244664
+    second: player-vampire_27
+  - first:
+      213: -7386242745307018457
+    second: player-vampire_28
+  - first:
+      213: 6116584323883957380
+    second: player-vampire_29
+  - first:
+      213: 5133145354681970054
+    second: player-vampire_30
+  - first:
+      213: 110390673678620346
+    second: player-vampire_31
+  - first:
+      213: 2784651117351074374
+    second: player-vampire_32
+  - first:
+      213: 5382309219528455153
+    second: player-vampire_33
+  - first:
+      213: -5388121338173945220
+    second: player-vampire_34
+  - first:
+      213: -3340835238706000987
+    second: player-vampire_35
+  - first:
+      213: -368446199506737885
+    second: player-vampire_36
+  - first:
+      213: -559967735340505455
+    second: player-vampire_37
+  - first:
+      213: -7868891134436895627
+    second: player-vampire_38
+  - first:
+      213: -5822281643535011126
+    second: player-vampire_39
+  - first:
+      213: -4011100785782870062
+    second: player-vampire_40
+  - first:
+      213: -1434070558265142555
+    second: player-vampire_41
+  - first:
+      213: 5149414890260277736
+    second: player-vampire_42
+  - first:
+      213: -5492608313803190708
+    second: player-vampire_43
+  - first:
+      213: -402881296860652317
+    second: player-vampire_44
+  - first:
+      213: -6253098678770507100
+    second: player-vampire_45
+  - first:
+      213: -4206796133143654443
+    second: player-vampire_46
+  - first:
+      213: 8391345023743923897
+    second: player-vampire_47
+  - first:
+      213: 4103518874053332698
+    second: player-vampire_48
+  - first:
+      213: 3231303148433175619
+    second: player-vampire_49
+  - first:
+      213: 3110702346376145461
+    second: player-vampire_50
+  - first:
+      213: 2714220157538164744
+    second: player-vampire_51
+  - first:
+      213: -5637157437749295138
+    second: player-vampire_52
+  - first:
+      213: 5502951376510817423
+    second: player-vampire_53
+  - first:
+      213: -4528871104374735014
+    second: player-vampire_54
+  - first:
+      213: 6212126301926344180
+    second: player-vampire_55
+  - first:
+      213: -7526161028641218730
+    second: player-vampire_56
+  - first:
+      213: -3980753484441377450
+    second: player-vampire_57
+  - first:
+      213: -6737052520350475342
+    second: player-vampire_58
+  - first:
+      213: 4385659909392142482
+    second: player-vampire_59
+  - first:
+      213: 6681949560147740384
+    second: player-vampire_60
+  - first:
+      213: 1961887518627112662
+    second: player-vampire_61
+  - first:
+      213: 7336294193233030829
+    second: player-vampire_62
+  - first:
+      213: -2612697991749208152
+    second: player-vampire_63
+  - first:
+      213: 7122751753815610071
+    second: player-vampire_64
+  - first:
+      213: 3270600407018762012
+    second: player-vampire_65
+  - first:
+      213: 6159816872929527152
+    second: player-vampire_66
+  - first:
+      213: 5359529388624326617
+    second: player-vampire_67
+  - first:
+      213: 1122214890701447277
+    second: player-vampire_68
+  - first:
+      213: -8452808338217225692
+    second: player-vampire_69
+  - first:
+      213: -3651749107844084248
+    second: player-vampire_70
+  - first:
+      213: 4905001019091094009
+    second: player-vampire_71
+  - first:
+      213: 4127855206540112423
+    second: player-vampire_72
+  - first:
+      213: 8880734827822760270
+    second: player-vampire_73
+  - first:
+      213: -8844076504179306485
+    second: player-vampire_74
+  - first:
+      213: 187273949344722715
+    second: player-vampire_75
+  - first:
+      213: 7442771386236139648
+    second: player-vampire_76
+  - first:
+      213: 4050945095744501291
+    second: player-vampire_77
+  - first:
+      213: 3325894420573862711
+    second: player-vampire_78
+  - first:
+      213: 4028843180634506014
+    second: player-vampire_79
+  - first:
+      213: 631514261423124100
+    second: player-vampire_80
+  - first:
+      213: -7000606319442097429
+    second: player-vampire_81
+  - first:
+      213: 8972745278178155237
+    second: player-vampire_82
+  - first:
+      213: 6050091946622751923
+    second: player-vampire_83
+  - first:
+      213: 777888433319019218
+    second: player-vampire_84
+  - first:
+      213: -6669099362261981519
+    second: player-vampire_85
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: player-vampire_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2979
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bea2814bb5bdee650800000000000000
+      internalID: 6264185318628928235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_1
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 2883
+        width: 54
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d77bfe44f49f77bb0800000000000000
+      internalID: -4938204347534166147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_2
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 2883
+        width: 54
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b4d7267f90b95d00800000000000000
+      internalID: 961994194348922039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_3
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 2883
+        width: 54
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59fcbe14ab244f420800000000000000
+      internalID: 2662826647420129173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_4
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 2883
+        width: 54
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc475fc19cf880a00800000000000000
+      internalID: 722985834130011343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2787
+        width: 53
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: febd8db306569bc80800000000000000
+      internalID: -8306496573712835601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_6
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 2787
+        width: 54
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 624e5d4b8f4a54e20800000000000000
+      internalID: 3334252487230481446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_7
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 2787
+        width: 54
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b92fd80754303ad60800000000000000
+      internalID: 7900161768113959579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_8
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 2787
+        width: 54
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e03ad76b27595e10800000000000000
+      internalID: 2186874938002649315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2691
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bc9682f06b4bb6a0800000000000000
+      internalID: -6432464763010769738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2591
+        width: 384
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce3f490889e10d0d0800000000000000
+      internalID: -3400184078323616788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_11
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 2499
+        width: 58
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03ec19e083c2dff50800000000000000
+      internalID: 6916733221985177136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_12
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 2499
+        width: 54
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c00785045aa9e0660800000000000000
+      internalID: 7353985276082417676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_13
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 2499
+        width: 54
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef6281b6c56ec1ce0800000000000000
+      internalID: -1433017296802535682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_14
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 2499
+        width: 54
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6412a6d7148bcb3f0800000000000000
+      internalID: -883628835454967482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_15
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 2499
+        width: 54
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f0761e6abd4ac180800000000000000
+      internalID: -9094371034415075081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_16
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 2499
+        width: 53
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b02d18e311b887e90800000000000000
+      internalID: -7027714312332258805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2403
+        width: 57
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4680de56bd7f8f780800000000000000
+      internalID: -8648890562685106076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_18
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 2403
+        width: 54
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82d3216f9ed47a6b0800000000000000
+      internalID: -5285169970444878552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_19
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 2403
+        width: 54
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ea473f894b43570800000000000000
+      internalID: 8445573770239061637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_20
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 2403
+        width: 54
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44b54cde8a3fe6f40800000000000000
+      internalID: 5723780083303603012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_21
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 2403
+        width: 54
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b35d4d383afb4c40800000000000000
+      internalID: 5497762889589412788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_22
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 2403
+        width: 54
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 024555c630af6f550800000000000000
+      internalID: 6194413230104073248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2303
+        width: 384
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a33fb3aa076723a0800000000000000
+      internalID: -6690265426041031769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2207
+        width: 384
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01d73954cedec2800800000000000000
+      internalID: 589107250314050832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_25
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 2115
+        width: 62
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 011e071b0c4eb2ab0800000000000000
+      internalID: -5031676642394578672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_26
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 2115
+        width: 58
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b196d70c0716f0a0800000000000000
+      internalID: -6848260842931711566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_27
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 2115
+        width: 58
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cdc739d62379db90800000000000000
+      internalID: -7216610317194244664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_28
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 2115
+        width: 58
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72b4b2d6b5bce7990800000000000000
+      internalID: -7386242745307018457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_29
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 2115
+        width: 58
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48c73d7190972e450800000000000000
+      internalID: 6116584323883957380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_30
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 2115
+        width: 57
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68de346e0889c3740800000000000000
+      internalID: 5133145354681970054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2019
+        width: 61
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab6512b9bbf288100800000000000000
+      internalID: 110390673678620346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_32
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 2019
+        width: 58
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64afa11007115a620800000000000000
+      internalID: 2784651117351074374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_33
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 2019
+        width: 58
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f3bd4de7bdc1ba40800000000000000
+      internalID: 5382309219528455153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_34
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 2019
+        width: 58
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a807fb03c8935b0800000000000000
+      internalID: -5388121338173945220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_35
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 2019
+        width: 58
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ab42d70d08f2a1d0800000000000000
+      internalID: -3340835238706000987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_36
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 2019
+        width: 58
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 325ee87322403eaf0800000000000000
+      internalID: -368446199506737885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_37
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1919
+        width: 384
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1966951cf489a38f0800000000000000
+      internalID: -559967735340505455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_38
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1823
+        width: 384
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5741ba354351cc290800000000000000
+      internalID: -7868891134436895627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1731
+        width: 384
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac271d661b9133fa0800000000000000
+      internalID: -5822281643535011126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1635
+        width: 384
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2df2f194615b558c0800000000000000
+      internalID: -4011100785782870062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_41
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1535
+        width: 384
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e292cfdc68291ce0800000000000000
+      internalID: -1434070558265142555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1443
+        width: 257
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e922175f85667740800000000000000
+      internalID: 5149414890260277736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_43
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 1347
+        width: 62
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4e4765f6d556c3b0800000000000000
+      internalID: -5492608313803190708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_44
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 1347
+        width: 62
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ecd8f5589da86af0800000000000000
+      internalID: -402881296860652317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_45
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 1347
+        width: 62
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a26b6ac1e78839a0800000000000000
+      internalID: -6253098678770507100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_46
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 1347
+        width: 62
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5df4c7994357e95c0800000000000000
+      internalID: -4206796133143654443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_47
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1251
+        width: 61
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b69ffff6db047470800000000000000
+      internalID: 8391345023743923897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_48
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 1251
+        width: 62
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ade4f01bca0a2f830800000000000000
+      internalID: 4103518874053332698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_49
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 1251
+        width: 62
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 344f5f3e715e7dc20800000000000000
+      internalID: 3231303148433175619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_50
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 1251
+        width: 62
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53a69b58d4f6b2b20800000000000000
+      internalID: 3110702346376145461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_51
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1159
+        width: 257
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 800644c4ad8daa520800000000000000
+      internalID: 2714220157538164744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_52
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1059
+        width: 384
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed780046d2bc4c1b0800000000000000
+      internalID: -5637157437749295138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_53
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 963
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f849c2dfe196e5c40800000000000000
+      internalID: 5502951376510817423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_54
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 963
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5f763eb9b73621c0800000000000000
+      internalID: -4528871104374735014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_55
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 963
+        width: 58
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f54e2655f7e53650800000000000000
+      internalID: 6212126301926344180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_56
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 963
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65f93757b64bd8790800000000000000
+      internalID: -7526161028641218730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_57
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 963
+        width: 58
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 655297dfbc581c8c0800000000000000
+      internalID: -3980753484441377450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_58
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 963
+        width: 61
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bb1c5b5d6e2182a0800000000000000
+      internalID: -6737052520350475342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_59
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 867
+        width: 61
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2909dfc837efcdc30800000000000000
+      internalID: 4385659909392142482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_60
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 867
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e60fa3f8bd0bbc50800000000000000
+      internalID: 6681949560147740384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_61
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 867
+        width: 58
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d6aa0dbd460a3b10800000000000000
+      internalID: 1961887518627112662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_62
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 867
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dae6a6b03b0cfc560800000000000000
+      internalID: 7336294193233030829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_63
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 867
+        width: 58
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a77968e405ddbbd0800000000000000
+      internalID: -2612697991749208152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_64
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 867
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d2587d6bf819d260800000000000000
+      internalID: 7122751753815610071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_65
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 771
+        width: 384
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1fe996edb1836d20800000000000000
+      internalID: 3270600407018762012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_66
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 675
+        width: 384
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0750c605fc01c7550800000000000000
+      internalID: 6159816872929527152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_67
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 579
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9df283c359fd06a40800000000000000
+      internalID: 5359529388624326617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_68
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 579
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d60e9e15f78e29f00800000000000000
+      internalID: 1122214890701447277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_69
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 579
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4223a1ee99791ba80800000000000000
+      internalID: -8452808338217225692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_70
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 579
+        width: 62
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ed8a12c881625dc0800000000000000
+      internalID: -3651749107844084248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_71
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 579
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f98ad56070121440800000000000000
+      internalID: 4905001019091094009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_72
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 579
+        width: 61
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 722f116a076194930800000000000000
+      internalID: 4127855206540112423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_73
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 483
+        width: 61
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e41c0d41645be3b70800000000000000
+      internalID: 8880734827822760270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_74
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 483
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0093020747834580800000000000000
+      internalID: -8844076504179306485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_75
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 483
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1f606a2aa4599200800000000000000
+      internalID: 187273949344722715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_76
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 483
+        width: 62
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 088fb0d64290a4760800000000000000
+      internalID: 7442771386236139648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_77
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 483
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b26367c0a19d73830800000000000000
+      internalID: 4050945095744501291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_78
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 483
+        width: 62
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73b32caaa53f72e20800000000000000
+      internalID: 3325894420573862711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_79
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 387
+        width: 384
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e13897de68359e730800000000000000
+      internalID: 4028843180634506014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_80
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 287
+        width: 384
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48ee7b6ffd693c800800000000000000
+      internalID: 631514261423124100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_81
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 191
+        width: 321
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bea8c4da4a9d8de90800000000000000
+      internalID: -7000606319442097429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_82
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 195
+        width: 65
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ea5fd57a48958c70800000000000000
+      internalID: 8972745278178155237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_83
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 99
+        width: 65
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b496e8129e36f350800000000000000
+      internalID: 6050091946622751923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_84
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 95
+        width: 321
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d28dde986d9bca00800000000000000
+      internalID: 777888433319019218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-vampire_85
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 384
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b62794e6799273a0800000000000000
+      internalID: -6669099362261981519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      player-vampire_0: 6264185318628928235
+      player-vampire_1: -4938204347534166147
+      player-vampire_10: -3400184078323616788
+      player-vampire_11: 6916733221985177136
+      player-vampire_12: 7353985276082417676
+      player-vampire_13: -1433017296802535682
+      player-vampire_14: -883628835454967482
+      player-vampire_15: -9094371034415075081
+      player-vampire_16: -7027714312332258805
+      player-vampire_17: -8648890562685106076
+      player-vampire_18: -5285169970444878552
+      player-vampire_19: 8445573770239061637
+      player-vampire_2: 961994194348922039
+      player-vampire_20: 5723780083303603012
+      player-vampire_21: 5497762889589412788
+      player-vampire_22: 6194413230104073248
+      player-vampire_23: -6690265426041031769
+      player-vampire_24: 589107250314050832
+      player-vampire_25: -5031676642394578672
+      player-vampire_26: -6848260842931711566
+      player-vampire_27: -7216610317194244664
+      player-vampire_28: -7386242745307018457
+      player-vampire_29: 6116584323883957380
+      player-vampire_3: 2662826647420129173
+      player-vampire_30: 5133145354681970054
+      player-vampire_31: 110390673678620346
+      player-vampire_32: 2784651117351074374
+      player-vampire_33: 5382309219528455153
+      player-vampire_34: -5388121338173945220
+      player-vampire_35: -3340835238706000987
+      player-vampire_36: -368446199506737885
+      player-vampire_37: -559967735340505455
+      player-vampire_38: -7868891134436895627
+      player-vampire_39: -5822281643535011126
+      player-vampire_4: 722985834130011343
+      player-vampire_40: -4011100785782870062
+      player-vampire_41: -1434070558265142555
+      player-vampire_42: 5149414890260277736
+      player-vampire_43: -5492608313803190708
+      player-vampire_44: -402881296860652317
+      player-vampire_45: -6253098678770507100
+      player-vampire_46: -4206796133143654443
+      player-vampire_47: 8391345023743923897
+      player-vampire_48: 4103518874053332698
+      player-vampire_49: 3231303148433175619
+      player-vampire_5: -8306496573712835601
+      player-vampire_50: 3110702346376145461
+      player-vampire_51: 2714220157538164744
+      player-vampire_52: -5637157437749295138
+      player-vampire_53: 5502951376510817423
+      player-vampire_54: -4528871104374735014
+      player-vampire_55: 6212126301926344180
+      player-vampire_56: -7526161028641218730
+      player-vampire_57: -3980753484441377450
+      player-vampire_58: -6737052520350475342
+      player-vampire_59: 4385659909392142482
+      player-vampire_6: 3334252487230481446
+      player-vampire_60: 6681949560147740384
+      player-vampire_61: 1961887518627112662
+      player-vampire_62: 7336294193233030829
+      player-vampire_63: -2612697991749208152
+      player-vampire_64: 7122751753815610071
+      player-vampire_65: 3270600407018762012
+      player-vampire_66: 6159816872929527152
+      player-vampire_67: 5359529388624326617
+      player-vampire_68: 1122214890701447277
+      player-vampire_69: -8452808338217225692
+      player-vampire_7: 7900161768113959579
+      player-vampire_70: -3651749107844084248
+      player-vampire_71: 4905001019091094009
+      player-vampire_72: 4127855206540112423
+      player-vampire_73: 8880734827822760270
+      player-vampire_74: -8844076504179306485
+      player-vampire_75: 187273949344722715
+      player-vampire_76: 7442771386236139648
+      player-vampire_77: 4050945095744501291
+      player-vampire_78: 3325894420573862711
+      player-vampire_79: 4028843180634506014
+      player-vampire_8: 2186874938002649315
+      player-vampire_80: 631514261423124100
+      player-vampire_81: -7000606319442097429
+      player-vampire_82: 8972745278178155237
+      player-vampire_83: 6050091946622751923
+      player-vampire_84: 777888433319019218
+      player-vampire_85: -6669099362261981519
+      player-vampire_9: -6432464763010769738
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1391 @@
+{
+ "tile_size": 16,
+ "columns": 16,
+ "mask_bits": {
+  "n": 1,
+  "ne": 2,
+  "e": 4,
+  "se": 8,
+  "s": 16,
+  "sw": 32,
+  "w": 64,
+  "nw": 128
+ },
+ "note": "47-piece blob autotiles (same engine as Cozy Town): cemetery gravel path over autumn grass, and autumn grass-with-leaves over soil. Plus orchard furrows and 4 fog frames.",
+ "tiles": [
+  {
+   "index": 0,
+   "name": "cemetery-path-e-se-s",
+   "col": 0,
+   "row": 0,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "e",
+    "se",
+    "s"
+   ],
+   "mask_bits": 28
+  },
+  {
+   "index": 1,
+   "name": "cemetery-path-e-se-s-sw-w",
+   "col": 1,
+   "row": 0,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "e",
+    "se",
+    "s",
+    "sw",
+    "w"
+   ],
+   "mask_bits": 124
+  },
+  {
+   "index": 2,
+   "name": "cemetery-path-s-sw-w",
+   "col": 2,
+   "row": 0,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "s",
+    "sw",
+    "w"
+   ],
+   "mask_bits": 112
+  },
+  {
+   "index": 3,
+   "name": "cemetery-path-n-ne-e-se-s",
+   "col": 3,
+   "row": 0,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "n",
+    "ne",
+    "e",
+    "se",
+    "s"
+   ],
+   "mask_bits": 31
+  },
+  {
+   "index": 4,
+   "name": "cemetery-path-n-ne-e-se-s-sw-w-nw",
+   "col": 4,
+   "row": 0,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "n",
+    "ne",
+    "e",
+    "se",
+    "s",
+    "sw",
+    "w",
+    "nw"
+   ],
+   "mask_bits": 255
+  },
+  {
+   "index": 5,
+   "name": "cemetery-path-n-s-sw-w-nw",
+   "col": 5,
+   "row": 0,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "n",
+    "s",
+    "sw",
+    "w",
+    "nw"
+   ],
+   "mask_bits": 241
+  },
+  {
+   "index": 6,
+   "name": "cemetery-path-n-ne-e",
+   "col": 6,
+   "row": 0,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "n",
+    "ne",
+    "e"
+   ],
+   "mask_bits": 7
+  },
+  {
+   "index": 7,
+   "name": "cemetery-path-n-ne-e-w-nw",
+   "col": 7,
+   "row": 0,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "n",
+    "ne",
+    "e",
+    "w",
+    "nw"
+   ],
+   "mask_bits": 199
+  },
+  {
+   "index": 8,
+   "name": "cemetery-path-n-w-nw",
+   "col": 8,
+   "row": 0,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "n",
+    "w",
+    "nw"
+   ],
+   "mask_bits": 193
+  },
+  {
+   "index": 9,
+   "name": "cemetery-path-e",
+   "col": 9,
+   "row": 0,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "e"
+   ],
+   "mask_bits": 4
+  },
+  {
+   "index": 10,
+   "name": "cemetery-path-e-w",
+   "col": 10,
+   "row": 0,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "e",
+    "w"
+   ],
+   "mask_bits": 68
+  },
+  {
+   "index": 11,
+   "name": "cemetery-path-w",
+   "col": 11,
+   "row": 0,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "w"
+   ],
+   "mask_bits": 64
+  },
+  {
+   "index": 12,
+   "name": "cemetery-path-s",
+   "col": 12,
+   "row": 0,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "s"
+   ],
+   "mask_bits": 16
+  },
+  {
+   "index": 13,
+   "name": "cemetery-path-n-s",
+   "col": 13,
+   "row": 0,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "n",
+    "s"
+   ],
+   "mask_bits": 17
+  },
+  {
+   "index": 14,
+   "name": "cemetery-path-n",
+   "col": 14,
+   "row": 0,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "n"
+   ],
+   "mask_bits": 1
+  },
+  {
+   "index": 15,
+   "name": "cemetery-path-none",
+   "col": 15,
+   "row": 0,
+   "autotile": "cemetery-path",
+   "same_neighbors": [],
+   "mask_bits": 0
+  },
+  {
+   "index": 16,
+   "name": "cemetery-path-n-ne-e-se-s-sw-w",
+   "col": 0,
+   "row": 1,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "n",
+    "ne",
+    "e",
+    "se",
+    "s",
+    "sw",
+    "w"
+   ],
+   "mask_bits": 127
+  },
+  {
+   "index": 17,
+   "name": "cemetery-path-n-e-se-s-sw-w-nw",
+   "col": 1,
+   "row": 1,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "n",
+    "e",
+    "se",
+    "s",
+    "sw",
+    "w",
+    "nw"
+   ],
+   "mask_bits": 253
+  },
+  {
+   "index": 18,
+   "name": "cemetery-path-n-ne-e-se-s-w-nw",
+   "col": 2,
+   "row": 1,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "n",
+    "ne",
+    "e",
+    "se",
+    "s",
+    "w",
+    "nw"
+   ],
+   "mask_bits": 223
+  },
+  {
+   "index": 19,
+   "name": "cemetery-path-n-ne-e-s-sw-w-nw",
+   "col": 3,
+   "row": 1,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "n",
+    "ne",
+    "e",
+    "s",
+    "sw",
+    "w",
+    "nw"
+   ],
+   "mask_bits": 247
+  },
+  {
+   "index": 20,
+   "name": "cemetery-path-n-e-se-s-sw-w",
+   "col": 4,
+   "row": 1,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "n",
+    "e",
+    "se",
+    "s",
+    "sw",
+    "w"
+   ],
+   "mask_bits": 125
+  },
+  {
+   "index": 21,
+   "name": "cemetery-path-n-ne-e-s-w-nw",
+   "col": 5,
+   "row": 1,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "n",
+    "ne",
+    "e",
+    "s",
+    "w",
+    "nw"
+   ],
+   "mask_bits": 215
+  },
+  {
+   "index": 22,
+   "name": "cemetery-path-n-ne-e-se-s-w",
+   "col": 6,
+   "row": 1,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "n",
+    "ne",
+    "e",
+    "se",
+    "s",
+    "w"
+   ],
+   "mask_bits": 95
+  },
+  {
+   "index": 23,
+   "name": "cemetery-path-n-e-s-sw-w-nw",
+   "col": 7,
+   "row": 1,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "n",
+    "e",
+    "s",
+    "sw",
+    "w",
+    "nw"
+   ],
+   "mask_bits": 245
+  },
+  {
+   "index": 24,
+   "name": "cemetery-path-n-ne-e-s-sw-w",
+   "col": 8,
+   "row": 1,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "n",
+    "ne",
+    "e",
+    "s",
+    "sw",
+    "w"
+   ],
+   "mask_bits": 119
+  },
+  {
+   "index": 25,
+   "name": "cemetery-path-n-e-se-s-w-nw",
+   "col": 9,
+   "row": 1,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "n",
+    "e",
+    "se",
+    "s",
+    "w",
+    "nw"
+   ],
+   "mask_bits": 221
+  },
+  {
+   "index": 26,
+   "name": "cemetery-path-n-e-se-s-w",
+   "col": 10,
+   "row": 1,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "n",
+    "e",
+    "se",
+    "s",
+    "w"
+   ],
+   "mask_bits": 93
+  },
+  {
+   "index": 27,
+   "name": "cemetery-path-n-e-s-sw-w",
+   "col": 11,
+   "row": 1,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "n",
+    "e",
+    "s",
+    "sw",
+    "w"
+   ],
+   "mask_bits": 117
+  },
+  {
+   "index": 28,
+   "name": "cemetery-path-n-ne-e-s-w",
+   "col": 12,
+   "row": 1,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "n",
+    "ne",
+    "e",
+    "s",
+    "w"
+   ],
+   "mask_bits": 87
+  },
+  {
+   "index": 29,
+   "name": "cemetery-path-n-e-s-w-nw",
+   "col": 13,
+   "row": 1,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "n",
+    "e",
+    "s",
+    "w",
+    "nw"
+   ],
+   "mask_bits": 213
+  },
+  {
+   "index": 30,
+   "name": "cemetery-path-n-e-s-w",
+   "col": 14,
+   "row": 1,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "n",
+    "e",
+    "s",
+    "w"
+   ],
+   "mask_bits": 85
+  },
+  {
+   "index": 31,
+   "name": "cemetery-path-e-se-s-w",
+   "col": 15,
+   "row": 1,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "e",
+    "se",
+    "s",
+    "w"
+   ],
+   "mask_bits": 92
+  },
+  {
+   "index": 32,
+   "name": "cemetery-path-e-s-sw-w",
+   "col": 0,
+   "row": 2,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "e",
+    "s",
+    "sw",
+    "w"
+   ],
+   "mask_bits": 116
+  },
+  {
+   "index": 33,
+   "name": "cemetery-path-e-s-w",
+   "col": 1,
+   "row": 2,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "e",
+    "s",
+    "w"
+   ],
+   "mask_bits": 84
+  },
+  {
+   "index": 34,
+   "name": "cemetery-path-n-ne-e-w",
+   "col": 2,
+   "row": 2,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "n",
+    "ne",
+    "e",
+    "w"
+   ],
+   "mask_bits": 71
+  },
+  {
+   "index": 35,
+   "name": "cemetery-path-n-e-w-nw",
+   "col": 3,
+   "row": 2,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "n",
+    "e",
+    "w",
+    "nw"
+   ],
+   "mask_bits": 197
+  },
+  {
+   "index": 36,
+   "name": "cemetery-path-n-e-w",
+   "col": 4,
+   "row": 2,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "n",
+    "e",
+    "w"
+   ],
+   "mask_bits": 69
+  },
+  {
+   "index": 37,
+   "name": "cemetery-path-n-e-se-s",
+   "col": 5,
+   "row": 2,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "n",
+    "e",
+    "se",
+    "s"
+   ],
+   "mask_bits": 29
+  },
+  {
+   "index": 38,
+   "name": "cemetery-path-n-ne-e-s",
+   "col": 6,
+   "row": 2,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "n",
+    "ne",
+    "e",
+    "s"
+   ],
+   "mask_bits": 23
+  },
+  {
+   "index": 39,
+   "name": "cemetery-path-n-e-s",
+   "col": 7,
+   "row": 2,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "n",
+    "e",
+    "s"
+   ],
+   "mask_bits": 21
+  },
+  {
+   "index": 40,
+   "name": "cemetery-path-n-s-sw-w",
+   "col": 8,
+   "row": 2,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "n",
+    "s",
+    "sw",
+    "w"
+   ],
+   "mask_bits": 113
+  },
+  {
+   "index": 41,
+   "name": "cemetery-path-n-s-w-nw",
+   "col": 9,
+   "row": 2,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "n",
+    "s",
+    "w",
+    "nw"
+   ],
+   "mask_bits": 209
+  },
+  {
+   "index": 42,
+   "name": "cemetery-path-n-s-w",
+   "col": 10,
+   "row": 2,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "n",
+    "s",
+    "w"
+   ],
+   "mask_bits": 81
+  },
+  {
+   "index": 43,
+   "name": "cemetery-path-e-s",
+   "col": 11,
+   "row": 2,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "e",
+    "s"
+   ],
+   "mask_bits": 20
+  },
+  {
+   "index": 44,
+   "name": "cemetery-path-s-w",
+   "col": 12,
+   "row": 2,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "s",
+    "w"
+   ],
+   "mask_bits": 80
+  },
+  {
+   "index": 45,
+   "name": "cemetery-path-n-e",
+   "col": 13,
+   "row": 2,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "n",
+    "e"
+   ],
+   "mask_bits": 5
+  },
+  {
+   "index": 46,
+   "name": "cemetery-path-n-w",
+   "col": 14,
+   "row": 2,
+   "autotile": "cemetery-path",
+   "same_neighbors": [
+    "n",
+    "w"
+   ],
+   "mask_bits": 65
+  },
+  {
+   "index": 48,
+   "name": "grass-leaves-e-se-s",
+   "col": 0,
+   "row": 3,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "e",
+    "se",
+    "s"
+   ],
+   "mask_bits": 28
+  },
+  {
+   "index": 49,
+   "name": "grass-leaves-e-se-s-sw-w",
+   "col": 1,
+   "row": 3,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "e",
+    "se",
+    "s",
+    "sw",
+    "w"
+   ],
+   "mask_bits": 124
+  },
+  {
+   "index": 50,
+   "name": "grass-leaves-s-sw-w",
+   "col": 2,
+   "row": 3,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "s",
+    "sw",
+    "w"
+   ],
+   "mask_bits": 112
+  },
+  {
+   "index": 51,
+   "name": "grass-leaves-n-ne-e-se-s",
+   "col": 3,
+   "row": 3,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "n",
+    "ne",
+    "e",
+    "se",
+    "s"
+   ],
+   "mask_bits": 31
+  },
+  {
+   "index": 52,
+   "name": "grass-leaves-n-ne-e-se-s-sw-w-nw",
+   "col": 4,
+   "row": 3,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "n",
+    "ne",
+    "e",
+    "se",
+    "s",
+    "sw",
+    "w",
+    "nw"
+   ],
+   "mask_bits": 255
+  },
+  {
+   "index": 53,
+   "name": "grass-leaves-n-s-sw-w-nw",
+   "col": 5,
+   "row": 3,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "n",
+    "s",
+    "sw",
+    "w",
+    "nw"
+   ],
+   "mask_bits": 241
+  },
+  {
+   "index": 54,
+   "name": "grass-leaves-n-ne-e",
+   "col": 6,
+   "row": 3,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "n",
+    "ne",
+    "e"
+   ],
+   "mask_bits": 7
+  },
+  {
+   "index": 55,
+   "name": "grass-leaves-n-ne-e-w-nw",
+   "col": 7,
+   "row": 3,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "n",
+    "ne",
+    "e",
+    "w",
+    "nw"
+   ],
+   "mask_bits": 199
+  },
+  {
+   "index": 56,
+   "name": "grass-leaves-n-w-nw",
+   "col": 8,
+   "row": 3,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "n",
+    "w",
+    "nw"
+   ],
+   "mask_bits": 193
+  },
+  {
+   "index": 57,
+   "name": "grass-leaves-e",
+   "col": 9,
+   "row": 3,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "e"
+   ],
+   "mask_bits": 4
+  },
+  {
+   "index": 58,
+   "name": "grass-leaves-e-w",
+   "col": 10,
+   "row": 3,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "e",
+    "w"
+   ],
+   "mask_bits": 68
+  },
+  {
+   "index": 59,
+   "name": "grass-leaves-w",
+   "col": 11,
+   "row": 3,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "w"
+   ],
+   "mask_bits": 64
+  },
+  {
+   "index": 60,
+   "name": "grass-leaves-s",
+   "col": 12,
+   "row": 3,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "s"
+   ],
+   "mask_bits": 16
+  },
+  {
+   "index": 61,
+   "name": "grass-leaves-n-s",
+   "col": 13,
+   "row": 3,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "n",
+    "s"
+   ],
+   "mask_bits": 17
+  },
+  {
+   "index": 62,
+   "name": "grass-leaves-n",
+   "col": 14,
+   "row": 3,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "n"
+   ],
+   "mask_bits": 1
+  },
+  {
+   "index": 63,
+   "name": "grass-leaves-none",
+   "col": 15,
+   "row": 3,
+   "autotile": "grass-leaves",
+   "same_neighbors": [],
+   "mask_bits": 0
+  },
+  {
+   "index": 64,
+   "name": "grass-leaves-n-ne-e-se-s-sw-w",
+   "col": 0,
+   "row": 4,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "n",
+    "ne",
+    "e",
+    "se",
+    "s",
+    "sw",
+    "w"
+   ],
+   "mask_bits": 127
+  },
+  {
+   "index": 65,
+   "name": "grass-leaves-n-e-se-s-sw-w-nw",
+   "col": 1,
+   "row": 4,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "n",
+    "e",
+    "se",
+    "s",
+    "sw",
+    "w",
+    "nw"
+   ],
+   "mask_bits": 253
+  },
+  {
+   "index": 66,
+   "name": "grass-leaves-n-ne-e-se-s-w-nw",
+   "col": 2,
+   "row": 4,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "n",
+    "ne",
+    "e",
+    "se",
+    "s",
+    "w",
+    "nw"
+   ],
+   "mask_bits": 223
+  },
+  {
+   "index": 67,
+   "name": "grass-leaves-n-ne-e-s-sw-w-nw",
+   "col": 3,
+   "row": 4,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "n",
+    "ne",
+    "e",
+    "s",
+    "sw",
+    "w",
+    "nw"
+   ],
+   "mask_bits": 247
+  },
+  {
+   "index": 68,
+   "name": "grass-leaves-n-e-se-s-sw-w",
+   "col": 4,
+   "row": 4,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "n",
+    "e",
+    "se",
+    "s",
+    "sw",
+    "w"
+   ],
+   "mask_bits": 125
+  },
+  {
+   "index": 69,
+   "name": "grass-leaves-n-ne-e-s-w-nw",
+   "col": 5,
+   "row": 4,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "n",
+    "ne",
+    "e",
+    "s",
+    "w",
+    "nw"
+   ],
+   "mask_bits": 215
+  },
+  {
+   "index": 70,
+   "name": "grass-leaves-n-ne-e-se-s-w",
+   "col": 6,
+   "row": 4,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "n",
+    "ne",
+    "e",
+    "se",
+    "s",
+    "w"
+   ],
+   "mask_bits": 95
+  },
+  {
+   "index": 71,
+   "name": "grass-leaves-n-e-s-sw-w-nw",
+   "col": 7,
+   "row": 4,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "n",
+    "e",
+    "s",
+    "sw",
+    "w",
+    "nw"
+   ],
+   "mask_bits": 245
+  },
+  {
+   "index": 72,
+   "name": "grass-leaves-n-ne-e-s-sw-w",
+   "col": 8,
+   "row": 4,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "n",
+    "ne",
+    "e",
+    "s",
+    "sw",
+    "w"
+   ],
+   "mask_bits": 119
+  },
+  {
+   "index": 73,
+   "name": "grass-leaves-n-e-se-s-w-nw",
+   "col": 9,
+   "row": 4,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "n",
+    "e",
+    "se",
+    "s",
+    "w",
+    "nw"
+   ],
+   "mask_bits": 221
+  },
+  {
+   "index": 74,
+   "name": "grass-leaves-n-e-se-s-w",
+   "col": 10,
+   "row": 4,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "n",
+    "e",
+    "se",
+    "s",
+    "w"
+   ],
+   "mask_bits": 93
+  },
+  {
+   "index": 75,
+   "name": "grass-leaves-n-e-s-sw-w",
+   "col": 11,
+   "row": 4,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "n",
+    "e",
+    "s",
+    "sw",
+    "w"
+   ],
+   "mask_bits": 117
+  },
+  {
+   "index": 76,
+   "name": "grass-leaves-n-ne-e-s-w",
+   "col": 12,
+   "row": 4,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "n",
+    "ne",
+    "e",
+    "s",
+    "w"
+   ],
+   "mask_bits": 87
+  },
+  {
+   "index": 77,
+   "name": "grass-leaves-n-e-s-w-nw",
+   "col": 13,
+   "row": 4,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "n",
+    "e",
+    "s",
+    "w",
+    "nw"
+   ],
+   "mask_bits": 213
+  },
+  {
+   "index": 78,
+   "name": "grass-leaves-n-e-s-w",
+   "col": 14,
+   "row": 4,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "n",
+    "e",
+    "s",
+    "w"
+   ],
+   "mask_bits": 85
+  },
+  {
+   "index": 79,
+   "name": "grass-leaves-e-se-s-w",
+   "col": 15,
+   "row": 4,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "e",
+    "se",
+    "s",
+    "w"
+   ],
+   "mask_bits": 92
+  },
+  {
+   "index": 80,
+   "name": "grass-leaves-e-s-sw-w",
+   "col": 0,
+   "row": 5,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "e",
+    "s",
+    "sw",
+    "w"
+   ],
+   "mask_bits": 116
+  },
+  {
+   "index": 81,
+   "name": "grass-leaves-e-s-w",
+   "col": 1,
+   "row": 5,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "e",
+    "s",
+    "w"
+   ],
+   "mask_bits": 84
+  },
+  {
+   "index": 82,
+   "name": "grass-leaves-n-ne-e-w",
+   "col": 2,
+   "row": 5,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "n",
+    "ne",
+    "e",
+    "w"
+   ],
+   "mask_bits": 71
+  },
+  {
+   "index": 83,
+   "name": "grass-leaves-n-e-w-nw",
+   "col": 3,
+   "row": 5,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "n",
+    "e",
+    "w",
+    "nw"
+   ],
+   "mask_bits": 197
+  },
+  {
+   "index": 84,
+   "name": "grass-leaves-n-e-w",
+   "col": 4,
+   "row": 5,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "n",
+    "e",
+    "w"
+   ],
+   "mask_bits": 69
+  },
+  {
+   "index": 85,
+   "name": "grass-leaves-n-e-se-s",
+   "col": 5,
+   "row": 5,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "n",
+    "e",
+    "se",
+    "s"
+   ],
+   "mask_bits": 29
+  },
+  {
+   "index": 86,
+   "name": "grass-leaves-n-ne-e-s",
+   "col": 6,
+   "row": 5,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "n",
+    "ne",
+    "e",
+    "s"
+   ],
+   "mask_bits": 23
+  },
+  {
+   "index": 87,
+   "name": "grass-leaves-n-e-s",
+   "col": 7,
+   "row": 5,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "n",
+    "e",
+    "s"
+   ],
+   "mask_bits": 21
+  },
+  {
+   "index": 88,
+   "name": "grass-leaves-n-s-sw-w",
+   "col": 8,
+   "row": 5,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "n",
+    "s",
+    "sw",
+    "w"
+   ],
+   "mask_bits": 113
+  },
+  {
+   "index": 89,
+   "name": "grass-leaves-n-s-w-nw",
+   "col": 9,
+   "row": 5,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "n",
+    "s",
+    "w",
+    "nw"
+   ],
+   "mask_bits": 209
+  },
+  {
+   "index": 90,
+   "name": "grass-leaves-n-s-w",
+   "col": 10,
+   "row": 5,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "n",
+    "s",
+    "w"
+   ],
+   "mask_bits": 81
+  },
+  {
+   "index": 91,
+   "name": "grass-leaves-e-s",
+   "col": 11,
+   "row": 5,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "e",
+    "s"
+   ],
+   "mask_bits": 20
+  },
+  {
+   "index": 92,
+   "name": "grass-leaves-s-w",
+   "col": 12,
+   "row": 5,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "s",
+    "w"
+   ],
+   "mask_bits": 80
+  },
+  {
+   "index": 93,
+   "name": "grass-leaves-n-e",
+   "col": 13,
+   "row": 5,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "n",
+    "e"
+   ],
+   "mask_bits": 5
+  },
+  {
+   "index": 94,
+   "name": "grass-leaves-n-w",
+   "col": 14,
+   "row": 5,
+   "autotile": "grass-leaves",
+   "same_neighbors": [
+    "n",
+    "w"
+   ],
+   "mask_bits": 65
+  },
+  {
+   "index": 96,
+   "name": "furrow-ns",
+   "col": 0,
+   "row": 6
+  },
+  {
+   "index": 97,
+   "name": "furrow-ew",
+   "col": 1,
+   "row": 6
+  },
+  {
+   "index": 98,
+   "name": "furrow-end-n",
+   "col": 2,
+   "row": 6
+  },
+  {
+   "index": 99,
+   "name": "furrow-end-s",
+   "col": 3,
+   "row": 6
+  },
+  {
+   "index": 100,
+   "name": "furrow-end-e",
+   "col": 4,
+   "row": 6
+  },
+  {
+   "index": 101,
+   "name": "furrow-end-w",
+   "col": 5,
+   "row": 6
+  },
+  {
+   "index": 102,
+   "name": "fog-1",
+   "col": 6,
+   "row": 6
+  },
+  {
+   "index": 103,
+   "name": "fog-2",
+   "col": 7,
+   "row": 6
+  },
+  {
+   "index": 104,
+   "name": "fog-3",
+   "col": 8,
+   "row": 6
+  },
+  {
+   "index": 105,
+   "name": "fog-4",
+   "col": 9,
+   "row": 6
+  }
+ ]
+}

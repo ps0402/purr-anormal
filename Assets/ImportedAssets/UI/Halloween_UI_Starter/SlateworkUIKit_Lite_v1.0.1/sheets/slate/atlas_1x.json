@@ -1,0 +1,238 @@
+{
+ "image": "slatework_uikit_slate_1x.png",
+ "size": [
+  256,
+  76
+ ],
+ "scale": 1,
+ "frames": {
+  "panel_plain": {
+   "x": 2,
+   "y": 2,
+   "w": 16,
+   "h": 16
+  },
+  "panel_inset": {
+   "x": 20,
+   "y": 2,
+   "w": 16,
+   "h": 16
+  },
+  "panel_tooltip": {
+   "x": 38,
+   "y": 2,
+   "w": 12,
+   "h": 12
+  },
+  "panel_dialogue": {
+   "x": 52,
+   "y": 2,
+   "w": 24,
+   "h": 24
+  },
+  "button_slate_normal": {
+   "x": 2,
+   "y": 30,
+   "w": 16,
+   "h": 16
+  },
+  "button_slate_hover": {
+   "x": 20,
+   "y": 30,
+   "w": 16,
+   "h": 16
+  },
+  "button_slate_pressed": {
+   "x": 38,
+   "y": 30,
+   "w": 16,
+   "h": 16
+  },
+  "button_slate_disabled": {
+   "x": 56,
+   "y": 30,
+   "w": 16,
+   "h": 16
+  },
+  "button_gold_normal": {
+   "x": 74,
+   "y": 30,
+   "w": 16,
+   "h": 16
+  },
+  "button_gold_hover": {
+   "x": 92,
+   "y": 30,
+   "w": 16,
+   "h": 16
+  },
+  "button_gold_pressed": {
+   "x": 110,
+   "y": 30,
+   "w": 16,
+   "h": 16
+  },
+  "button_gold_disabled": {
+   "x": 128,
+   "y": 30,
+   "w": 16,
+   "h": 16
+  },
+  "bar_hp_frame": {
+   "x": 2,
+   "y": 50,
+   "w": 16,
+   "h": 8
+  },
+  "bar_hp_fill": {
+   "x": 20,
+   "y": 50,
+   "w": 8,
+   "h": 4
+  },
+  "bar_hp_ghost": {
+   "x": 30,
+   "y": 50,
+   "w": 8,
+   "h": 4
+  },
+  "bar_hp_flash": {
+   "x": 40,
+   "y": 50,
+   "w": 16,
+   "h": 8
+  },
+  "bar_mp_frame": {
+   "x": 58,
+   "y": 50,
+   "w": 16,
+   "h": 8
+  },
+  "bar_mp_fill": {
+   "x": 76,
+   "y": 50,
+   "w": 8,
+   "h": 4
+  },
+  "bar_mp_ghost": {
+   "x": 86,
+   "y": 50,
+   "w": 8,
+   "h": 4
+  },
+  "bar_mp_flash": {
+   "x": 96,
+   "y": 50,
+   "w": 16,
+   "h": 8
+  },
+  "bar_stamina_frame": {
+   "x": 114,
+   "y": 50,
+   "w": 16,
+   "h": 8
+  },
+  "bar_stamina_fill": {
+   "x": 132,
+   "y": 50,
+   "w": 8,
+   "h": 4
+  },
+  "bar_stamina_ghost": {
+   "x": 142,
+   "y": 50,
+   "w": 8,
+   "h": 4
+  },
+  "bar_stamina_flash": {
+   "x": 152,
+   "y": 50,
+   "w": 16,
+   "h": 8
+  },
+  "bar_xp_frame": {
+   "x": 170,
+   "y": 50,
+   "w": 16,
+   "h": 7
+  },
+  "bar_xp_fill": {
+   "x": 188,
+   "y": 50,
+   "w": 8,
+   "h": 3
+  },
+  "bar_xp_ghost": {
+   "x": 198,
+   "y": 50,
+   "w": 8,
+   "h": 3
+  },
+  "bar_xp_flash": {
+   "x": 208,
+   "y": 50,
+   "w": 16,
+   "h": 7
+  },
+  "slider_track": {
+   "x": 2,
+   "y": 62,
+   "w": 16,
+   "h": 7
+  },
+  "slider_fill": {
+   "x": 20,
+   "y": 62,
+   "w": 6,
+   "h": 3
+  },
+  "slider_knob_normal": {
+   "x": 28,
+   "y": 62,
+   "w": 7,
+   "h": 11
+  },
+  "slider_knob_hover": {
+   "x": 37,
+   "y": 62,
+   "w": 7,
+   "h": 11
+  },
+  "slider_knob_pressed": {
+   "x": 46,
+   "y": 62,
+   "w": 7,
+   "h": 11
+  },
+  "slider_knob_disabled": {
+   "x": 55,
+   "y": 62,
+   "w": 7,
+   "h": 11
+  },
+  "checkbox_off": {
+   "x": 64,
+   "y": 62,
+   "w": 10,
+   "h": 10
+  },
+  "checkbox_on": {
+   "x": 76,
+   "y": 62,
+   "w": 10,
+   "h": 10
+  },
+  "checkbox_off_disabled": {
+   "x": 88,
+   "y": 62,
+   "w": 10,
+   "h": 10
+  },
+  "checkbox_on_disabled": {
+   "x": 100,
+   "y": 62,
+   "w": 10,
+   "h": 10
+  }
+ }
+}

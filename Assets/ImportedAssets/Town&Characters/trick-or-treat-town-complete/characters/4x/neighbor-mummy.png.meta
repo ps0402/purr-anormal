@@ -1,0 +1,1159 @@
+fileFormatVersion: 2
+guid: 45560d97a3b2d1b429f04c91b9e4cced
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5676608287178584484
+    second: neighbor-mummy_0
+  - first:
+      213: -7286713019705051679
+    second: neighbor-mummy_1
+  - first:
+      213: 7251897778556871506
+    second: neighbor-mummy_2
+  - first:
+      213: -1050376496416521092
+    second: neighbor-mummy_3
+  - first:
+      213: 4528896554812580567
+    second: neighbor-mummy_4
+  - first:
+      213: 6271947188787540390
+    second: neighbor-mummy_5
+  - first:
+      213: 458448285908679562
+    second: neighbor-mummy_6
+  - first:
+      213: 819784061342380501
+    second: neighbor-mummy_7
+  - first:
+      213: -8943980519736361985
+    second: neighbor-mummy_8
+  - first:
+      213: 6556054171580767940
+    second: neighbor-mummy_9
+  - first:
+      213: 8325618886469151036
+    second: neighbor-mummy_10
+  - first:
+      213: -5318526538238618302
+    second: neighbor-mummy_11
+  - first:
+      213: 7350454351925838191
+    second: neighbor-mummy_12
+  - first:
+      213: -5348617897897274560
+    second: neighbor-mummy_13
+  - first:
+      213: 1577083640504728594
+    second: neighbor-mummy_14
+  - first:
+      213: -6806525551373297455
+    second: neighbor-mummy_15
+  - first:
+      213: 1359089769000386162
+    second: neighbor-mummy_16
+  - first:
+      213: -6069910602686160409
+    second: neighbor-mummy_17
+  - first:
+      213: -4062946427367477928
+    second: neighbor-mummy_18
+  - first:
+      213: 6507297632129148158
+    second: neighbor-mummy_19
+  - first:
+      213: -3629987101507138931
+    second: neighbor-mummy_20
+  - first:
+      213: 9048099213612274613
+    second: neighbor-mummy_21
+  - first:
+      213: 3752009878201287555
+    second: neighbor-mummy_22
+  - first:
+      213: -4521817914801795460
+    second: neighbor-mummy_23
+  - first:
+      213: -7888127385999375109
+    second: neighbor-mummy_24
+  - first:
+      213: 2039429288354454509
+    second: neighbor-mummy_25
+  - first:
+      213: 4678137893364642787
+    second: neighbor-mummy_26
+  - first:
+      213: -3697059298071999166
+    second: neighbor-mummy_27
+  - first:
+      213: -4485563769248548678
+    second: neighbor-mummy_28
+  - first:
+      213: 2987074450244161818
+    second: neighbor-mummy_29
+  - first:
+      213: -575854962557058308
+    second: neighbor-mummy_30
+  - first:
+      213: 3176346830998156572
+    second: neighbor-mummy_31
+  - first:
+      213: 6452626842488167147
+    second: neighbor-mummy_32
+  - first:
+      213: 3936728565399612550
+    second: neighbor-mummy_33
+  - first:
+      213: -1943607332513058658
+    second: neighbor-mummy_34
+  - first:
+      213: 7832741536633930206
+    second: neighbor-mummy_35
+  - first:
+      213: 3904283748818247458
+    second: neighbor-mummy_36
+  - first:
+      213: -5584348644192733695
+    second: neighbor-mummy_37
+  - first:
+      213: 5060169532063837454
+    second: neighbor-mummy_38
+  - first:
+      213: -858445986751537026
+    second: neighbor-mummy_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: neighbor-mummy_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 675
+        width: 50
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a17156492d57ce40800000000000000
+      internalID: 5676608287178584484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-mummy_1
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 675
+        width: 50
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e534408d1560ea90800000000000000
+      internalID: -7286713019705051679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-mummy_2
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 675
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 253a35e7b9ae3a460800000000000000
+      internalID: 7251897778556871506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-mummy_3
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 675
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c748ca244205c61f0800000000000000
+      internalID: -1050376496416521092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-mummy_4
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 579
+        width: 46
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d22816eb6fd9de30800000000000000
+      internalID: 4528896554812580567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-mummy_5
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 579
+        width: 46
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a1f0bdecbe6a0750800000000000000
+      internalID: 6271947188787540390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-mummy_6
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 579
+        width: 46
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8b397d794cbc5600800000000000000
+      internalID: 458448285908679562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-mummy_7
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 579
+        width: 46
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d1f6d8a245706b00800000000000000
+      internalID: 819784061342380501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-mummy_8
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 483
+        width: 46
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffbb913ca1990e380800000000000000
+      internalID: -8943980519736361985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-mummy_9
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 483
+        width: 46
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ce1a499888cbfa50800000000000000
+      internalID: 6556054171580767940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-mummy_10
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 483
+        width: 46
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c39e647244a8a8370800000000000000
+      internalID: 8325618886469151036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-mummy_11
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 483
+        width: 46
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2459ccfca4cc036b0800000000000000
+      internalID: -5318526538238618302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-mummy_12
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 387
+        width: 50
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f618348e94f020660800000000000000
+      internalID: 7350454351925838191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-mummy_13
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 387
+        width: 50
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 043598c2c54e5c5b0800000000000000
+      internalID: -5348617897897274560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-mummy_14
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 387
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21c3d5d173de2e510800000000000000
+      internalID: 1577083640504728594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-mummy_15
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 387
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d856c3d21d5a81a0800000000000000
+      internalID: -6806525551373297455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-mummy_16
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 287
+        width: 50
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27eb223b1f47cd210800000000000000
+      internalID: 1359089769000386162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-mummy_17
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 291
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e1a384777853cba0800000000000000
+      internalID: -6069910602686160409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-mummy_18
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 291
+        width: 50
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85da15f20c38d97c0800000000000000
+      internalID: -4062946427367477928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-mummy_19
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 287
+        width: 50
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef46cc228b09e4a50800000000000000
+      internalID: 6507297632129148158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-mummy_20
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 291
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8aca63b6f1bf9dc0800000000000000
+      internalID: -3629987101507138931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-mummy_21
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 291
+        width: 50
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b3d9dfbb4e419d70800000000000000
+      internalID: 9048099213612274613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-mummy_22
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 195
+        width: 50
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 383c1ffea11d11430800000000000000
+      internalID: 3752009878201287555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-mummy_23
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 195
+        width: 46
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7ecd3960964f31c0800000000000000
+      internalID: -4521817914801795460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-mummy_24
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 195
+        width: 46
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf40a7e7fedb78290800000000000000
+      internalID: -7888127385999375109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-mummy_25
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 195
+        width: 46
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deb15e4e1228d4c10800000000000000
+      internalID: 2039429288354454509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-mummy_26
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 195
+        width: 46
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e33b40d0a51ce040800000000000000
+      internalID: 4678137893364642787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-mummy_27
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 195
+        width: 46
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24d0dd0082861bcc0800000000000000
+      internalID: -3697059298071999166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-mummy_28
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 99
+        width: 50
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab8f394748310c1c0800000000000000
+      internalID: -4485563769248548678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-mummy_29
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 99
+        width: 46
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a11d274e268347920800000000000000
+      internalID: 2987074450244161818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-mummy_30
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 99
+        width: 46
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf204aa66f62208f0800000000000000
+      internalID: -575854962557058308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-mummy_31
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 99
+        width: 46
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1535112d96a41c20800000000000000
+      internalID: 3176346830998156572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-mummy_32
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 99
+        width: 46
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bea58aefce55c8950800000000000000
+      internalID: 6452626842488167147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-mummy_33
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 99
+        width: 46
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ce6c5c5c112a630800000000000000
+      internalID: 3936728565399612550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-mummy_34
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 0
+        width: 50
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e90f6b2cd6be605e0800000000000000
+      internalID: -1943607332513058658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-mummy_35
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 0
+        width: 50
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed1438c8dec73bc60800000000000000
+      internalID: 7832741536633930206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-mummy_36
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 0
+        width: 50
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22f54ae326dce2630800000000000000
+      internalID: 3904283748818247458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-mummy_37
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 0
+        width: 50
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10635f8ce786082b0800000000000000
+      internalID: -5584348644192733695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-mummy_38
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 0
+        width: 50
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0d6be52165593640800000000000000
+      internalID: 5060169532063837454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-mummy_39
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 0
+        width: 50
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e70a0dc5cef2614f0800000000000000
+      internalID: -858445986751537026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      neighbor-mummy_0: 5676608287178584484
+      neighbor-mummy_1: -7286713019705051679
+      neighbor-mummy_10: 8325618886469151036
+      neighbor-mummy_11: -5318526538238618302
+      neighbor-mummy_12: 7350454351925838191
+      neighbor-mummy_13: -5348617897897274560
+      neighbor-mummy_14: 1577083640504728594
+      neighbor-mummy_15: -6806525551373297455
+      neighbor-mummy_16: 1359089769000386162
+      neighbor-mummy_17: -6069910602686160409
+      neighbor-mummy_18: -4062946427367477928
+      neighbor-mummy_19: 6507297632129148158
+      neighbor-mummy_2: 7251897778556871506
+      neighbor-mummy_20: -3629987101507138931
+      neighbor-mummy_21: 9048099213612274613
+      neighbor-mummy_22: 3752009878201287555
+      neighbor-mummy_23: -4521817914801795460
+      neighbor-mummy_24: -7888127385999375109
+      neighbor-mummy_25: 2039429288354454509
+      neighbor-mummy_26: 4678137893364642787
+      neighbor-mummy_27: -3697059298071999166
+      neighbor-mummy_28: -4485563769248548678
+      neighbor-mummy_29: 2987074450244161818
+      neighbor-mummy_3: -1050376496416521092
+      neighbor-mummy_30: -575854962557058308
+      neighbor-mummy_31: 3176346830998156572
+      neighbor-mummy_32: 6452626842488167147
+      neighbor-mummy_33: 3936728565399612550
+      neighbor-mummy_34: -1943607332513058658
+      neighbor-mummy_35: 7832741536633930206
+      neighbor-mummy_36: 3904283748818247458
+      neighbor-mummy_37: -5584348644192733695
+      neighbor-mummy_38: 5060169532063837454
+      neighbor-mummy_39: -858445986751537026
+      neighbor-mummy_4: 4528896554812580567
+      neighbor-mummy_5: 6271947188787540390
+      neighbor-mummy_6: 458448285908679562
+      neighbor-mummy_7: 819784061342380501
+      neighbor-mummy_8: -8943980519736361985
+      neighbor-mummy_9: 6556054171580767940
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

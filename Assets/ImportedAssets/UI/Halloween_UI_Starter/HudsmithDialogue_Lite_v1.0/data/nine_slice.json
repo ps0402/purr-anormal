@@ -1,0 +1,256 @@
+{
+ "_about": {
+  "pack": "Hudsmith Dialogue Lite v1.0",
+  "scale": 1,
+  "sheet": "sheets/<palette>/hudsmith_dialogue_<palette>_1x.png (same layout for every palette)",
+  "rect": "x, y, w, h on the sheet; single PNGs are png/<palette>/1x/<category>/<name>.png",
+  "margins": "fixed border widths (left, top, right, bottom); corners are drawn 1:1",
+  "content": "insets for text / icons inside the sprite",
+  "stretch": "'stretch' slices are uniform along their axis (pixel-perfect at any size); 'tile' slices repeat from the inner edge - use the size_rule sizes"
+ },
+ "sprites": {
+  "box_classic": {
+   "category": "boxes",
+   "rect": [
+    2,
+    2,
+    24,
+    24
+   ],
+   "size": [
+    24,
+    24
+   ],
+   "margins": {
+    "left": 4,
+    "top": 4,
+    "right": 4,
+    "bottom": 4
+   },
+   "content": {
+    "left": 9,
+    "top": 8,
+    "right": 9,
+    "bottom": 8
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    9,
+    9
+   ],
+   "note": "classic RPG bottom box: bevelled slate frame, dark text well"
+  },
+  "box_bubble": {
+   "category": "boxes",
+   "rect": [
+    28,
+    2,
+    24,
+    24
+   ],
+   "size": [
+    24,
+    24
+   ],
+   "margins": {
+    "left": 6,
+    "top": 6,
+    "right": 6,
+    "bottom": 6
+   },
+   "content": {
+    "left": 6,
+    "top": 5,
+    "right": 6,
+    "bottom": 5
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    13,
+    13
+   ],
+   "note": "comic speech bubble; add a bubble_tail_* overlay"
+  },
+  "plate_left_red": {
+   "category": "plates",
+   "rect": [
+    2,
+    30,
+    24,
+    15
+   ],
+   "size": [
+    24,
+    15
+   ],
+   "margins": {
+    "left": 2,
+    "top": 7,
+    "right": 8,
+    "bottom": 7
+   },
+   "content": {
+    "left": 4,
+    "top": 2,
+    "right": 7,
+    "bottom": 2
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    11,
+    15
+   ],
+   "note_height": "designed for its source height; stretch horizontally",
+   "note": "left name plate, red accent"
+  },
+  "choice_dark_normal": {
+   "category": "choices",
+   "rect": [
+    2,
+    49,
+    24,
+    15
+   ],
+   "size": [
+    24,
+    15
+   ],
+   "margins": {
+    "left": 3,
+    "top": 3,
+    "right": 3,
+    "bottom": 3
+   },
+   "content": {
+    "left": 5,
+    "top": 2,
+    "right": 5,
+    "bottom": 2
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    7,
+    7
+   ],
+   "note_height": "designed for its source height; stretch horizontally",
+   "note": "dark choice button, normal"
+  },
+  "choice_dark_hover": {
+   "category": "choices",
+   "rect": [
+    28,
+    49,
+    24,
+    15
+   ],
+   "size": [
+    24,
+    15
+   ],
+   "margins": {
+    "left": 3,
+    "top": 3,
+    "right": 3,
+    "bottom": 3
+   },
+   "content": {
+    "left": 5,
+    "top": 2,
+    "right": 5,
+    "bottom": 2
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    7,
+    7
+   ],
+   "note_height": "designed for its source height; stretch horizontally",
+   "note": "dark choice button, hover"
+  },
+  "choice_dark_pressed": {
+   "category": "choices",
+   "rect": [
+    54,
+    49,
+    24,
+    15
+   ],
+   "size": [
+    24,
+    15
+   ],
+   "margins": {
+    "left": 3,
+    "top": 3,
+    "right": 3,
+    "bottom": 3
+   },
+   "content": {
+    "left": 5,
+    "top": 3,
+    "right": 5,
+    "bottom": 1
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    7,
+    7
+   ],
+   "note_height": "designed for its source height; stretch horizontally",
+   "note": "dark choice button, pressed"
+  },
+  "choice_dark_disabled": {
+   "category": "choices",
+   "rect": [
+    80,
+    49,
+    24,
+    15
+   ],
+   "size": [
+    24,
+    15
+   ],
+   "margins": {
+    "left": 3,
+    "top": 3,
+    "right": 3,
+    "bottom": 3
+   },
+   "content": {
+    "left": 5,
+    "top": 2,
+    "right": 5,
+    "bottom": 2
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    7,
+    7
+   ],
+   "note_height": "designed for its source height; stretch horizontally",
+   "note": "dark choice button, disabled"
+  }
+ }
+}

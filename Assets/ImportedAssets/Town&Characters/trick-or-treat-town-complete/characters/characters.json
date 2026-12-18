@@ -1,0 +1,488 @@
+{
+ "frame_width": 16,
+ "frame_height": 24,
+ "feet_y": 21,
+ "note": "Each sheet is a grid of 16x24 frames. Row = animation x direction (down, left, right, up), column = frame (left to right). Unused cells are transparent. Feet rest on pixel row 21 of the frame (offset y = -21 from the feet).",
+ "directions": [
+  "down",
+  "left",
+  "right",
+  "up"
+ ],
+ "players": {
+  "files": [
+   "1x/player-witch.png",
+   "2x/player-witch.png",
+   "4x/player-witch.png",
+   "1x/player-vampire.png",
+   "2x/player-vampire.png",
+   "4x/player-vampire.png",
+   "1x/player-wizard.png",
+   "2x/player-wizard.png",
+   "4x/player-wizard.png",
+   "1x/player-pirate.png",
+   "2x/player-pirate.png",
+   "4x/player-pirate.png"
+  ],
+  "columns": 6,
+  "rows": [
+   {
+    "row": 0,
+    "y": 0,
+    "animation": "idle",
+    "direction": "down",
+    "frames": 4,
+    "fps": 4,
+    "loop": true
+   },
+   {
+    "row": 1,
+    "y": 24,
+    "animation": "idle",
+    "direction": "left",
+    "frames": 4,
+    "fps": 4,
+    "loop": true
+   },
+   {
+    "row": 2,
+    "y": 48,
+    "animation": "idle",
+    "direction": "right",
+    "frames": 4,
+    "fps": 4,
+    "loop": true
+   },
+   {
+    "row": 3,
+    "y": 72,
+    "animation": "idle",
+    "direction": "up",
+    "frames": 4,
+    "fps": 4,
+    "loop": true
+   },
+   {
+    "row": 4,
+    "y": 96,
+    "animation": "walk",
+    "direction": "down",
+    "frames": 6,
+    "fps": 10,
+    "loop": true
+   },
+   {
+    "row": 5,
+    "y": 120,
+    "animation": "walk",
+    "direction": "left",
+    "frames": 6,
+    "fps": 10,
+    "loop": true
+   },
+   {
+    "row": 6,
+    "y": 144,
+    "animation": "walk",
+    "direction": "right",
+    "frames": 6,
+    "fps": 10,
+    "loop": true
+   },
+   {
+    "row": 7,
+    "y": 168,
+    "animation": "walk",
+    "direction": "up",
+    "frames": 6,
+    "fps": 10,
+    "loop": true
+   },
+   {
+    "row": 8,
+    "y": 192,
+    "animation": "run",
+    "direction": "down",
+    "frames": 6,
+    "fps": 14,
+    "loop": true
+   },
+   {
+    "row": 9,
+    "y": 216,
+    "animation": "run",
+    "direction": "left",
+    "frames": 6,
+    "fps": 14,
+    "loop": true
+   },
+   {
+    "row": 10,
+    "y": 240,
+    "animation": "run",
+    "direction": "right",
+    "frames": 6,
+    "fps": 14,
+    "loop": true
+   },
+   {
+    "row": 11,
+    "y": 264,
+    "animation": "run",
+    "direction": "up",
+    "frames": 6,
+    "fps": 14,
+    "loop": true
+   },
+   {
+    "row": 12,
+    "y": 288,
+    "animation": "carry",
+    "direction": "down",
+    "frames": 6,
+    "fps": 10,
+    "loop": true
+   },
+   {
+    "row": 13,
+    "y": 312,
+    "animation": "carry",
+    "direction": "left",
+    "frames": 6,
+    "fps": 10,
+    "loop": true
+   },
+   {
+    "row": 14,
+    "y": 336,
+    "animation": "carry",
+    "direction": "right",
+    "frames": 6,
+    "fps": 10,
+    "loop": true
+   },
+   {
+    "row": 15,
+    "y": 360,
+    "animation": "carry",
+    "direction": "up",
+    "frames": 6,
+    "fps": 10,
+    "loop": true
+   },
+   {
+    "row": 16,
+    "y": 384,
+    "animation": "sit",
+    "direction": "down",
+    "frames": 4,
+    "fps": 4,
+    "loop": true
+   },
+   {
+    "row": 17,
+    "y": 408,
+    "animation": "sit",
+    "direction": "left",
+    "frames": 4,
+    "fps": 4,
+    "loop": true
+   },
+   {
+    "row": 18,
+    "y": 432,
+    "animation": "sit",
+    "direction": "right",
+    "frames": 4,
+    "fps": 4,
+    "loop": true
+   },
+   {
+    "row": 19,
+    "y": 456,
+    "animation": "sit",
+    "direction": "up",
+    "frames": 4,
+    "fps": 4,
+    "loop": true
+   },
+   {
+    "row": 20,
+    "y": 480,
+    "animation": "wave",
+    "direction": "down",
+    "frames": 6,
+    "fps": 8,
+    "loop": false
+   },
+   {
+    "row": 21,
+    "y": 504,
+    "animation": "wave",
+    "direction": "left",
+    "frames": 6,
+    "fps": 8,
+    "loop": false
+   },
+   {
+    "row": 22,
+    "y": 528,
+    "animation": "wave",
+    "direction": "right",
+    "frames": 6,
+    "fps": 8,
+    "loop": false
+   },
+   {
+    "row": 23,
+    "y": 552,
+    "animation": "wave",
+    "direction": "up",
+    "frames": 6,
+    "fps": 8,
+    "loop": false
+   },
+   {
+    "row": 24,
+    "y": 576,
+    "animation": "eat",
+    "direction": "down",
+    "frames": 6,
+    "fps": 6,
+    "loop": false
+   },
+   {
+    "row": 25,
+    "y": 600,
+    "animation": "eat",
+    "direction": "left",
+    "frames": 6,
+    "fps": 6,
+    "loop": false
+   },
+   {
+    "row": 26,
+    "y": 624,
+    "animation": "eat",
+    "direction": "right",
+    "frames": 6,
+    "fps": 6,
+    "loop": false
+   },
+   {
+    "row": 27,
+    "y": 648,
+    "animation": "eat",
+    "direction": "up",
+    "frames": 6,
+    "fps": 6,
+    "loop": false
+   },
+   {
+    "row": 28,
+    "y": 672,
+    "animation": "water",
+    "direction": "down",
+    "frames": 6,
+    "fps": 8,
+    "loop": true
+   },
+   {
+    "row": 29,
+    "y": 696,
+    "animation": "water",
+    "direction": "left",
+    "frames": 6,
+    "fps": 8,
+    "loop": true
+   },
+   {
+    "row": 30,
+    "y": 720,
+    "animation": "water",
+    "direction": "right",
+    "frames": 6,
+    "fps": 8,
+    "loop": true
+   },
+   {
+    "row": 31,
+    "y": 744,
+    "animation": "water",
+    "direction": "up",
+    "frames": 6,
+    "fps": 8,
+    "loop": true
+   }
+  ],
+  "characters": [
+   {
+    "name": "player-witch",
+    "look": "witch costume, purple robe and pointy hat"
+   },
+   {
+    "name": "player-vampire",
+    "look": "vampire, black suit, red-lined high-collar cape"
+   },
+   {
+    "name": "player-wizard",
+    "look": "wizard, blue-purple robe, starry hat"
+   },
+   {
+    "name": "player-pirate",
+    "look": "pirate, coat, tricorn hat and sash"
+   }
+  ]
+ },
+ "neighbors": {
+  "files": [
+   "1x/neighbor-ghost.png",
+   "2x/neighbor-ghost.png",
+   "4x/neighbor-ghost.png",
+   "1x/neighbor-mummy.png",
+   "2x/neighbor-mummy.png",
+   "4x/neighbor-mummy.png",
+   "1x/neighbor-skeleton.png",
+   "2x/neighbor-skeleton.png",
+   "4x/neighbor-skeleton.png",
+   "1x/neighbor-cat.png",
+   "2x/neighbor-cat.png",
+   "4x/neighbor-cat.png",
+   "1x/neighbor-bat.png",
+   "2x/neighbor-bat.png",
+   "4x/neighbor-bat.png",
+   "1x/neighbor-pumpkin.png",
+   "2x/neighbor-pumpkin.png",
+   "4x/neighbor-pumpkin.png",
+   "1x/neighbor-scarecrow.png",
+   "2x/neighbor-scarecrow.png",
+   "4x/neighbor-scarecrow.png",
+   "1x/neighbor-astronaut.png",
+   "2x/neighbor-astronaut.png",
+   "4x/neighbor-astronaut.png",
+   "1x/neighbor-knight.png",
+   "2x/neighbor-knight.png",
+   "4x/neighbor-knight.png",
+   "1x/neighbor-devil.png",
+   "2x/neighbor-devil.png",
+   "4x/neighbor-devil.png"
+  ],
+  "columns": 6,
+  "rows": [
+   {
+    "row": 0,
+    "y": 0,
+    "animation": "idle",
+    "direction": "down",
+    "frames": 4,
+    "fps": 4,
+    "loop": true
+   },
+   {
+    "row": 1,
+    "y": 24,
+    "animation": "idle",
+    "direction": "left",
+    "frames": 4,
+    "fps": 4,
+    "loop": true
+   },
+   {
+    "row": 2,
+    "y": 48,
+    "animation": "idle",
+    "direction": "right",
+    "frames": 4,
+    "fps": 4,
+    "loop": true
+   },
+   {
+    "row": 3,
+    "y": 72,
+    "animation": "idle",
+    "direction": "up",
+    "frames": 4,
+    "fps": 4,
+    "loop": true
+   },
+   {
+    "row": 4,
+    "y": 96,
+    "animation": "walk",
+    "direction": "down",
+    "frames": 6,
+    "fps": 10,
+    "loop": true
+   },
+   {
+    "row": 5,
+    "y": 120,
+    "animation": "walk",
+    "direction": "left",
+    "frames": 6,
+    "fps": 10,
+    "loop": true
+   },
+   {
+    "row": 6,
+    "y": 144,
+    "animation": "walk",
+    "direction": "right",
+    "frames": 6,
+    "fps": 10,
+    "loop": true
+   },
+   {
+    "row": 7,
+    "y": 168,
+    "animation": "walk",
+    "direction": "up",
+    "frames": 6,
+    "fps": 10,
+    "loop": true
+   }
+  ],
+  "characters": [
+   {
+    "name": "neighbor-ghost",
+    "role": "ghost costume (child)"
+   },
+   {
+    "name": "neighbor-mummy",
+    "role": "mummy, bandage wraps"
+   },
+   {
+    "name": "neighbor-skeleton",
+    "role": "skeleton suit, painted bones"
+   },
+   {
+    "name": "neighbor-cat",
+    "role": "black cat costume (child)"
+   },
+   {
+    "name": "neighbor-bat",
+    "role": "bat costume, webbed wings"
+   },
+   {
+    "name": "neighbor-pumpkin",
+    "role": "pumpkin costume (child)"
+   },
+   {
+    "name": "neighbor-scarecrow",
+    "role": "scarecrow, burlap sack and straw"
+   },
+   {
+    "name": "neighbor-astronaut",
+    "role": "astronaut suit, bubble helmet"
+   },
+   {
+    "name": "neighbor-knight",
+    "role": "knight, steel armor and helm"
+   },
+   {
+    "name": "neighbor-devil",
+    "role": "little devil, horns and tail (child)"
+   }
+  ]
+ }
+}

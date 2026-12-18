@@ -1,0 +1,118 @@
+{
+ "_about": {
+  "pack": "Cardframe UI Lite v1.0",
+  "scale": 4,
+  "sheet": "sheets/<palette>/cardframe_ui_<sheet>_<palette>_4x.png (same layout in every palette)",
+  "rect": "x, y, w, h on that sheet; single PNGs are png/<palette>/4x/<category>/<name>.png",
+  "margins": "fixed border widths (left, top, right, bottom); corners are drawn 1:1",
+  "content": "insets for text / icons inside the sprite",
+  "stretch": "'stretch' slices are uniform along their axis (pixel-perfect at any size); 'tile' slices repeat from the inner edge (the last repeat is cropped)"
+ },
+ "sprites": {
+  "card_blank_s": {
+   "category": "frames",
+   "sheet": "cards",
+   "rect": [
+    8,
+    8,
+    128,
+    176
+   ],
+   "size": [
+    128,
+    176
+   ],
+   "margins": {
+    "left": 8,
+    "top": 8,
+    "right": 8,
+    "bottom": 8
+   },
+   "content": {
+    "left": 12,
+    "top": 12,
+    "right": 12,
+    "bottom": 12
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    20,
+    20
+   ],
+   "note": "blank parchment card (custom designs; also the playing-card face)"
+  },
+  "card_blank_l": {
+   "category": "frames",
+   "sheet": "cards",
+   "rect": [
+    144,
+    8,
+    256,
+    352
+   ],
+   "size": [
+    256,
+    352
+   ],
+   "margins": {
+    "left": 12,
+    "top": 12,
+    "right": 12,
+    "bottom": 12
+   },
+   "content": {
+    "left": 16,
+    "top": 16,
+    "right": 16,
+    "bottom": 16
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    28,
+    28
+   ],
+   "note": "blank parchment card (custom designs; also the playing-card face)"
+  },
+  "table_felt_green": {
+   "category": "table",
+   "sheet": "table",
+   "rect": [
+    8,
+    8,
+    96,
+    96
+   ],
+   "size": [
+    96,
+    96
+   ],
+   "margins": {
+    "left": 28,
+    "top": 28,
+    "right": 28,
+    "bottom": 28
+   },
+   "content": {
+    "left": 32,
+    "top": 32,
+    "right": 32,
+    "bottom": 32
+   },
+   "stretch": {
+    "horizontal": "stretch",
+    "vertical": "stretch"
+   },
+   "min_size": [
+    60,
+    60
+   ],
+   "note": "card table: wooden rail around green felt"
+  }
+ }
+}

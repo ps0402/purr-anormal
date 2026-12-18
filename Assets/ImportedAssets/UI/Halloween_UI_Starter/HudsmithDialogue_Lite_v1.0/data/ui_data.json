@@ -1,0 +1,300 @@
+{
+ "_about": {
+  "fonts": "Lanternbit (10 px line) and Quillstead (12 px line) by coohell, not included; numbers are 1x pixels. first_line_top = where the top of the font's line box goes (glyph row 0), relative to the sprite's top-left; add pitch for each next line.",
+  "palettes": [
+   "slate"
+  ]
+ },
+ "fonts": {
+  "lanternbit": {
+   "line": 10,
+   "baseline": 8,
+   "cap": 7,
+   "cap_top": 1,
+   "desc": 2,
+   "pitch": 11
+  },
+  "quillstead": {
+   "line": 12,
+   "baseline": 10,
+   "cap": 8,
+   "cap_top": 2,
+   "desc": 2,
+   "pitch": 14
+  }
+ },
+ "boxes": {
+  "box_classic": {
+   "inner": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "pad": [
+    5,
+    4
+   ],
+   "ink": {
+    "slot": "white",
+    "colors": {
+     "slate": "#f0e8d2"
+    }
+   },
+   "ink_dim": {
+    "slot": "highlight",
+    "colors": {
+     "slate": "#a8b0c0"
+    }
+   },
+   "text": {
+    "lanternbit": {
+     "line_px": 10,
+     "pitch": 11,
+     "first_line_top": [
+      9,
+      7
+     ],
+     "first_baseline": 15,
+     "cap_top": 8,
+     "right_inset": 9,
+     "box_height_for_lines": {
+      "1": 25,
+      "2": 36,
+      "3": 47,
+      "4": 58
+     },
+     "lines_for_height": "lines = floor((H - 25) / 11) + 1"
+    },
+    "quillstead": {
+     "line_px": 12,
+     "pitch": 14,
+     "first_line_top": [
+      9,
+      6
+     ],
+     "first_baseline": 16,
+     "cap_top": 8,
+     "right_inset": 9,
+     "box_height_for_lines": {
+      "1": 26,
+      "2": 40,
+      "3": 54,
+      "4": 68
+     },
+     "lines_for_height": "lines = floor((H - 26) / 14) + 1"
+    }
+   },
+   "caret": {
+    "animation": "caret_next",
+    "x_from_right": -15,
+    "y_from_bottom": -13
+   },
+   "nameplate": {
+    "y_from_top": -9,
+    "left_x": 4,
+    "right_x_from_right": -4,
+    "center": "x = (box width - plate width) / 2",
+    "note": "plate bottom sits 2 px into the text well; keep pad >= 3 so the first line clears it"
+   }
+  },
+  "box_bubble": {
+   "inner": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "pad": [
+    4,
+    3
+   ],
+   "ink": {
+    "slot": "outline",
+    "colors": {
+     "slate": "#14161c"
+    }
+   },
+   "ink_dim": {
+    "slot": "base",
+    "colors": {
+     "slate": "#454c5c"
+    }
+   },
+   "text": {
+    "lanternbit": {
+     "line_px": 10,
+     "pitch": 11,
+     "first_line_top": [
+      6,
+      4
+     ],
+     "first_baseline": 12,
+     "cap_top": 5,
+     "right_inset": 6,
+     "box_height_for_lines": {
+      "1": 19,
+      "2": 30,
+      "3": 41,
+      "4": 52
+     },
+     "lines_for_height": "lines = floor((H - 19) / 11) + 1"
+    },
+    "quillstead": {
+     "line_px": 12,
+     "pitch": 14,
+     "first_line_top": [
+      6,
+      3
+     ],
+     "first_baseline": 13,
+     "cap_top": 5,
+     "right_inset": 6,
+     "box_height_for_lines": {
+      "1": 20,
+      "2": 34,
+      "3": 48,
+      "4": 62
+     },
+     "lines_for_height": "lines = floor((H - 20) / 14) + 1"
+    }
+   },
+   "caret": {
+    "animation": "caret_next",
+    "x_from_right": -13,
+    "y_from_bottom": -11
+   },
+   "nameplate": {
+    "y_from_top": -11,
+    "left_x": 2,
+    "right_x_from_right": -2,
+    "center": "x = (box width - plate width) / 2",
+    "note": "plate bottom sits 2 px into the text well; keep pad >= 3 so the first line clears it"
+   }
+  }
+ },
+ "plates": {
+  "plate_left_red": {
+   "shape": "left",
+   "accent": "red",
+   "height": 15,
+   "label_area": {
+    "left": 4,
+    "right": 7
+   },
+   "label_line_top": {
+    "lanternbit": 3,
+    "quillstead": 1
+   },
+   "label_color": {
+    "slate": "#f0e8d2"
+   }
+  }
+ },
+ "tabs": {},
+ "overlays": {
+  "bubble_tail_down_left": {
+   "overlay_for": "box_bubble",
+   "anchor": {
+    "edge": "bottom",
+    "y_from_box_bottom": -2,
+    "along": "x",
+    "range": "x from 6 to box width - 6 - 11",
+    "min_box_width": 23
+   },
+   "size": [
+    11,
+    11
+   ]
+  }
+ },
+ "choices": {
+  "choice_dark": {
+   "states": {
+    "normal": {
+     "sprite": "choice_dark_normal",
+     "content": {
+      "left": 5,
+      "top": 2,
+      "right": 5,
+      "bottom": 2
+     },
+     "label_line_top": {
+      "lanternbit": 3,
+      "quillstead": 1
+     },
+     "label_color": {
+      "slate": "#a8b0c0"
+     }
+    },
+    "hover": {
+     "sprite": "choice_dark_hover",
+     "content": {
+      "left": 5,
+      "top": 2,
+      "right": 5,
+      "bottom": 2
+     },
+     "label_line_top": {
+      "lanternbit": 3,
+      "quillstead": 1
+     },
+     "label_color": {
+      "slate": "#f0e8d2"
+     }
+    },
+    "pressed": {
+     "sprite": "choice_dark_pressed",
+     "content": {
+      "left": 5,
+      "top": 3,
+      "right": 5,
+      "bottom": 1
+     },
+     "label_line_top": {
+      "lanternbit": 4,
+      "quillstead": 2
+     },
+     "label_color": {
+      "slate": "#f0ba46"
+     }
+    },
+    "disabled": {
+     "sprite": "choice_dark_disabled",
+     "content": {
+      "left": 5,
+      "top": 2,
+      "right": 5,
+      "bottom": 2
+     },
+     "label_line_top": {
+      "lanternbit": 3,
+      "quillstead": 1
+     },
+     "label_color": {
+      "slate": "#f0e8d2"
+     }
+    }
+   }
+  }
+ },
+ "number_badges": {},
+ "prompt": {},
+ "timer": {},
+ "quick_buttons": {},
+ "backlog": {},
+ "portraits": {},
+ "emotes": {},
+ "animations": {
+  "caret_next": {
+   "frames": [
+    "caret_next_0",
+    "caret_next_1",
+    "caret_next_2",
+    "caret_next_3"
+   ],
+   "fps": 6,
+   "loop": true
+  }
+ }
+}

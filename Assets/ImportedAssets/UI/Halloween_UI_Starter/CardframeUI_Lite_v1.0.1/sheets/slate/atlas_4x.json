@@ -1,0 +1,358 @@
+{
+ "sheets": {
+  "cards": {
+   "image": "cardframe_ui_cards_slate_4x.png",
+   "size": [
+    2048,
+    736
+   ]
+  },
+  "playing": {
+   "image": "cardframe_ui_playing_slate_4x.png",
+   "size": [
+    4096,
+    128
+   ]
+  },
+  "table": {
+   "image": "cardframe_ui_table_slate_4x.png",
+   "size": [
+    2048,
+    208
+   ]
+  }
+ },
+ "scale": 4,
+ "palette": "slate",
+ "frames": {
+  "card_blank_s": {
+   "sheet": "cards",
+   "x": 8,
+   "y": 8,
+   "w": 128,
+   "h": 176
+  },
+  "card_blank_l": {
+   "sheet": "cards",
+   "x": 144,
+   "y": 8,
+   "w": 256,
+   "h": 352
+  },
+  "back_royal_s": {
+   "sheet": "cards",
+   "x": 8,
+   "y": 376,
+   "w": 128,
+   "h": 176
+  },
+  "back_royal_l": {
+   "sheet": "cards",
+   "x": 144,
+   "y": 376,
+   "w": 256,
+   "h": 352
+  },
+  "pip_spade_s": {
+   "sheet": "playing",
+   "x": 8,
+   "y": 8,
+   "w": 20,
+   "h": 24
+  },
+  "pip_spade_m": {
+   "sheet": "playing",
+   "x": 36,
+   "y": 8,
+   "w": 36,
+   "h": 36
+  },
+  "pip_spade_l": {
+   "sheet": "playing",
+   "x": 80,
+   "y": 8,
+   "w": 60,
+   "h": 60
+  },
+  "pip_heart_s": {
+   "sheet": "playing",
+   "x": 148,
+   "y": 8,
+   "w": 20,
+   "h": 24
+  },
+  "pip_heart_m": {
+   "sheet": "playing",
+   "x": 176,
+   "y": 8,
+   "w": 36,
+   "h": 36
+  },
+  "pip_heart_l": {
+   "sheet": "playing",
+   "x": 220,
+   "y": 8,
+   "w": 60,
+   "h": 60
+  },
+  "pip_diamond_s": {
+   "sheet": "playing",
+   "x": 288,
+   "y": 8,
+   "w": 20,
+   "h": 24
+  },
+  "pip_diamond_m": {
+   "sheet": "playing",
+   "x": 316,
+   "y": 8,
+   "w": 36,
+   "h": 36
+  },
+  "pip_diamond_l": {
+   "sheet": "playing",
+   "x": 360,
+   "y": 8,
+   "w": 60,
+   "h": 60
+  },
+  "pip_club_s": {
+   "sheet": "playing",
+   "x": 428,
+   "y": 8,
+   "w": 20,
+   "h": 24
+  },
+  "pip_club_m": {
+   "sheet": "playing",
+   "x": 456,
+   "y": 8,
+   "w": 36,
+   "h": 36
+  },
+  "pip_club_l": {
+   "sheet": "playing",
+   "x": 500,
+   "y": 8,
+   "w": 60,
+   "h": 60
+  },
+  "rank_black_bold_a": {
+   "sheet": "playing",
+   "x": 8,
+   "y": 84,
+   "w": 24,
+   "h": 28
+  },
+  "rank_black_bold_2": {
+   "sheet": "playing",
+   "x": 40,
+   "y": 84,
+   "w": 24,
+   "h": 28
+  },
+  "rank_black_bold_3": {
+   "sheet": "playing",
+   "x": 72,
+   "y": 84,
+   "w": 24,
+   "h": 28
+  },
+  "rank_black_bold_4": {
+   "sheet": "playing",
+   "x": 104,
+   "y": 84,
+   "w": 24,
+   "h": 28
+  },
+  "rank_black_bold_5": {
+   "sheet": "playing",
+   "x": 136,
+   "y": 84,
+   "w": 24,
+   "h": 28
+  },
+  "rank_black_bold_6": {
+   "sheet": "playing",
+   "x": 168,
+   "y": 84,
+   "w": 24,
+   "h": 28
+  },
+  "rank_black_bold_7": {
+   "sheet": "playing",
+   "x": 200,
+   "y": 84,
+   "w": 24,
+   "h": 28
+  },
+  "rank_black_bold_8": {
+   "sheet": "playing",
+   "x": 232,
+   "y": 84,
+   "w": 24,
+   "h": 28
+  },
+  "rank_black_bold_9": {
+   "sheet": "playing",
+   "x": 264,
+   "y": 84,
+   "w": 24,
+   "h": 28
+  },
+  "rank_black_bold_10": {
+   "sheet": "playing",
+   "x": 296,
+   "y": 84,
+   "w": 36,
+   "h": 28
+  },
+  "rank_black_bold_j": {
+   "sheet": "playing",
+   "x": 340,
+   "y": 84,
+   "w": 24,
+   "h": 28
+  },
+  "rank_black_bold_q": {
+   "sheet": "playing",
+   "x": 372,
+   "y": 84,
+   "w": 24,
+   "h": 28
+  },
+  "rank_black_bold_k": {
+   "sheet": "playing",
+   "x": 404,
+   "y": 84,
+   "w": 24,
+   "h": 28
+  },
+  "rank_black_mini_a": {
+   "sheet": "playing",
+   "x": 436,
+   "y": 84,
+   "w": 12,
+   "h": 20
+  },
+  "rank_black_mini_2": {
+   "sheet": "playing",
+   "x": 456,
+   "y": 84,
+   "w": 12,
+   "h": 20
+  },
+  "rank_black_mini_3": {
+   "sheet": "playing",
+   "x": 476,
+   "y": 84,
+   "w": 12,
+   "h": 20
+  },
+  "rank_black_mini_4": {
+   "sheet": "playing",
+   "x": 496,
+   "y": 84,
+   "w": 12,
+   "h": 20
+  },
+  "rank_black_mini_5": {
+   "sheet": "playing",
+   "x": 516,
+   "y": 84,
+   "w": 12,
+   "h": 20
+  },
+  "rank_black_mini_6": {
+   "sheet": "playing",
+   "x": 536,
+   "y": 84,
+   "w": 12,
+   "h": 20
+  },
+  "rank_black_mini_7": {
+   "sheet": "playing",
+   "x": 556,
+   "y": 84,
+   "w": 12,
+   "h": 20
+  },
+  "rank_black_mini_8": {
+   "sheet": "playing",
+   "x": 576,
+   "y": 84,
+   "w": 12,
+   "h": 20
+  },
+  "rank_black_mini_9": {
+   "sheet": "playing",
+   "x": 596,
+   "y": 84,
+   "w": 12,
+   "h": 20
+  },
+  "rank_black_mini_10": {
+   "sheet": "playing",
+   "x": 616,
+   "y": 84,
+   "w": 20,
+   "h": 20
+  },
+  "rank_black_mini_j": {
+   "sheet": "playing",
+   "x": 644,
+   "y": 84,
+   "w": 12,
+   "h": 20
+  },
+  "rank_black_mini_q": {
+   "sheet": "playing",
+   "x": 664,
+   "y": 84,
+   "w": 12,
+   "h": 20
+  },
+  "rank_black_mini_k": {
+   "sheet": "playing",
+   "x": 684,
+   "y": 84,
+   "w": 12,
+   "h": 20
+  },
+  "table_felt_green": {
+   "sheet": "table",
+   "x": 8,
+   "y": 8,
+   "w": 96,
+   "h": 96
+  },
+  "end_turn_normal": {
+   "sheet": "table",
+   "x": 8,
+   "y": 120,
+   "w": 192,
+   "h": 72
+  },
+  "end_turn_hover": {
+   "sheet": "table",
+   "x": 208,
+   "y": 120,
+   "w": 192,
+   "h": 72
+  },
+  "end_turn_pressed": {
+   "sheet": "table",
+   "x": 408,
+   "y": 120,
+   "w": 192,
+   "h": 72
+  },
+  "end_turn_disabled": {
+   "sheet": "table",
+   "x": 608,
+   "y": 120,
+   "w": 192,
+   "h": 72
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "note": "every sprite uses only these slots + transparent; palettes map slot -> colour",
+ "slate": {
+  "title": "Slate & Gold",
+  "slots": {
+   "outline": "#14161c",
+   "shadow": "#2a2f3a",
+   "base": "#454c5c",
+   "light": "#6b7488",
+   "highlight": "#a8b0c0",
+   "white": "#f0e8d2",
+   "gold": "#f0ba46",
+   "gold-dark": "#b07a24",
+   "red": "#d64c40",
+   "red-dark": "#8c2c28",
+   "green": "#6cc070",
+   "green-dark": "#3a7a44",
+   "blue": "#60a8d8",
+   "blue-dark": "#33608c"
+  }
+ }
+}

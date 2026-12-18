@@ -1,0 +1,2355 @@
+fileFormatVersion: 2
+guid: 0d1a39d244de2244c8511341cc8a390f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7343225581246382401
+    second: player-pirate_0
+  - first:
+      213: 4433568790199631543
+    second: player-pirate_1
+  - first:
+      213: -2462850441722514530
+    second: player-pirate_2
+  - first:
+      213: -3255915243872759304
+    second: player-pirate_3
+  - first:
+      213: -4127505114534076106
+    second: player-pirate_4
+  - first:
+      213: -2517566972315666810
+    second: player-pirate_5
+  - first:
+      213: -503032353460695464
+    second: player-pirate_6
+  - first:
+      213: -2905809228641173712
+    second: player-pirate_7
+  - first:
+      213: 1755551399372026465
+    second: player-pirate_8
+  - first:
+      213: -8783730274196139828
+    second: player-pirate_9
+  - first:
+      213: -1762510065333916540
+    second: player-pirate_10
+  - first:
+      213: 8339990830485473027
+    second: player-pirate_11
+  - first:
+      213: 1808871592622048565
+    second: player-pirate_12
+  - first:
+      213: -8062442144503286558
+    second: player-pirate_13
+  - first:
+      213: 1385895218129074140
+    second: player-pirate_14
+  - first:
+      213: 7346569026050731681
+    second: player-pirate_15
+  - first:
+      213: -2509460157291813278
+    second: player-pirate_16
+  - first:
+      213: -3628994375064066277
+    second: player-pirate_17
+  - first:
+      213: -5322100468972230999
+    second: player-pirate_18
+  - first:
+      213: 4667997146303971263
+    second: player-pirate_19
+  - first:
+      213: -1363931985607952771
+    second: player-pirate_20
+  - first:
+      213: 1234082303102789765
+    second: player-pirate_21
+  - first:
+      213: -8252345891550919439
+    second: player-pirate_22
+  - first:
+      213: 6075865659220664435
+    second: player-pirate_23
+  - first:
+      213: -329289458827970036
+    second: player-pirate_24
+  - first:
+      213: -6341956675030016541
+    second: player-pirate_25
+  - first:
+      213: 7561465178953300554
+    second: player-pirate_26
+  - first:
+      213: -2261940016171074675
+    second: player-pirate_27
+  - first:
+      213: -7928751221250830787
+    second: player-pirate_28
+  - first:
+      213: -7365957025651355478
+    second: player-pirate_29
+  - first:
+      213: -2021181825109266908
+    second: player-pirate_30
+  - first:
+      213: -4903273875828049722
+    second: player-pirate_31
+  - first:
+      213: 7175896981699245858
+    second: player-pirate_32
+  - first:
+      213: 4764272542314768010
+    second: player-pirate_33
+  - first:
+      213: -8948118326082168132
+    second: player-pirate_34
+  - first:
+      213: -5018244656965780629
+    second: player-pirate_35
+  - first:
+      213: 3361439109458558222
+    second: player-pirate_36
+  - first:
+      213: -3968817250284482737
+    second: player-pirate_37
+  - first:
+      213: -1486053327925469968
+    second: player-pirate_38
+  - first:
+      213: -4866323003649259383
+    second: player-pirate_39
+  - first:
+      213: -1440114172373695305
+    second: player-pirate_40
+  - first:
+      213: 7017607796520150673
+    second: player-pirate_41
+  - first:
+      213: -2724614797469941585
+    second: player-pirate_42
+  - first:
+      213: 944746547563844696
+    second: player-pirate_43
+  - first:
+      213: -2443541978357135635
+    second: player-pirate_44
+  - first:
+      213: -8131106723981935155
+    second: player-pirate_45
+  - first:
+      213: -3792288362245963248
+    second: player-pirate_46
+  - first:
+      213: 2620751894989419376
+    second: player-pirate_47
+  - first:
+      213: -4694842116889922257
+    second: player-pirate_48
+  - first:
+      213: -333192954492715847
+    second: player-pirate_49
+  - first:
+      213: 4098412168444480167
+    second: player-pirate_50
+  - first:
+      213: -9024150449767715140
+    second: player-pirate_51
+  - first:
+      213: 6031804611241734762
+    second: player-pirate_52
+  - first:
+      213: -4001451593297321240
+    second: player-pirate_53
+  - first:
+      213: -3628244202469381121
+    second: player-pirate_54
+  - first:
+      213: -642013652117543405
+    second: player-pirate_55
+  - first:
+      213: -1832084488140484496
+    second: player-pirate_56
+  - first:
+      213: -6573066062680565440
+    second: player-pirate_57
+  - first:
+      213: 8602727528669775929
+    second: player-pirate_58
+  - first:
+      213: 2200676820954540679
+    second: player-pirate_59
+  - first:
+      213: 3192784428086030345
+    second: player-pirate_60
+  - first:
+      213: -3834118052335353291
+    second: player-pirate_61
+  - first:
+      213: 9175705141427776493
+    second: player-pirate_62
+  - first:
+      213: 8320549553869325646
+    second: player-pirate_63
+  - first:
+      213: -2937222265382438014
+    second: player-pirate_64
+  - first:
+      213: 1573746784807020015
+    second: player-pirate_65
+  - first:
+      213: -6086962602083029015
+    second: player-pirate_66
+  - first:
+      213: 4941152410009600359
+    second: player-pirate_67
+  - first:
+      213: 7183366473538400508
+    second: player-pirate_68
+  - first:
+      213: 2586324742032436605
+    second: player-pirate_69
+  - first:
+      213: 737358056182876648
+    second: player-pirate_70
+  - first:
+      213: -3358086005092364700
+    second: player-pirate_71
+  - first:
+      213: 8005705194327576822
+    second: player-pirate_72
+  - first:
+      213: 8539580609384435835
+    second: player-pirate_73
+  - first:
+      213: 5496463054164352194
+    second: player-pirate_74
+  - first:
+      213: 8403572951285449588
+    second: player-pirate_75
+  - first:
+      213: -4642893964090832095
+    second: player-pirate_76
+  - first:
+      213: 2943509549484713359
+    second: player-pirate_77
+  - first:
+      213: -7576719674399892855
+    second: player-pirate_78
+  - first:
+      213: 446737838269108450
+    second: player-pirate_79
+  - first:
+      213: 6642532373607944009
+    second: player-pirate_80
+  - first:
+      213: -8228166100274402320
+    second: player-pirate_81
+  - first:
+      213: -8075517649622770303
+    second: player-pirate_82
+  - first:
+      213: -7646370894146413925
+    second: player-pirate_83
+  - first:
+      213: 4080720004476512609
+    second: player-pirate_84
+  - first:
+      213: 3195138611928808662
+    second: player-pirate_85
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: player-pirate_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2979
+        width: 257
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbe7f3c6d3f971a90800000000000000
+      internalID: -7343225581246382401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_1
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 2883
+        width: 54
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7be7b1b1353378d30800000000000000
+      internalID: 4433568790199631543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_2
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 2883
+        width: 54
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e93373e629232ddd0800000000000000
+      internalID: -2462850441722514530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_3
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 2883
+        width: 54
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f15f26165aa0d2d0800000000000000
+      internalID: -3255915243872759304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_4
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 2883
+        width: 54
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 631a69f77f728b6c0800000000000000
+      internalID: -4127505114534076106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2787
+        width: 53
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6867ed46d2ecf0dd0800000000000000
+      internalID: -2517566972315666810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_6
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 2787
+        width: 54
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85e427d5dbed409f0800000000000000
+      internalID: -503032353460695464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_7
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 2787
+        width: 54
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03f7ac5f6ed7ca7d0800000000000000
+      internalID: -2905809228641173712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_8
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 2787
+        width: 54
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 162728842b8fc5810800000000000000
+      internalID: 1755551399372026465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2691
+        width: 257
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc0d1b39adbe91680800000000000000
+      internalID: -8783730274196139828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2591
+        width: 384
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48ca8ba0f6e4a87e0800000000000000
+      internalID: -1762510065333916540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_11
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 2499
+        width: 58
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3070a1129799db370800000000000000
+      internalID: 8339990830485473027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_12
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 2499
+        width: 54
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 535488231276a1910800000000000000
+      internalID: 1808871592622048565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_13
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 2499
+        width: 54
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e43eb216937c1090800000000000000
+      internalID: -8062442144503286558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_14
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 2499
+        width: 54
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd7fe7cab50bb3310800000000000000
+      internalID: 1385895218129074140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_15
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 2499
+        width: 54
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ae24abfa9144f560800000000000000
+      internalID: 7346569026050731681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_16
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 2499
+        width: 53
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26620aa584b9c2dd0800000000000000
+      internalID: -2509460157291813278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2403
+        width: 57
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b176a66d7d833adc0800000000000000
+      internalID: -3628994375064066277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_18
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 2403
+        width: 54
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a668f732d91426b0800000000000000
+      internalID: -5322100468972230999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_19
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 2403
+        width: 54
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbf3cf52cae08c040800000000000000
+      internalID: 4667997146303971263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_20
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 2403
+        width: 54
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d767b04e517521de0800000000000000
+      internalID: -1363931985607952771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_21
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 2403
+        width: 54
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 588a904f057502110800000000000000
+      internalID: 1234082303102789765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_22
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 2403
+        width: 54
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f4047a6227c97d80800000000000000
+      internalID: -8252345891550919439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2303
+        width: 384
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 370a7d030afc15450800000000000000
+      internalID: 6075865659220664435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2207
+        width: 384
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0a374a5bf02e6bf0800000000000000
+      internalID: -329289458827970036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_25
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 2115
+        width: 62
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ed1be35108dcf7a0800000000000000
+      internalID: -6341956675030016541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_26
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 2115
+        width: 58
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4a3ff49488bfe860800000000000000
+      internalID: 7561465178953300554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_27
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 2115
+        width: 58
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8bb1e02a89fb90e0800000000000000
+      internalID: -2261940016171074675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_28
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 2115
+        width: 58
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3e46e8c5ca67f190800000000000000
+      internalID: -7928751221250830787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_29
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 2115
+        width: 58
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa012479c1dd6c990800000000000000
+      internalID: -7365957025651355478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_30
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 2115
+        width: 57
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42ee2e7b6d153f3e0800000000000000
+      internalID: -2021181825109266908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2019
+        width: 61
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c8f0da736214fbb0800000000000000
+      internalID: -4903273875828049722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_32
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 2019
+        width: 58
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2273bfa0948e59360800000000000000
+      internalID: 7175896981699245858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_33
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 2019
+        width: 58
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a86a1d192a81e1240800000000000000
+      internalID: 4764272542314768010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_34
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 2019
+        width: 58
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cba95b5aac5e1d380800000000000000
+      internalID: -8948118326082168132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_35
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 2019
+        width: 58
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b7d81821d9b5ab0800000000000000
+      internalID: -5018244656965780629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_36
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 2019
+        width: 58
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0df1657f0b36ae20800000000000000
+      internalID: 3361439109458558222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_37
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1919
+        width: 384
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4fc9521dbdebe8c0800000000000000
+      internalID: -3968817250284482737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_38
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1823
+        width: 384
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fc17b72f5a706be0800000000000000
+      internalID: -1486053327925469968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1731
+        width: 384
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9888c25d209577cb0800000000000000
+      internalID: -4866323003649259383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1635
+        width: 384
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b409af4acfa30ce0800000000000000
+      internalID: -1440114172373695305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_41
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1535
+        width: 384
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 196689c2c1d836160800000000000000
+      internalID: 7017607796520150673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1443
+        width: 257
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa0080ff649303ad0800000000000000
+      internalID: -2724614797469941585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_43
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 1347
+        width: 62
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 854d152caf96c1d00800000000000000
+      internalID: 944746547563844696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_44
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 1347
+        width: 62
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de68442648bc61ed0800000000000000
+      internalID: -2443541978357135635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_45
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 1347
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcd3446d381882f80800000000000000
+      internalID: -8131106723981935155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_46
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 1347
+        width: 62
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0124b72b3d51f5bc0800000000000000
+      internalID: -3792288362245963248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_47
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1251
+        width: 61
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 073b64196f7ce5420800000000000000
+      internalID: 2620751894989419376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_48
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 1251
+        width: 62
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f25bb3218f198deb0800000000000000
+      internalID: -4694842116889922257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_49
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 1251
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bc7cc1f5c2406bf0800000000000000
+      internalID: -333192954492715847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_50
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 1251
+        width: 62
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aa8543272c70e830800000000000000
+      internalID: 4098412168444480167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_51
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1159
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbee9e95af6c3c280800000000000000
+      internalID: -9024150449767715140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_52
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1059
+        width: 384
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6270a7065645b350800000000000000
+      internalID: 6031804611241734762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_53
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 963
+        width: 62
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e2a79bf9fcf778c0800000000000000
+      internalID: -4001451593297321240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_54
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 963
+        width: 62
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffb21710f13e5adc0800000000000000
+      internalID: -3628244202469381121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_55
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 963
+        width: 58
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31625942cfb1717f0800000000000000
+      internalID: -642013652117543405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_56
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 963
+        width: 62
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07012e56dd02396e0800000000000000
+      internalID: -1832084488140484496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_57
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 963
+        width: 58
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 049dfb8dd37c7c4a0800000000000000
+      internalID: -6573066062680565440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_58
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 963
+        width: 61
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93806ddab17036770800000000000000
+      internalID: 8602727528669775929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_59
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 867
+        width: 61
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78a6e62b8ef5a8e10800000000000000
+      internalID: 2200676820954540679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_60
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 867
+        width: 62
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9007770758c0f4c20800000000000000
+      internalID: 3192784428086030345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_61
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 867
+        width: 58
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53283a702f97acac0800000000000000
+      internalID: -3834118052335353291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_62
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 867
+        width: 62
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deb278e0637a65f70800000000000000
+      internalID: 9175705141427776493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_63
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 867
+        width: 58
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e458a6e2cb7887370800000000000000
+      internalID: 8320549553869325646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_64
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 867
+        width: 62
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28bf28569e3ec37d0800000000000000
+      internalID: -2937222265382438014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_65
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 771
+        width: 384
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe5e5dadc5217d510800000000000000
+      internalID: 1573746784807020015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_66
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 675
+        width: 384
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9efe0c573c3c68ba0800000000000000
+      internalID: -6086962602083029015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_67
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 579
+        width: 62
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76100b300ff729440800000000000000
+      internalID: 4941152410009600359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_68
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 579
+        width: 62
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf0f4b2afb170b360800000000000000
+      internalID: 7183366473538400508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_69
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 579
+        width: 62
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7da5a266a874e320800000000000000
+      internalID: 2586324742032436605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_70
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 579
+        width: 62
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e98d03de3f9b3a00800000000000000
+      internalID: 737358056182876648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_71
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 579
+        width: 62
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46e424df19ea561d0800000000000000
+      internalID: -3358086005092364700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_72
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 579
+        width: 61
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f0156c457af91f60800000000000000
+      internalID: 8005705194327576822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_73
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 483
+        width: 61
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b705c21d15fa28670800000000000000
+      internalID: 8539580609384435835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_74
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 483
+        width: 62
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cc5688b60c574c40800000000000000
+      internalID: 5496463054164352194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_75
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 483
+        width: 62
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 473437d331d7f9470800000000000000
+      internalID: 8403572951285449588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_76
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 483
+        width: 62
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12b8f8ce980219fb0800000000000000
+      internalID: -4642893964090832095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_77
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 483
+        width: 62
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f85a102075279d820800000000000000
+      internalID: 2943509549484713359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_78
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 483
+        width: 62
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98a5eac69951ad690800000000000000
+      internalID: -7576719674399892855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_79
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 387
+        width: 384
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e091cd62b1233600800000000000000
+      internalID: 446737838269108450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_80
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 287
+        width: 384
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94f0fe900040f2c50800000000000000
+      internalID: 6642532373607944009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_81
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 191
+        width: 321
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fbab38c68eafcd80800000000000000
+      internalID: -8228166100274402320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_82
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 195
+        width: 65
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18d56dccb7ffdef80800000000000000
+      internalID: -8075517649622770303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_83
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 99
+        width: 65
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9a54891f22a2e590800000000000000
+      internalID: -7646370894146413925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_84
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 95
+        width: 321
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16927a63931a1a830800000000000000
+      internalID: 4080720004476512609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-pirate_85
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 384
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dcb62493a9675c20800000000000000
+      internalID: 3195138611928808662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      player-pirate_0: -7343225581246382401
+      player-pirate_1: 4433568790199631543
+      player-pirate_10: -1762510065333916540
+      player-pirate_11: 8339990830485473027
+      player-pirate_12: 1808871592622048565
+      player-pirate_13: -8062442144503286558
+      player-pirate_14: 1385895218129074140
+      player-pirate_15: 7346569026050731681
+      player-pirate_16: -2509460157291813278
+      player-pirate_17: -3628994375064066277
+      player-pirate_18: -5322100468972230999
+      player-pirate_19: 4667997146303971263
+      player-pirate_2: -2462850441722514530
+      player-pirate_20: -1363931985607952771
+      player-pirate_21: 1234082303102789765
+      player-pirate_22: -8252345891550919439
+      player-pirate_23: 6075865659220664435
+      player-pirate_24: -329289458827970036
+      player-pirate_25: -6341956675030016541
+      player-pirate_26: 7561465178953300554
+      player-pirate_27: -2261940016171074675
+      player-pirate_28: -7928751221250830787
+      player-pirate_29: -7365957025651355478
+      player-pirate_3: -3255915243872759304
+      player-pirate_30: -2021181825109266908
+      player-pirate_31: -4903273875828049722
+      player-pirate_32: 7175896981699245858
+      player-pirate_33: 4764272542314768010
+      player-pirate_34: -8948118326082168132
+      player-pirate_35: -5018244656965780629
+      player-pirate_36: 3361439109458558222
+      player-pirate_37: -3968817250284482737
+      player-pirate_38: -1486053327925469968
+      player-pirate_39: -4866323003649259383
+      player-pirate_4: -4127505114534076106
+      player-pirate_40: -1440114172373695305
+      player-pirate_41: 7017607796520150673
+      player-pirate_42: -2724614797469941585
+      player-pirate_43: 944746547563844696
+      player-pirate_44: -2443541978357135635
+      player-pirate_45: -8131106723981935155
+      player-pirate_46: -3792288362245963248
+      player-pirate_47: 2620751894989419376
+      player-pirate_48: -4694842116889922257
+      player-pirate_49: -333192954492715847
+      player-pirate_5: -2517566972315666810
+      player-pirate_50: 4098412168444480167
+      player-pirate_51: -9024150449767715140
+      player-pirate_52: 6031804611241734762
+      player-pirate_53: -4001451593297321240
+      player-pirate_54: -3628244202469381121
+      player-pirate_55: -642013652117543405
+      player-pirate_56: -1832084488140484496
+      player-pirate_57: -6573066062680565440
+      player-pirate_58: 8602727528669775929
+      player-pirate_59: 2200676820954540679
+      player-pirate_6: -503032353460695464
+      player-pirate_60: 3192784428086030345
+      player-pirate_61: -3834118052335353291
+      player-pirate_62: 9175705141427776493
+      player-pirate_63: 8320549553869325646
+      player-pirate_64: -2937222265382438014
+      player-pirate_65: 1573746784807020015
+      player-pirate_66: -6086962602083029015
+      player-pirate_67: 4941152410009600359
+      player-pirate_68: 7183366473538400508
+      player-pirate_69: 2586324742032436605
+      player-pirate_7: -2905809228641173712
+      player-pirate_70: 737358056182876648
+      player-pirate_71: -3358086005092364700
+      player-pirate_72: 8005705194327576822
+      player-pirate_73: 8539580609384435835
+      player-pirate_74: 5496463054164352194
+      player-pirate_75: 8403572951285449588
+      player-pirate_76: -4642893964090832095
+      player-pirate_77: 2943509549484713359
+      player-pirate_78: -7576719674399892855
+      player-pirate_79: 446737838269108450
+      player-pirate_8: 1755551399372026465
+      player-pirate_80: 6642532373607944009
+      player-pirate_81: -8228166100274402320
+      player-pirate_82: -8075517649622770303
+      player-pirate_83: -7646370894146413925
+      player-pirate_84: 4080720004476512609
+      player-pirate_85: 3195138611928808662
+      player-pirate_9: -8783730274196139828
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

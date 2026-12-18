@@ -1,0 +1,118 @@
+{
+ "image": "hudsmith_dialogue_slate_4x.png",
+ "size": [
+  1024,
+  400
+ ],
+ "scale": 4,
+ "frames": {
+  "box_classic": {
+   "x": 8,
+   "y": 8,
+   "w": 96,
+   "h": 96
+  },
+  "box_bubble": {
+   "x": 112,
+   "y": 8,
+   "w": 96,
+   "h": 96
+  },
+  "bubble_tail_down_left": {
+   "x": 216,
+   "y": 8,
+   "w": 44,
+   "h": 44
+  },
+  "plate_left_red": {
+   "x": 8,
+   "y": 120,
+   "w": 96,
+   "h": 60
+  },
+  "choice_dark_normal": {
+   "x": 8,
+   "y": 196,
+   "w": 96,
+   "h": 60
+  },
+  "choice_dark_hover": {
+   "x": 112,
+   "y": 196,
+   "w": 96,
+   "h": 60
+  },
+  "choice_dark_pressed": {
+   "x": 216,
+   "y": 196,
+   "w": 96,
+   "h": 60
+  },
+  "choice_dark_disabled": {
+   "x": 320,
+   "y": 196,
+   "w": 96,
+   "h": 60
+  },
+  "caret_next_0": {
+   "x": 8,
+   "y": 272,
+   "w": 36,
+   "h": 32
+  },
+  "caret_next_1": {
+   "x": 52,
+   "y": 272,
+   "w": 36,
+   "h": 32
+  },
+  "caret_next_2": {
+   "x": 96,
+   "y": 272,
+   "w": 36,
+   "h": 32
+  },
+  "caret_next_3": {
+   "x": 140,
+   "y": 272,
+   "w": 36,
+   "h": 32
+  },
+  "emote_exclaim": {
+   "x": 8,
+   "y": 320,
+   "w": 64,
+   "h": 64
+  },
+  "emote_question": {
+   "x": 80,
+   "y": 320,
+   "w": 64,
+   "h": 64
+  },
+  "emote_heart": {
+   "x": 152,
+   "y": 320,
+   "w": 64,
+   "h": 64
+  },
+  "emote_anger": {
+   "x": 224,
+   "y": 320,
+   "w": 64,
+   "h": 64
+  },
+  "emote_sweat": {
+   "x": 296,
+   "y": 320,
+   "w": 64,
+   "h": 64
+  },
+  "emote_music": {
+   "x": 368,
+   "y": 320,
+   "w": 64,
+   "h": 64
+  }
+ }
+}

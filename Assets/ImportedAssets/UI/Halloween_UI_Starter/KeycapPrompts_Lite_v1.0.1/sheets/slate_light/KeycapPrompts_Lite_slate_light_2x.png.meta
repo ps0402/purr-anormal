@@ -1,0 +1,717 @@
+fileFormatVersion: 2
+guid: 4d0a7ab4a4059414cae2b5ed207d0cb9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1216491266335744453
+    second: KeycapPrompts_Lite_slate_light_2x_0
+  - first:
+      213: -7511035464503933025
+    second: KeycapPrompts_Lite_slate_light_2x_1
+  - first:
+      213: -6899294493649561981
+    second: KeycapPrompts_Lite_slate_light_2x_2
+  - first:
+      213: -7928454355742271628
+    second: KeycapPrompts_Lite_slate_light_2x_3
+  - first:
+      213: 2688334824230049747
+    second: KeycapPrompts_Lite_slate_light_2x_4
+  - first:
+      213: 8296129527323789130
+    second: KeycapPrompts_Lite_slate_light_2x_5
+  - first:
+      213: -8699511375076334254
+    second: KeycapPrompts_Lite_slate_light_2x_6
+  - first:
+      213: -4059561495375478134
+    second: KeycapPrompts_Lite_slate_light_2x_7
+  - first:
+      213: 3721231994985852420
+    second: KeycapPrompts_Lite_slate_light_2x_8
+  - first:
+      213: -2620506694128649801
+    second: KeycapPrompts_Lite_slate_light_2x_9
+  - first:
+      213: 4972221433404347247
+    second: KeycapPrompts_Lite_slate_light_2x_10
+  - first:
+      213: 143087066798650653
+    second: KeycapPrompts_Lite_slate_light_2x_11
+  - first:
+      213: -1898945515487404192
+    second: KeycapPrompts_Lite_slate_light_2x_12
+  - first:
+      213: 2634996224780116840
+    second: KeycapPrompts_Lite_slate_light_2x_13
+  - first:
+      213: 2157808554066304748
+    second: KeycapPrompts_Lite_slate_light_2x_14
+  - first:
+      213: -5356656765175186426
+    second: KeycapPrompts_Lite_slate_light_2x_15
+  - first:
+      213: -638111706043292587
+    second: KeycapPrompts_Lite_slate_light_2x_16
+  - first:
+      213: -5569889813393297829
+    second: KeycapPrompts_Lite_slate_light_2x_17
+  - first:
+      213: -6360372648337807453
+    second: KeycapPrompts_Lite_slate_light_2x_18
+  - first:
+      213: 4029780657102554805
+    second: KeycapPrompts_Lite_slate_light_2x_19
+  - first:
+      213: -4272819031739335907
+    second: KeycapPrompts_Lite_slate_light_2x_20
+  - first:
+      213: -8595961756309918245
+    second: KeycapPrompts_Lite_slate_light_2x_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: KeycapPrompts_Lite_slate_light_2x_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 71
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c1ae4a8c58d1e010800000000000000
+      internalID: 1216491266335744453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KeycapPrompts_Lite_slate_light_2x_1
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 71
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f97c1ea4a0173c790800000000000000
+      internalID: -7511035464503933025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KeycapPrompts_Lite_slate_light_2x_2
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 71
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38695394638c040a0800000000000000
+      internalID: -6899294493649561981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KeycapPrompts_Lite_slate_light_2x_3
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 71
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 477551c25c878f190800000000000000
+      internalID: -7928454355742271628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KeycapPrompts_Lite_slate_light_2x_4
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 71
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d75b8b7742ee4520800000000000000
+      internalID: 2688334824230049747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KeycapPrompts_Lite_slate_light_2x_5
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 71
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4783cea9d5c12370800000000000000
+      internalID: 8296129527323789130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KeycapPrompts_Lite_slate_light_2x_6
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 71
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 255ea111f70254780800000000000000
+      internalID: -8699511375076334254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KeycapPrompts_Lite_slate_light_2x_7
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 71
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a828a44145a89a7c0800000000000000
+      internalID: -4059561495375478134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KeycapPrompts_Lite_slate_light_2x_8
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 71
+        width: 98
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40e23f398c874a330800000000000000
+      internalID: 3721231994985852420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KeycapPrompts_Lite_slate_light_2x_9
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 71
+        width: 66
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b9bde4bb0712abd0800000000000000
+      internalID: -2620506694128649801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KeycapPrompts_Lite_slate_light_2x_10
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 71
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6356aabc01e00540800000000000000
+      internalID: 4972221433404347247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KeycapPrompts_Lite_slate_light_2x_11
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 35
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d157c7cdde85cf100800000000000000
+      internalID: 143087066798650653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KeycapPrompts_Lite_slate_light_2x_12
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 35
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06f5d8d5d1795a5e0800000000000000
+      internalID: -1898945515487404192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KeycapPrompts_Lite_slate_light_2x_13
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 0
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 863a38a0b13619420800000000000000
+      internalID: 2634996224780116840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KeycapPrompts_Lite_slate_light_2x_14
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 0
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceedb66827312fd10800000000000000
+      internalID: 2157808554066304748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KeycapPrompts_Lite_slate_light_2x_15
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 0
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60c3a088d0559a5b0800000000000000
+      internalID: -5356656765175186426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KeycapPrompts_Lite_slate_light_2x_16
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 0
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5546542c8c8f427f0800000000000000
+      internalID: -638111706043292587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KeycapPrompts_Lite_slate_light_2x_17
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 0
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5e20aaa9b6c3b2b0800000000000000
+      internalID: -5569889813393297829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KeycapPrompts_Lite_slate_light_2x_18
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 0
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a7e6b866ca6bb7a0800000000000000
+      internalID: -6360372648337807453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KeycapPrompts_Lite_slate_light_2x_19
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 0
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b6865d2828ace730800000000000000
+      internalID: 4029780657102554805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KeycapPrompts_Lite_slate_light_2x_20
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 0
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1bf5af9ab5e3b4c0800000000000000
+      internalID: -4272819031739335907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KeycapPrompts_Lite_slate_light_2x_21
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 0
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdded44735205b880800000000000000
+      internalID: -8595961756309918245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      KeycapPrompts_Lite_slate_light_2x_0: 1216491266335744453
+      KeycapPrompts_Lite_slate_light_2x_1: -7511035464503933025
+      KeycapPrompts_Lite_slate_light_2x_10: 4972221433404347247
+      KeycapPrompts_Lite_slate_light_2x_11: 143087066798650653
+      KeycapPrompts_Lite_slate_light_2x_12: -1898945515487404192
+      KeycapPrompts_Lite_slate_light_2x_13: 2634996224780116840
+      KeycapPrompts_Lite_slate_light_2x_14: 2157808554066304748
+      KeycapPrompts_Lite_slate_light_2x_15: -5356656765175186426
+      KeycapPrompts_Lite_slate_light_2x_16: -638111706043292587
+      KeycapPrompts_Lite_slate_light_2x_17: -5569889813393297829
+      KeycapPrompts_Lite_slate_light_2x_18: -6360372648337807453
+      KeycapPrompts_Lite_slate_light_2x_19: 4029780657102554805
+      KeycapPrompts_Lite_slate_light_2x_2: -6899294493649561981
+      KeycapPrompts_Lite_slate_light_2x_20: -4272819031739335907
+      KeycapPrompts_Lite_slate_light_2x_21: -8595961756309918245
+      KeycapPrompts_Lite_slate_light_2x_3: -7928454355742271628
+      KeycapPrompts_Lite_slate_light_2x_4: 2688334824230049747
+      KeycapPrompts_Lite_slate_light_2x_5: 8296129527323789130
+      KeycapPrompts_Lite_slate_light_2x_6: -8699511375076334254
+      KeycapPrompts_Lite_slate_light_2x_7: -4059561495375478134
+      KeycapPrompts_Lite_slate_light_2x_8: 3721231994985852420
+      KeycapPrompts_Lite_slate_light_2x_9: -2620506694128649801
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

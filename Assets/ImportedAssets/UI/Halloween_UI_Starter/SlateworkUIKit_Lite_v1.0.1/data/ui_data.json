@@ -1,0 +1,250 @@
+{
+ "buttons": {
+  "slate": {
+   "note": "neutral default",
+   "states": {
+    "normal": {
+     "sprite": "button_slate_normal",
+     "content": {
+      "left": 3,
+      "top": 3,
+      "right": 3,
+      "bottom": 3
+     },
+     "label_slot": "white",
+     "label_color": {
+      "slate": "#f0e8d2"
+     }
+    },
+    "hover": {
+     "sprite": "button_slate_hover",
+     "content": {
+      "left": 3,
+      "top": 2,
+      "right": 3,
+      "bottom": 4
+     },
+     "label_slot": "white",
+     "label_color": {
+      "slate": "#f0e8d2"
+     }
+    },
+    "pressed": {
+     "sprite": "button_slate_pressed",
+     "content": {
+      "left": 3,
+      "top": 4,
+      "right": 3,
+      "bottom": 2
+     },
+     "label_slot": "white",
+     "label_color": {
+      "slate": "#f0e8d2"
+     }
+    },
+    "disabled": {
+     "sprite": "button_slate_disabled",
+     "content": {
+      "left": 3,
+      "top": 3,
+      "right": 3,
+      "bottom": 3
+     },
+     "label_slot": "light",
+     "label_color": {
+      "slate": "#6b7488"
+     }
+    }
+   }
+  },
+  "gold": {
+   "note": "primary / call to action",
+   "states": {
+    "normal": {
+     "sprite": "button_gold_normal",
+     "content": {
+      "left": 3,
+      "top": 3,
+      "right": 3,
+      "bottom": 3
+     },
+     "label_slot": "outline",
+     "label_color": {
+      "slate": "#14161c"
+     }
+    },
+    "hover": {
+     "sprite": "button_gold_hover",
+     "content": {
+      "left": 3,
+      "top": 2,
+      "right": 3,
+      "bottom": 4
+     },
+     "label_slot": "outline",
+     "label_color": {
+      "slate": "#14161c"
+     }
+    },
+    "pressed": {
+     "sprite": "button_gold_pressed",
+     "content": {
+      "left": 3,
+      "top": 4,
+      "right": 3,
+      "bottom": 2
+     },
+     "label_slot": "outline",
+     "label_color": {
+      "slate": "#14161c"
+     }
+    },
+    "disabled": {
+     "sprite": "button_gold_disabled",
+     "content": {
+      "left": 3,
+      "top": 3,
+      "right": 3,
+      "bottom": 3
+     },
+     "label_slot": "light",
+     "label_color": {
+      "slate": "#6b7488"
+     }
+    }
+   }
+  }
+ },
+ "bars": {
+  "hp": {
+   "kind": "horizontal",
+   "parts": {
+    "frame": "bar_hp_frame",
+    "fill": "bar_hp_fill",
+    "ghost": "bar_hp_ghost",
+    "flash": "bar_hp_flash"
+   },
+   "how": "frame stretched to the bar size; fill and ghost drawn at fill_inset, height = inner height, width = value * inner width (vertical: height = value * inner height, anchored at the bottom); ghost first (damage trail), fill on top; swap frame -> flash for 1-2 frames on hit",
+   "fill_inset": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "min_frame_size": [
+    5,
+    5
+   ],
+   "fill_color": "red",
+   "note": "standard hp bar, 8 px tall, 4 px fill",
+   "fill_min_width": 3,
+   "fill_height": 4
+  },
+  "mp": {
+   "kind": "horizontal",
+   "parts": {
+    "frame": "bar_mp_frame",
+    "fill": "bar_mp_fill",
+    "ghost": "bar_mp_ghost",
+    "flash": "bar_mp_flash"
+   },
+   "how": "frame stretched to the bar size; fill and ghost drawn at fill_inset, height = inner height, width = value * inner width (vertical: height = value * inner height, anchored at the bottom); ghost first (damage trail), fill on top; swap frame -> flash for 1-2 frames on hit",
+   "fill_inset": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "min_frame_size": [
+    5,
+    5
+   ],
+   "fill_color": "blue",
+   "note": "standard mp bar, 8 px tall, 4 px fill",
+   "fill_min_width": 3,
+   "fill_height": 4
+  },
+  "stamina": {
+   "kind": "horizontal",
+   "parts": {
+    "frame": "bar_stamina_frame",
+    "fill": "bar_stamina_fill",
+    "ghost": "bar_stamina_ghost",
+    "flash": "bar_stamina_flash"
+   },
+   "how": "frame stretched to the bar size; fill and ghost drawn at fill_inset, height = inner height, width = value * inner width (vertical: height = value * inner height, anchored at the bottom); ghost first (damage trail), fill on top; swap frame -> flash for 1-2 frames on hit",
+   "fill_inset": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "min_frame_size": [
+    5,
+    5
+   ],
+   "fill_color": "green",
+   "note": "standard stamina bar, 8 px tall, 4 px fill",
+   "fill_min_width": 3,
+   "fill_height": 4
+  },
+  "xp": {
+   "kind": "horizontal",
+   "parts": {
+    "frame": "bar_xp_frame",
+    "fill": "bar_xp_fill",
+    "ghost": "bar_xp_ghost",
+    "flash": "bar_xp_flash"
+   },
+   "how": "frame stretched to the bar size; fill and ghost drawn at fill_inset, height = inner height, width = value * inner width (vertical: height = value * inner height, anchored at the bottom); ghost first (damage trail), fill on top; swap frame -> flash for 1-2 frames on hit",
+   "fill_inset": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "min_frame_size": [
+    5,
+    5
+   ],
+   "fill_color": "gold",
+   "note": "experience bar, 7 px tall, 3 px fill",
+   "fill_min_width": 3,
+   "fill_height": 3
+  }
+ },
+ "widgets": {
+  "slider_track": {
+   "fill_inset": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "slider_knob_normal": {
+   "anchor": [
+    3,
+    5
+   ]
+  },
+  "slider_knob_hover": {
+   "anchor": [
+    3,
+    5
+   ]
+  },
+  "slider_knob_pressed": {
+   "anchor": [
+    3,
+    5
+   ]
+  },
+  "slider_knob_disabled": {
+   "anchor": [
+    3,
+    5
+   ]
+  }
+ }
+}

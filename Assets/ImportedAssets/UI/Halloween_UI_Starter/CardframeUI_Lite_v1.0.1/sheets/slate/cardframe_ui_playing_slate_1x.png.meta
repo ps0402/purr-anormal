@@ -1,0 +1,795 @@
+fileFormatVersion: 2
+guid: 9e7697b4efc6f504c82885b1ea91ce78
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8175751042405303710
+    second: cardframe_ui_playing_slate_1x_0
+  - first:
+      213: -1494558895185980717
+    second: cardframe_ui_playing_slate_1x_1
+  - first:
+      213: -4762498680396401999
+    second: cardframe_ui_playing_slate_1x_2
+  - first:
+      213: 2388798035584092002
+    second: cardframe_ui_playing_slate_1x_3
+  - first:
+      213: 5347050692349713992
+    second: cardframe_ui_playing_slate_1x_4
+  - first:
+      213: 7172511563840003334
+    second: cardframe_ui_playing_slate_1x_5
+  - first:
+      213: 8278174802760350130
+    second: cardframe_ui_playing_slate_1x_6
+  - first:
+      213: -8306242205856156802
+    second: cardframe_ui_playing_slate_1x_7
+  - first:
+      213: -7600659903533639649
+    second: cardframe_ui_playing_slate_1x_8
+  - first:
+      213: -597907024593131052
+    second: cardframe_ui_playing_slate_1x_9
+  - first:
+      213: 1740324644010700715
+    second: cardframe_ui_playing_slate_1x_10
+  - first:
+      213: -2560290980344630634
+    second: cardframe_ui_playing_slate_1x_11
+  - first:
+      213: 1034968107004799661
+    second: cardframe_ui_playing_slate_1x_12
+  - first:
+      213: 6719635008801632079
+    second: cardframe_ui_playing_slate_1x_13
+  - first:
+      213: -1038895331018382529
+    second: cardframe_ui_playing_slate_1x_14
+  - first:
+      213: 2981957933318630583
+    second: cardframe_ui_playing_slate_1x_15
+  - first:
+      213: 4824716775201164570
+    second: cardframe_ui_playing_slate_1x_16
+  - first:
+      213: -7878770180373646366
+    second: cardframe_ui_playing_slate_1x_17
+  - first:
+      213: 2978356465201185748
+    second: cardframe_ui_playing_slate_1x_18
+  - first:
+      213: 610085803610529687
+    second: cardframe_ui_playing_slate_1x_19
+  - first:
+      213: -5086863340613438325
+    second: cardframe_ui_playing_slate_1x_20
+  - first:
+      213: 2975046701219645169
+    second: cardframe_ui_playing_slate_1x_21
+  - first:
+      213: 193862457874844753
+    second: cardframe_ui_playing_slate_1x_22
+  - first:
+      213: -6065283907300915676
+    second: cardframe_ui_playing_slate_1x_23
+  - first:
+      213: -3178470961383768202
+    second: cardframe_ui_playing_slate_1x_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cardframe_ui_playing_slate_1x_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 23
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26af6617eb5e98e80800000000000000
+      internalID: -8175751042405303710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cardframe_ui_playing_slate_1x_1
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 20
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d21a847a92424be0800000000000000
+      internalID: -1494558895185980717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cardframe_ui_playing_slate_1x_2
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 14
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b2b4b7dea438edb0800000000000000
+      internalID: -4762498680396401999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cardframe_ui_playing_slate_1x_3
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 23
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 267042f2827b62120800000000000000
+      internalID: 2388798035584092002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cardframe_ui_playing_slate_1x_4
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 21
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84ed289564a843a40800000000000000
+      internalID: 5347050692349713992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cardframe_ui_playing_slate_1x_5
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 16
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60d90160441e98360800000000000000
+      internalID: 7172511563840003334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cardframe_ui_playing_slate_1x_6
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 23
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b9be1b9f1cf1e270800000000000000
+      internalID: 8278174802760350130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cardframe_ui_playing_slate_1x_7
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 20
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e73369dd8bc4abc80800000000000000
+      internalID: -8306242205856156802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cardframe_ui_playing_slate_1x_8
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 14
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1892577618058690800000000000000
+      internalID: -7600659903533639649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cardframe_ui_playing_slate_1x_9
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 23
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d96a6e9abec3b7f0800000000000000
+      internalID: -597907024593131052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cardframe_ui_playing_slate_1x_10
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 5
+        width: 62
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bafad180b00e62810800000000000000
+      internalID: 1740324644010700715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cardframe_ui_playing_slate_1x_11
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 20
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 692fbea1be4087cd0800000000000000
+      internalID: -2560290980344630634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cardframe_ui_playing_slate_1x_12
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 3
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daa21e38202fc5e00800000000000000
+      internalID: 1034968107004799661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cardframe_ui_playing_slate_1x_13
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 3
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4f66e73070f04d50800000000000000
+      internalID: 6719635008801632079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cardframe_ui_playing_slate_1x_14
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 3
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3366d3633a1591f0800000000000000
+      internalID: -1038895331018382529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cardframe_ui_playing_slate_1x_15
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 3
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bc6d96f0fa026920800000000000000
+      internalID: 2981957933318630583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cardframe_ui_playing_slate_1x_16
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 3
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1dcbb73856d4f240800000000000000
+      internalID: 4824716775201164570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cardframe_ui_playing_slate_1x_17
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 3
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e373e3b34cf8a290800000000000000
+      internalID: -7878770180373646366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cardframe_ui_playing_slate_1x_18
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 3
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d30ec2dc6f355920800000000000000
+      internalID: 2978356465201185748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cardframe_ui_playing_slate_1x_19
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 3
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79fd6b65ec5777800800000000000000
+      internalID: 610085803610529687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cardframe_ui_playing_slate_1x_20
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 3
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8477c93eb4d769b0800000000000000
+      internalID: -5086863340613438325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cardframe_ui_playing_slate_1x_21
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 3
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f60568563d794920800000000000000
+      internalID: 2975046701219645169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cardframe_ui_playing_slate_1x_22
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 3
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15c0ae8d0ecb0b200800000000000000
+      internalID: 193862457874844753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cardframe_ui_playing_slate_1x_23
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 3
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4268f6beb68c3dba0800000000000000
+      internalID: -6065283907300915676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cardframe_ui_playing_slate_1x_24
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 3
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67f73d9308dc3e3d0800000000000000
+      internalID: -3178470961383768202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      cardframe_ui_playing_slate_1x_0: -8175751042405303710
+      cardframe_ui_playing_slate_1x_1: -1494558895185980717
+      cardframe_ui_playing_slate_1x_10: 1740324644010700715
+      cardframe_ui_playing_slate_1x_11: -2560290980344630634
+      cardframe_ui_playing_slate_1x_12: 1034968107004799661
+      cardframe_ui_playing_slate_1x_13: 6719635008801632079
+      cardframe_ui_playing_slate_1x_14: -1038895331018382529
+      cardframe_ui_playing_slate_1x_15: 2981957933318630583
+      cardframe_ui_playing_slate_1x_16: 4824716775201164570
+      cardframe_ui_playing_slate_1x_17: -7878770180373646366
+      cardframe_ui_playing_slate_1x_18: 2978356465201185748
+      cardframe_ui_playing_slate_1x_19: 610085803610529687
+      cardframe_ui_playing_slate_1x_2: -4762498680396401999
+      cardframe_ui_playing_slate_1x_20: -5086863340613438325
+      cardframe_ui_playing_slate_1x_21: 2975046701219645169
+      cardframe_ui_playing_slate_1x_22: 193862457874844753
+      cardframe_ui_playing_slate_1x_23: -6065283907300915676
+      cardframe_ui_playing_slate_1x_24: -3178470961383768202
+      cardframe_ui_playing_slate_1x_3: 2388798035584092002
+      cardframe_ui_playing_slate_1x_4: 5347050692349713992
+      cardframe_ui_playing_slate_1x_5: 7172511563840003334
+      cardframe_ui_playing_slate_1x_6: 8278174802760350130
+      cardframe_ui_playing_slate_1x_7: -8306242205856156802
+      cardframe_ui_playing_slate_1x_8: -7600659903533639649
+      cardframe_ui_playing_slate_1x_9: -597907024593131052
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

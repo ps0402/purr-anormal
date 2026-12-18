@@ -1,0 +1,457 @@
+fileFormatVersion: 2
+guid: ce92ddaaf7ed0e14ba8d361f83a590a9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4448249224155209711
+    second: floating-eye-purple_32px_top-down_outline_shine_0
+  - first:
+      213: 8654279282010549270
+    second: floating-eye-purple_32px_top-down_outline_shine_1
+  - first:
+      213: -6132037276054856161
+    second: floating-eye-purple_32px_top-down_outline_shine_2
+  - first:
+      213: -2316023785728853996
+    second: floating-eye-purple_32px_top-down_outline_shine_3
+  - first:
+      213: -5183929284802501280
+    second: floating-eye-purple_32px_top-down_outline_shine_4
+  - first:
+      213: -7967591282813275726
+    second: floating-eye-purple_32px_top-down_outline_shine_5
+  - first:
+      213: -4690813862830094730
+    second: floating-eye-purple_32px_top-down_outline_shine_6
+  - first:
+      213: 976303740044491305
+    second: floating-eye-purple_32px_top-down_outline_shine_7
+  - first:
+      213: 657441516014783702
+    second: floating-eye-purple_32px_top-down_outline_shine_8
+  - first:
+      213: -6761763920727818642
+    second: floating-eye-purple_32px_top-down_outline_shine_9
+  - first:
+      213: -6835666359163095902
+    second: floating-eye-purple_32px_top-down_outline_shine_10
+  - first:
+      213: -7605762050457172498
+    second: floating-eye-purple_32px_top-down_outline_shine_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_top-down_outline_shine_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 272
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11062d106e4a442c0800000000000000
+      internalID: -4448249224155209711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_top-down_outline_shine_1
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 50
+        width: 140
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61ce247972d2a1870800000000000000
+      internalID: 8654279282010549270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_top-down_outline_shine_2
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 273
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1edb4b1690a6eaa0800000000000000
+      internalID: -6132037276054856161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_top-down_outline_shine_3
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 273
+        width: 78
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 418b64043a4dbdfd0800000000000000
+      internalID: -2316023785728853996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_top-down_outline_shine_4
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 273
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0652a96f7cbfe08b0800000000000000
+      internalID: -5183929284802501280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_top-down_outline_shine_5
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 210
+        width: 6
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b17a6041fd6d6190800000000000000
+      internalID: -7967591282813275726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_top-down_outline_shine_6
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 144
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 676c88e05a1e6eeb0800000000000000
+      internalID: -4690813862830094730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_top-down_outline_shine_7
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 50
+        width: 73
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92abc3234178c8d00800000000000000
+      internalID: 976303740044491305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_top-down_outline_shine_8
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 16
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dcc7a65393bf1900800000000000000
+      internalID: 657441516014783702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_top-down_outline_shine_9
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 18
+        width: 69
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6e37f91a836922a0800000000000000
+      internalID: -6761763920727818642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_top-down_outline_shine_10
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 16
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a4fefac9a5d221a0800000000000000
+      internalID: -6835666359163095902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_top-down_outline_shine_11
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 16
+        width: 70
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee58a5056b7e27690800000000000000
+      internalID: -7605762050457172498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      floating-eye-purple_32px_top-down_outline_shine_0: -4448249224155209711
+      floating-eye-purple_32px_top-down_outline_shine_1: 8654279282010549270
+      floating-eye-purple_32px_top-down_outline_shine_10: -6835666359163095902
+      floating-eye-purple_32px_top-down_outline_shine_11: -7605762050457172498
+      floating-eye-purple_32px_top-down_outline_shine_2: -6132037276054856161
+      floating-eye-purple_32px_top-down_outline_shine_3: -2316023785728853996
+      floating-eye-purple_32px_top-down_outline_shine_4: -5183929284802501280
+      floating-eye-purple_32px_top-down_outline_shine_5: -7967591282813275726
+      floating-eye-purple_32px_top-down_outline_shine_6: -4690813862830094730
+      floating-eye-purple_32px_top-down_outline_shine_7: 976303740044491305
+      floating-eye-purple_32px_top-down_outline_shine_8: 657441516014783702
+      floating-eye-purple_32px_top-down_outline_shine_9: -6761763920727818642
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,587 @@
+fileFormatVersion: 2
+guid: 7b07b0c6000050c4e9a49e3e7407f985
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -553801965458534235
+    second: cobra-green_32px_scroller_outline_shine_0
+  - first:
+      213: 531944757223574746
+    second: cobra-green_32px_scroller_outline_shine_1
+  - first:
+      213: 404577159871105389
+    second: cobra-green_32px_scroller_outline_shine_2
+  - first:
+      213: 4237198680641737376
+    second: cobra-green_32px_scroller_outline_shine_3
+  - first:
+      213: 2478239481137538452
+    second: cobra-green_32px_scroller_outline_shine_4
+  - first:
+      213: 4623429764292090324
+    second: cobra-green_32px_scroller_outline_shine_5
+  - first:
+      213: 266855481253130954
+    second: cobra-green_32px_scroller_outline_shine_6
+  - first:
+      213: 5233997065347235136
+    second: cobra-green_32px_scroller_outline_shine_7
+  - first:
+      213: 6729415789217971438
+    second: cobra-green_32px_scroller_outline_shine_8
+  - first:
+      213: 3340316981467472500
+    second: cobra-green_32px_scroller_outline_shine_9
+  - first:
+      213: -9155420218334588604
+    second: cobra-green_32px_scroller_outline_shine_10
+  - first:
+      213: 5875138071262609154
+    second: cobra-green_32px_scroller_outline_shine_11
+  - first:
+      213: -1183151223817573396
+    second: cobra-green_32px_scroller_outline_shine_12
+  - first:
+      213: -8448305625280101558
+    second: cobra-green_32px_scroller_outline_shine_13
+  - first:
+      213: -2853799208253027809
+    second: cobra-green_32px_scroller_outline_shine_14
+  - first:
+      213: 2084984430652991279
+    second: cobra-green_32px_scroller_outline_shine_15
+  - first:
+      213: 5769593292315881183
+    second: cobra-green_32px_scroller_outline_shine_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_outline_shine_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 264
+        width: 11
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a05eeceb008058f0800000000000000
+      internalID: -553801965458534235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_outline_shine_1
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 297
+        width: 11
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adc417630f8d16700800000000000000
+      internalID: 531944757223574746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_outline_shine_2
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 231
+        width: 13
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d698a5a88c85d9500800000000000000
+      internalID: 404577159871105389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_outline_shine_3
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 297
+        width: 46
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a2976a10cd8dca30800000000000000
+      internalID: 4237198680641737376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_outline_shine_4
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 231
+        width: 12
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4952d858da9746220800000000000000
+      internalID: 2478239481137538452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_outline_shine_5
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 264
+        width: 136
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d91998efd8b92040800000000000000
+      internalID: 4623429764292090324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_outline_shine_6
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 306
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac2757675af04b300800000000000000
+      internalID: 266855481253130954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_outline_shine_7
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 136
+        width: 48
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04d757b9994e2a840800000000000000
+      internalID: 5233997065347235136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_outline_shine_8
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 41
+        width: 11
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eecfd3e9100b36d50800000000000000
+      internalID: 6729415789217971438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_outline_shine_9
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 169
+        width: 72
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 472e29dc8903b5e20800000000000000
+      internalID: 3340316981467472500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_outline_shine_10
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 8
+        width: 166
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 441dcb4a1d961f080800000000000000
+      internalID: -9155420218334588604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_outline_shine_11
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 231
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20f3bffa2fea88150800000000000000
+      internalID: 5875138071262609154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_outline_shine_12
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 41
+        width: 12
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cebe8c40b3a949fe0800000000000000
+      internalID: -1183151223817573396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_outline_shine_13
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 169
+        width: 11
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a43ce3b7bc691ca80800000000000000
+      internalID: -8448305625280101558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_outline_shine_14
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 8
+        width: 11
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1a89cb7db44568d0800000000000000
+      internalID: -2853799208253027809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_outline_shine_15
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 8
+        width: 13
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f27aa4ffa4a5fec10800000000000000
+      internalID: 2084984430652991279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_outline_shine_16
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 41
+        width: 12
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdee6fed786b11050800000000000000
+      internalID: 5769593292315881183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      cobra-green_32px_scroller_outline_shine_0: -553801965458534235
+      cobra-green_32px_scroller_outline_shine_1: 531944757223574746
+      cobra-green_32px_scroller_outline_shine_10: -9155420218334588604
+      cobra-green_32px_scroller_outline_shine_11: 5875138071262609154
+      cobra-green_32px_scroller_outline_shine_12: -1183151223817573396
+      cobra-green_32px_scroller_outline_shine_13: -8448305625280101558
+      cobra-green_32px_scroller_outline_shine_14: -2853799208253027809
+      cobra-green_32px_scroller_outline_shine_15: 2084984430652991279
+      cobra-green_32px_scroller_outline_shine_16: 5769593292315881183
+      cobra-green_32px_scroller_outline_shine_2: 404577159871105389
+      cobra-green_32px_scroller_outline_shine_3: 4237198680641737376
+      cobra-green_32px_scroller_outline_shine_4: 2478239481137538452
+      cobra-green_32px_scroller_outline_shine_5: 4623429764292090324
+      cobra-green_32px_scroller_outline_shine_6: 266855481253130954
+      cobra-green_32px_scroller_outline_shine_7: 5233997065347235136
+      cobra-green_32px_scroller_outline_shine_8: 6729415789217971438
+      cobra-green_32px_scroller_outline_shine_9: 3340316981467472500
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,2433 @@
+fileFormatVersion: 2
+guid: 63ff00312aac68b42a03364bb4d28342
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4675221052634422504
+    second: cobra-green_32px_scroller_shadow_0
+  - first:
+      213: -3054361979294270665
+    second: cobra-green_32px_scroller_shadow_1
+  - first:
+      213: -4272300245587123551
+    second: cobra-green_32px_scroller_shadow_2
+  - first:
+      213: 733990283776182424
+    second: cobra-green_32px_scroller_shadow_3
+  - first:
+      213: 947881459096804102
+    second: cobra-green_32px_scroller_shadow_4
+  - first:
+      213: 5888068987096555077
+    second: cobra-green_32px_scroller_shadow_5
+  - first:
+      213: -3645179878127019963
+    second: cobra-green_32px_scroller_shadow_6
+  - first:
+      213: -8331691319471417766
+    second: cobra-green_32px_scroller_shadow_7
+  - first:
+      213: 2836091840294682822
+    second: cobra-green_32px_scroller_shadow_8
+  - first:
+      213: -8345189844211270056
+    second: cobra-green_32px_scroller_shadow_9
+  - first:
+      213: -7195743677857854922
+    second: cobra-green_32px_scroller_shadow_10
+  - first:
+      213: -6315628807249060698
+    second: cobra-green_32px_scroller_shadow_11
+  - first:
+      213: 3989886860186399801
+    second: cobra-green_32px_scroller_shadow_12
+  - first:
+      213: -4189850849392460648
+    second: cobra-green_32px_scroller_shadow_13
+  - first:
+      213: -6190803254047147221
+    second: cobra-green_32px_scroller_shadow_14
+  - first:
+      213: -4677533038592025762
+    second: cobra-green_32px_scroller_shadow_15
+  - first:
+      213: 1793125146809669887
+    second: cobra-green_32px_scroller_shadow_16
+  - first:
+      213: -5966997599378223188
+    second: cobra-green_32px_scroller_shadow_17
+  - first:
+      213: 990222686941513503
+    second: cobra-green_32px_scroller_shadow_18
+  - first:
+      213: 4303978632985104397
+    second: cobra-green_32px_scroller_shadow_19
+  - first:
+      213: -8554870966850934978
+    second: cobra-green_32px_scroller_shadow_20
+  - first:
+      213: -6470460295361612468
+    second: cobra-green_32px_scroller_shadow_21
+  - first:
+      213: -3775842267508576471
+    second: cobra-green_32px_scroller_shadow_22
+  - first:
+      213: -4775100795981585226
+    second: cobra-green_32px_scroller_shadow_23
+  - first:
+      213: -128297978662072760
+    second: cobra-green_32px_scroller_shadow_24
+  - first:
+      213: -5795034465812422798
+    second: cobra-green_32px_scroller_shadow_25
+  - first:
+      213: -6625361774204302424
+    second: cobra-green_32px_scroller_shadow_26
+  - first:
+      213: 7612839496824185211
+    second: cobra-green_32px_scroller_shadow_27
+  - first:
+      213: 7876943877076213302
+    second: cobra-green_32px_scroller_shadow_28
+  - first:
+      213: 7253266730158322299
+    second: cobra-green_32px_scroller_shadow_29
+  - first:
+      213: 1788309742127808281
+    second: cobra-green_32px_scroller_shadow_30
+  - first:
+      213: 5956501550781573585
+    second: cobra-green_32px_scroller_shadow_31
+  - first:
+      213: -2425163167819041138
+    second: cobra-green_32px_scroller_shadow_32
+  - first:
+      213: -220054535333348770
+    second: cobra-green_32px_scroller_shadow_33
+  - first:
+      213: -3721693600145290099
+    second: cobra-green_32px_scroller_shadow_34
+  - first:
+      213: 3328086724630332571
+    second: cobra-green_32px_scroller_shadow_35
+  - first:
+      213: -8964397210758591012
+    second: cobra-green_32px_scroller_shadow_36
+  - first:
+      213: -3988841860854707339
+    second: cobra-green_32px_scroller_shadow_37
+  - first:
+      213: -2458189245920677031
+    second: cobra-green_32px_scroller_shadow_38
+  - first:
+      213: -3019205455581129929
+    second: cobra-green_32px_scroller_shadow_39
+  - first:
+      213: -8076506843568187360
+    second: cobra-green_32px_scroller_shadow_40
+  - first:
+      213: -1042615048877814053
+    second: cobra-green_32px_scroller_shadow_41
+  - first:
+      213: 3869019251015200926
+    second: cobra-green_32px_scroller_shadow_42
+  - first:
+      213: -3206590372488711146
+    second: cobra-green_32px_scroller_shadow_43
+  - first:
+      213: 7243583984393777628
+    second: cobra-green_32px_scroller_shadow_44
+  - first:
+      213: 2286871072451793910
+    second: cobra-green_32px_scroller_shadow_45
+  - first:
+      213: -2005456497340720408
+    second: cobra-green_32px_scroller_shadow_46
+  - first:
+      213: -8134823491951733652
+    second: cobra-green_32px_scroller_shadow_47
+  - first:
+      213: -709638928163814250
+    second: cobra-green_32px_scroller_shadow_48
+  - first:
+      213: -5863896397617076547
+    second: cobra-green_32px_scroller_shadow_49
+  - first:
+      213: -5258849382276462110
+    second: cobra-green_32px_scroller_shadow_50
+  - first:
+      213: 6368904931584572890
+    second: cobra-green_32px_scroller_shadow_51
+  - first:
+      213: 7106214924449279818
+    second: cobra-green_32px_scroller_shadow_52
+  - first:
+      213: -8760672498177416298
+    second: cobra-green_32px_scroller_shadow_53
+  - first:
+      213: 3853973876527590251
+    second: cobra-green_32px_scroller_shadow_54
+  - first:
+      213: -6782135683878083350
+    second: cobra-green_32px_scroller_shadow_55
+  - first:
+      213: 5445951780111692290
+    second: cobra-green_32px_scroller_shadow_56
+  - first:
+      213: -3094722892165533319
+    second: cobra-green_32px_scroller_shadow_57
+  - first:
+      213: 5381062186708169077
+    second: cobra-green_32px_scroller_shadow_58
+  - first:
+      213: -4791447473410731492
+    second: cobra-green_32px_scroller_shadow_59
+  - first:
+      213: 7217999738135196709
+    second: cobra-green_32px_scroller_shadow_60
+  - first:
+      213: -4201785389764508945
+    second: cobra-green_32px_scroller_shadow_61
+  - first:
+      213: -686691299129865876
+    second: cobra-green_32px_scroller_shadow_62
+  - first:
+      213: -2718291608558819419
+    second: cobra-green_32px_scroller_shadow_63
+  - first:
+      213: 8081012482859385934
+    second: cobra-green_32px_scroller_shadow_64
+  - first:
+      213: -2060881136971868871
+    second: cobra-green_32px_scroller_shadow_65
+  - first:
+      213: -1078287384518128722
+    second: cobra-green_32px_scroller_shadow_66
+  - first:
+      213: -8847482262956681427
+    second: cobra-green_32px_scroller_shadow_67
+  - first:
+      213: -4476538128426260216
+    second: cobra-green_32px_scroller_shadow_68
+  - first:
+      213: -1232728851281809240
+    second: cobra-green_32px_scroller_shadow_69
+  - first:
+      213: -834424619568049131
+    second: cobra-green_32px_scroller_shadow_70
+  - first:
+      213: 5315209173140772927
+    second: cobra-green_32px_scroller_shadow_71
+  - first:
+      213: -4593155029542206693
+    second: cobra-green_32px_scroller_shadow_72
+  - first:
+      213: 3901200680758309684
+    second: cobra-green_32px_scroller_shadow_73
+  - first:
+      213: -8471522229878724872
+    second: cobra-green_32px_scroller_shadow_74
+  - first:
+      213: 4595113753565061635
+    second: cobra-green_32px_scroller_shadow_75
+  - first:
+      213: 8645397402926781108
+    second: cobra-green_32px_scroller_shadow_76
+  - first:
+      213: 8096919862327135888
+    second: cobra-green_32px_scroller_shadow_77
+  - first:
+      213: 1059667304912677090
+    second: cobra-green_32px_scroller_shadow_78
+  - first:
+      213: -6683963281854628356
+    second: cobra-green_32px_scroller_shadow_79
+  - first:
+      213: 5650871767887075228
+    second: cobra-green_32px_scroller_shadow_80
+  - first:
+      213: 7469296069288739655
+    second: cobra-green_32px_scroller_shadow_81
+  - first:
+      213: -4730634493635693574
+    second: cobra-green_32px_scroller_shadow_82
+  - first:
+      213: 3494675315254105634
+    second: cobra-green_32px_scroller_shadow_83
+  - first:
+      213: -7813322148396029912
+    second: cobra-green_32px_scroller_shadow_84
+  - first:
+      213: -3515097106822908923
+    second: cobra-green_32px_scroller_shadow_85
+  - first:
+      213: -4417472088009342461
+    second: cobra-green_32px_scroller_shadow_86
+  - first:
+      213: -2303266873264024810
+    second: cobra-green_32px_scroller_shadow_87
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 356
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8132c4719374e1fb0800000000000000
+      internalID: -4675221052634422504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_1
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 356
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73bb4b866f9bc95d0800000000000000
+      internalID: -3054361979294270665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_2
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 356
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a227ffef8db5b4c0800000000000000
+      internalID: -4272300245587123551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_3
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 356
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89841153648af2a00800000000000000
+      internalID: 733990283776182424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_4
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 356
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60bd4aa3a2d872d00800000000000000
+      internalID: 947881459096804102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_5
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 356
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54e52e42c8f96b150800000000000000
+      internalID: 5888068987096555077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_6
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 356
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54856ddb638b96dc0800000000000000
+      internalID: -3645179878127019963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_7
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 356
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5653bc53e2ef5c80800000000000000
+      internalID: -8331691319471417766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_8
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 324
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c00623a082db5720800000000000000
+      internalID: 2836091840294682822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_9
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 324
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85ef6982d0eef2c80800000000000000
+      internalID: -8345189844211270056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_10
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 324
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63a058aef35932c90800000000000000
+      internalID: -7195743677857854922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_11
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 324
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ac12babf016a58a0800000000000000
+      internalID: -6315628807249060698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_12
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 324
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 934b863c5fcee5730800000000000000
+      internalID: 3989886860186399801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_13
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 324
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89cf71ce9d8aad5c0800000000000000
+      internalID: -4189850849392460648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_14
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 324
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2bff20ad39d51aa0800000000000000
+      internalID: -6190803254047147221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_15
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 324
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5b9199eb70161fb0800000000000000
+      internalID: -4677533038592025762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_16
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 292
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff8196512d572e810800000000000000
+      internalID: 1793125146809669887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_17
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 292
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cafc3714c47f03da0800000000000000
+      internalID: -5966997599378223188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_18
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 292
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f178eaf894afdbd00800000000000000
+      internalID: 990222686941513503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_19
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 292
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d00d2f363cdcabb30800000000000000
+      internalID: 4303978632985104397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_20
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 292
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e372c896e2ef64980800000000000000
+      internalID: -8554870966850934978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_21
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 292
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c45b3b1b4ae4436a0800000000000000
+      internalID: -6470460295361612468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_22
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 292
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92fee358673899bc0800000000000000
+      internalID: -3775842267508576471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_23
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 292
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b425d8202f6bbdb0800000000000000
+      internalID: -4775100795981585226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_24
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 260
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84e427c0ba1383ef0800000000000000
+      internalID: -128297978662072760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_25
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 260
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27fda145bd6e39fa0800000000000000
+      internalID: -5795034465812422798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_26
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 260
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8abc91ca19cfd04a0800000000000000
+      internalID: -6625361774204302424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_27
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 260
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b71e444103d36a960800000000000000
+      internalID: 7612839496824185211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_28
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 260
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ed0dce8b6805d60800000000000000
+      internalID: 7876943877076213302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_29
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 260
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b72fe3069a7c8a460800000000000000
+      internalID: 7253266730158322299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_30
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 260
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91ff5ef4c3a51d810800000000000000
+      internalID: 1788309742127808281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_31
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 260
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d9266ef99eb9a250800000000000000
+      internalID: 5956501550781573585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_32
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 228
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e86f8cba2f6185ed0800000000000000
+      internalID: -2425163167819041138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_33
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 228
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5afd36e09532fcf0800000000000000
+      internalID: -220054535333348770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_34
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 228
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8cce789363e95cc0800000000000000
+      internalID: -3721693600145290099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_35
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 228
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b94c84b3e3dbf2e20800000000000000
+      internalID: 3328086724630332571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_36
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 228
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd4b337b30189380800000000000000
+      internalID: -8964397210758591012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_37
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 228
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57b0c8a1679c4a8c0800000000000000
+      internalID: -3988841860854707339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_38
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 196
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9537636a7e1c2edd0800000000000000
+      internalID: -2458189245920677031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_39
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 196
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7335a2472a0a916d0800000000000000
+      internalID: -3019205455581129929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_40
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 196
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0285b1321db7aef80800000000000000
+      internalID: -8076506843568187360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_41
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 196
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bde49261323e781f0800000000000000
+      internalID: -1042615048877814053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_42
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 196
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e90b8e5828481b530800000000000000
+      internalID: 3869019251015200926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_43
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 196
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6147f93ab07ef73d0800000000000000
+      internalID: -3206590372488711146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_44
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 164
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd1ff727141668460800000000000000
+      internalID: 7243583984393777628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_45
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 164
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f31b90cf199cbf10800000000000000
+      internalID: 2286871072451793910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_46
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 164
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ead187e0ff2b24e0800000000000000
+      internalID: -2005456497340720408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_47
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 164
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c64d6bb522d4b1f80800000000000000
+      internalID: -8134823491951733652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_48
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 164
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 694c108972bd626f0800000000000000
+      internalID: -709638928163814250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_49
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 164
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db6675c6b414f9ea0800000000000000
+      internalID: -5863896397617076547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_50
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 132
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e901227950d407b0800000000000000
+      internalID: -5258849382276462110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_51
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 132
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: addf4579a45e26850800000000000000
+      internalID: 6368904931584572890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_52
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 132
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4fe06dc2d85e9260800000000000000
+      internalID: 7106214924449279818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_53
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 132
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 693e99867c6db6680800000000000000
+      internalID: -8760672498177416298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_54
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 132
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6bef0c42d01c7530800000000000000
+      internalID: 3853973876527590251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_55
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 132
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae422ff578301e1a0800000000000000
+      internalID: -6782135683878083350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_56
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 100
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 202b6754a48e39b40800000000000000
+      internalID: 5445951780111692290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_57
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 100
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97134361de55d05d0800000000000000
+      internalID: -3094722892165533319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_58
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 100
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 571f6097c8f5daa40800000000000000
+      internalID: 5381062186708169077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_59
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 100
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c12196bb8eb518db0800000000000000
+      internalID: -4791447473410731492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_60
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 100
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 524396ce48c7b2460800000000000000
+      internalID: 7217999738135196709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_61
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 100
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe209a4337240b5c0800000000000000
+      internalID: -4201785389764508945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_62
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 100
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c694305d6e16876f0800000000000000
+      internalID: -686691299129865876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_63
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 100
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a72de32f20b64ad0800000000000000
+      internalID: -2718291608558819419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_64
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 68
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e44c452c906852070800000000000000
+      internalID: 8081012482859385934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_65
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 68
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9351d7266874663e0800000000000000
+      internalID: -2060881136971868871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_66
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 68
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eab030836572901f0800000000000000
+      internalID: -1078287384518128722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_67
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 68
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d27d5eff1cd673580800000000000000
+      internalID: -8847482262956681427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_68
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 68
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80929a73a4420e1c0800000000000000
+      internalID: -4476538128426260216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_69
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 68
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a0f8fa14a774eee0800000000000000
+      internalID: -1232728851281809240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_70
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 68
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5145eceba378b64f0800000000000000
+      internalID: -834424619568049131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_71
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 68
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3814ffe49a63c940800000000000000
+      internalID: 5315209173140772927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_72
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 36
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1386d116d5d140c0800000000000000
+      internalID: -4593155029542206693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_73
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 36
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4337c168959d32630800000000000000
+      internalID: 3901200680758309684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_74
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 36
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f6e04d7a6b1f6a80800000000000000
+      internalID: -8471522229878724872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_75
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 36
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 302e1c7ec9f15cf30800000000000000
+      internalID: 4595113753565061635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_76
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 36
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b21987f12f9af770800000000000000
+      internalID: 8645397402926781108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_77
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 36
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09e40d827b90e5070800000000000000
+      internalID: 8096919862327135888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_78
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 36
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e86a69acc1b4be00800000000000000
+      internalID: 1059667304912677090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_79
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 36
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfdfc4deecacd33a0800000000000000
+      internalID: -6683963281854628356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_80
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 4
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c97513ceeedeb6e40800000000000000
+      internalID: 5650871767887075228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_81
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 4
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7434d24733548a760800000000000000
+      internalID: 7469296069288739655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_82
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 4
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af372a4fdf8695eb0800000000000000
+      internalID: -4730634493635693574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_83
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 4
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2261c030fa49f7030800000000000000
+      internalID: 3494675315254105634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_84
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 4
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 828a92d17e0819390800000000000000
+      internalID: -7813322148396029912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_85
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 4
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50431dc1ecdd73fc0800000000000000
+      internalID: -3515097106822908923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_86
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 4
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 302000d6a8cf1b2c0800000000000000
+      internalID: -4417472088009342461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cobra-green_32px_scroller_shadow_87
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 4
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6135c246bf62900e0800000000000000
+      internalID: -2303266873264024810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      cobra-green_32px_scroller_shadow_0: -4675221052634422504
+      cobra-green_32px_scroller_shadow_1: -3054361979294270665
+      cobra-green_32px_scroller_shadow_10: -7195743677857854922
+      cobra-green_32px_scroller_shadow_11: -6315628807249060698
+      cobra-green_32px_scroller_shadow_12: 3989886860186399801
+      cobra-green_32px_scroller_shadow_13: -4189850849392460648
+      cobra-green_32px_scroller_shadow_14: -6190803254047147221
+      cobra-green_32px_scroller_shadow_15: -4677533038592025762
+      cobra-green_32px_scroller_shadow_16: 1793125146809669887
+      cobra-green_32px_scroller_shadow_17: -5966997599378223188
+      cobra-green_32px_scroller_shadow_18: 990222686941513503
+      cobra-green_32px_scroller_shadow_19: 4303978632985104397
+      cobra-green_32px_scroller_shadow_2: -4272300245587123551
+      cobra-green_32px_scroller_shadow_20: -8554870966850934978
+      cobra-green_32px_scroller_shadow_21: -6470460295361612468
+      cobra-green_32px_scroller_shadow_22: -3775842267508576471
+      cobra-green_32px_scroller_shadow_23: -4775100795981585226
+      cobra-green_32px_scroller_shadow_24: -128297978662072760
+      cobra-green_32px_scroller_shadow_25: -5795034465812422798
+      cobra-green_32px_scroller_shadow_26: -6625361774204302424
+      cobra-green_32px_scroller_shadow_27: 7612839496824185211
+      cobra-green_32px_scroller_shadow_28: 7876943877076213302
+      cobra-green_32px_scroller_shadow_29: 7253266730158322299
+      cobra-green_32px_scroller_shadow_3: 733990283776182424
+      cobra-green_32px_scroller_shadow_30: 1788309742127808281
+      cobra-green_32px_scroller_shadow_31: 5956501550781573585
+      cobra-green_32px_scroller_shadow_32: -2425163167819041138
+      cobra-green_32px_scroller_shadow_33: -220054535333348770
+      cobra-green_32px_scroller_shadow_34: -3721693600145290099
+      cobra-green_32px_scroller_shadow_35: 3328086724630332571
+      cobra-green_32px_scroller_shadow_36: -8964397210758591012
+      cobra-green_32px_scroller_shadow_37: -3988841860854707339
+      cobra-green_32px_scroller_shadow_38: -2458189245920677031
+      cobra-green_32px_scroller_shadow_39: -3019205455581129929
+      cobra-green_32px_scroller_shadow_4: 947881459096804102
+      cobra-green_32px_scroller_shadow_40: -8076506843568187360
+      cobra-green_32px_scroller_shadow_41: -1042615048877814053
+      cobra-green_32px_scroller_shadow_42: 3869019251015200926
+      cobra-green_32px_scroller_shadow_43: -3206590372488711146
+      cobra-green_32px_scroller_shadow_44: 7243583984393777628
+      cobra-green_32px_scroller_shadow_45: 2286871072451793910
+      cobra-green_32px_scroller_shadow_46: -2005456497340720408
+      cobra-green_32px_scroller_shadow_47: -8134823491951733652
+      cobra-green_32px_scroller_shadow_48: -709638928163814250
+      cobra-green_32px_scroller_shadow_49: -5863896397617076547
+      cobra-green_32px_scroller_shadow_5: 5888068987096555077
+      cobra-green_32px_scroller_shadow_50: -5258849382276462110
+      cobra-green_32px_scroller_shadow_51: 6368904931584572890
+      cobra-green_32px_scroller_shadow_52: 7106214924449279818
+      cobra-green_32px_scroller_shadow_53: -8760672498177416298
+      cobra-green_32px_scroller_shadow_54: 3853973876527590251
+      cobra-green_32px_scroller_shadow_55: -6782135683878083350
+      cobra-green_32px_scroller_shadow_56: 5445951780111692290
+      cobra-green_32px_scroller_shadow_57: -3094722892165533319
+      cobra-green_32px_scroller_shadow_58: 5381062186708169077
+      cobra-green_32px_scroller_shadow_59: -4791447473410731492
+      cobra-green_32px_scroller_shadow_6: -3645179878127019963
+      cobra-green_32px_scroller_shadow_60: 7217999738135196709
+      cobra-green_32px_scroller_shadow_61: -4201785389764508945
+      cobra-green_32px_scroller_shadow_62: -686691299129865876
+      cobra-green_32px_scroller_shadow_63: -2718291608558819419
+      cobra-green_32px_scroller_shadow_64: 8081012482859385934
+      cobra-green_32px_scroller_shadow_65: -2060881136971868871
+      cobra-green_32px_scroller_shadow_66: -1078287384518128722
+      cobra-green_32px_scroller_shadow_67: -8847482262956681427
+      cobra-green_32px_scroller_shadow_68: -4476538128426260216
+      cobra-green_32px_scroller_shadow_69: -1232728851281809240
+      cobra-green_32px_scroller_shadow_7: -8331691319471417766
+      cobra-green_32px_scroller_shadow_70: -834424619568049131
+      cobra-green_32px_scroller_shadow_71: 5315209173140772927
+      cobra-green_32px_scroller_shadow_72: -4593155029542206693
+      cobra-green_32px_scroller_shadow_73: 3901200680758309684
+      cobra-green_32px_scroller_shadow_74: -8471522229878724872
+      cobra-green_32px_scroller_shadow_75: 4595113753565061635
+      cobra-green_32px_scroller_shadow_76: 8645397402926781108
+      cobra-green_32px_scroller_shadow_77: 8096919862327135888
+      cobra-green_32px_scroller_shadow_78: 1059667304912677090
+      cobra-green_32px_scroller_shadow_79: -6683963281854628356
+      cobra-green_32px_scroller_shadow_8: 2836091840294682822
+      cobra-green_32px_scroller_shadow_80: 5650871767887075228
+      cobra-green_32px_scroller_shadow_81: 7469296069288739655
+      cobra-green_32px_scroller_shadow_82: -4730634493635693574
+      cobra-green_32px_scroller_shadow_83: 3494675315254105634
+      cobra-green_32px_scroller_shadow_84: -7813322148396029912
+      cobra-green_32px_scroller_shadow_85: -3515097106822908923
+      cobra-green_32px_scroller_shadow_86: -4417472088009342461
+      cobra-green_32px_scroller_shadow_87: -2303266873264024810
+      cobra-green_32px_scroller_shadow_9: -8345189844211270056
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

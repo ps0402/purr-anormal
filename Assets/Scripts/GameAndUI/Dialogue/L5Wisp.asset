@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3eea9514bab860944ac5ad29ac95a6c0, type: 3}
+  m_Name: L5Wisp
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
+  lines:
+  - text: Hey, Percy! Look over there...
+    requiredAction: 3
+    panCameraToPortal: 0
+    panCameraToGhost: 0
+  - text: It's so dark, but thankfully there are lanterns nearby.
+    requiredAction: 3
+    panCameraToPortal: 0
+    panCameraToGhost: 1
+  - text: 'You''re right! Maybe we can find a wisp to help us light them up... '
+    requiredAction: 3
+    panCameraToPortal: 0
+    panCameraToGhost: 0
+  - text: Hmmm. I hope so, a wisp could help us fight back too.
+    requiredAction: 3
+    panCameraToPortal: 0
+    panCameraToGhost: 0

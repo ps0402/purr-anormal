@@ -1,0 +1,402 @@
+{
+ "tile_size": 16,
+ "note": "Halloween interiors for Trick-or-Treat Town. Walls are 16x32: paint the -top cell above the -bottom cell. Frames (own haunted-wood and crypt-stone styles) go on top of floors and walls, transparent inside and outside; s-end-left/right close the bottom band beside a door gap. Lit items come in -off/-on pairs; the fireplace flicker is fireplace-strip (4 frames of 16x16).",
+ "sheets": {
+  "interior-halloween-floors": [
+   {
+    "name": "floor-dark-planks",
+    "col": 0,
+    "row": 0
+   },
+   {
+    "name": "floor-charcoal-planks",
+    "col": 1,
+    "row": 0
+   },
+   {
+    "name": "floor-purple-rug",
+    "col": 2,
+    "row": 0
+   },
+   {
+    "name": "floor-crypt-stone",
+    "col": 3,
+    "row": 0
+   },
+   {
+    "name": "floor-crypt-stone-moss",
+    "col": 4,
+    "row": 0
+   },
+   {
+    "name": "floor-shop-check-purple",
+    "col": 5,
+    "row": 0
+   },
+   {
+    "name": "floor-shop-check-orange",
+    "col": 6,
+    "row": 0
+   },
+   {
+    "name": "floor-shop-wood",
+    "col": 7,
+    "row": 0
+   }
+  ],
+  "interior-halloween-walls": [
+   {
+    "name": "wall-purple-paper-top",
+    "col": 0,
+    "row": 0
+   },
+   {
+    "name": "wall-purple-paper-bottom",
+    "col": 0,
+    "row": 1
+   },
+   {
+    "name": "wall-purple-paper-window-top",
+    "col": 1,
+    "row": 0
+   },
+   {
+    "name": "wall-purple-paper-window-bottom",
+    "col": 1,
+    "row": 1
+   },
+   {
+    "name": "wall-purple-paper-window-night-top",
+    "col": 2,
+    "row": 0
+   },
+   {
+    "name": "wall-purple-paper-window-night-bottom",
+    "col": 2,
+    "row": 1
+   },
+   {
+    "name": "wall-purple-paper-door-top",
+    "col": 3,
+    "row": 0
+   },
+   {
+    "name": "wall-purple-paper-door-bottom",
+    "col": 3,
+    "row": 1
+   },
+   {
+    "name": "wall-crypt-stone-top",
+    "col": 0,
+    "row": 2
+   },
+   {
+    "name": "wall-crypt-stone-bottom",
+    "col": 0,
+    "row": 3
+   },
+   {
+    "name": "wall-crypt-stone-window-top",
+    "col": 1,
+    "row": 2
+   },
+   {
+    "name": "wall-crypt-stone-window-bottom",
+    "col": 1,
+    "row": 3
+   },
+   {
+    "name": "wall-crypt-stone-window-night-top",
+    "col": 2,
+    "row": 2
+   },
+   {
+    "name": "wall-crypt-stone-window-night-bottom",
+    "col": 2,
+    "row": 3
+   },
+   {
+    "name": "wall-crypt-stone-door-top",
+    "col": 3,
+    "row": 2
+   },
+   {
+    "name": "wall-crypt-stone-door-bottom",
+    "col": 3,
+    "row": 3
+   },
+   {
+    "name": "wall-shop-stripe-top",
+    "col": 0,
+    "row": 4
+   },
+   {
+    "name": "wall-shop-stripe-bottom",
+    "col": 0,
+    "row": 5
+   },
+   {
+    "name": "wall-shop-stripe-window-top",
+    "col": 1,
+    "row": 4
+   },
+   {
+    "name": "wall-shop-stripe-window-bottom",
+    "col": 1,
+    "row": 5
+   },
+   {
+    "name": "wall-shop-stripe-window-night-top",
+    "col": 2,
+    "row": 4
+   },
+   {
+    "name": "wall-shop-stripe-window-night-bottom",
+    "col": 2,
+    "row": 5
+   },
+   {
+    "name": "wall-shop-stripe-door-top",
+    "col": 3,
+    "row": 4
+   },
+   {
+    "name": "wall-shop-stripe-door-bottom",
+    "col": 3,
+    "row": 5
+   }
+  ],
+  "interior-halloween-frames": [
+   {
+    "name": "frame-haunt-wood-nw",
+    "col": 0,
+    "row": 0
+   },
+   {
+    "name": "frame-haunt-wood-n",
+    "col": 1,
+    "row": 0
+   },
+   {
+    "name": "frame-haunt-wood-ne",
+    "col": 2,
+    "row": 0
+   },
+   {
+    "name": "frame-haunt-wood-w",
+    "col": 3,
+    "row": 0
+   },
+   {
+    "name": "frame-haunt-wood-e",
+    "col": 4,
+    "row": 0
+   },
+   {
+    "name": "frame-haunt-wood-sw",
+    "col": 5,
+    "row": 0
+   },
+   {
+    "name": "frame-haunt-wood-s",
+    "col": 6,
+    "row": 0
+   },
+   {
+    "name": "frame-haunt-wood-se",
+    "col": 7,
+    "row": 0
+   },
+   {
+    "name": "frame-haunt-wood-inner-nw",
+    "col": 8,
+    "row": 0
+   },
+   {
+    "name": "frame-haunt-wood-inner-ne",
+    "col": 9,
+    "row": 0
+   },
+   {
+    "name": "frame-haunt-wood-inner-sw",
+    "col": 10,
+    "row": 0
+   },
+   {
+    "name": "frame-haunt-wood-inner-se",
+    "col": 11,
+    "row": 0
+   },
+   {
+    "name": "frame-haunt-wood-s-end-left",
+    "col": 12,
+    "row": 0
+   },
+   {
+    "name": "frame-haunt-wood-s-end-right",
+    "col": 13,
+    "row": 0
+   },
+   {
+    "name": "frame-crypt-stone-nw",
+    "col": 0,
+    "row": 1
+   },
+   {
+    "name": "frame-crypt-stone-n",
+    "col": 1,
+    "row": 1
+   },
+   {
+    "name": "frame-crypt-stone-ne",
+    "col": 2,
+    "row": 1
+   },
+   {
+    "name": "frame-crypt-stone-w",
+    "col": 3,
+    "row": 1
+   },
+   {
+    "name": "frame-crypt-stone-e",
+    "col": 4,
+    "row": 1
+   },
+   {
+    "name": "frame-crypt-stone-sw",
+    "col": 5,
+    "row": 1
+   },
+   {
+    "name": "frame-crypt-stone-s",
+    "col": 6,
+    "row": 1
+   },
+   {
+    "name": "frame-crypt-stone-se",
+    "col": 7,
+    "row": 1
+   },
+   {
+    "name": "frame-crypt-stone-inner-nw",
+    "col": 8,
+    "row": 1
+   },
+   {
+    "name": "frame-crypt-stone-inner-ne",
+    "col": 9,
+    "row": 1
+   },
+   {
+    "name": "frame-crypt-stone-inner-sw",
+    "col": 10,
+    "row": 1
+   },
+   {
+    "name": "frame-crypt-stone-inner-se",
+    "col": 11,
+    "row": 1
+   },
+   {
+    "name": "frame-crypt-stone-s-end-left",
+    "col": 12,
+    "row": 1
+   },
+   {
+    "name": "frame-crypt-stone-s-end-right",
+    "col": 13,
+    "row": 1
+   }
+  ]
+ },
+ "furniture": [
+  "fireplace-off",
+  "fireplace-on",
+  "fireplace-strip",
+  "portrait-lady",
+  "portrait-gent",
+  "portrait-cat",
+  "portrait-moon",
+  "mirror-cracked",
+  "candelabra-floor-off",
+  "candelabra-floor-on",
+  "candelabra-table-off",
+  "candelabra-table-on",
+  "wall-candle-off",
+  "wall-candle-on",
+  "chandelier-off",
+  "chandelier-on",
+  "cobweb-corner-left",
+  "cobweb-corner-right",
+  "cobweb-hanging",
+  "piano",
+  "piano-bench",
+  "grandfather-clock",
+  "armchair-worn-down",
+  "armchair-worn-left",
+  "armchair-worn-right",
+  "fainting-couch",
+  "round-table-dark",
+  "side-table-dark",
+  "table-candelabra",
+  "coffee-table-dark",
+  "staircase",
+  "staircase-rail",
+  "curtains-purple-left",
+  "curtains-purple-right",
+  "potion-shelf",
+  "bookshelf-spooky",
+  "skull-decor",
+  "skull-candle",
+  "cauldron",
+  "coffin-standing",
+  "raven-statue",
+  "floor-lamp-spooky",
+  "counter-left",
+  "counter-middle",
+  "counter-right",
+  "counter-case-candy",
+  "counter-case-treats",
+  "cash-register",
+  "sign-icons",
+  "sign-icons-hanging",
+  "costume-rack",
+  "costume-rack-capes",
+  "masks-wall",
+  "masks-wall-alt",
+  "hat-shelf",
+  "wig-stand",
+  "candy-jars-shelf",
+  "candy-jar-trio",
+  "shop-shelf-candy",
+  "shop-shelf-costumes",
+  "display-table-costumes",
+  "candy-barrel-wrapped",
+  "candy-barrel-lollipops",
+  "candy-barrel-gummies",
+  "pumpkin-bucket",
+  "treat-basket",
+  "jack-o-lantern-off",
+  "jack-o-lantern-on",
+  "pumpkin-stack",
+  "candle-pillar-off",
+  "candle-pillar-on",
+  "dead-plant-pot",
+  "wall-clock-spooky",
+  "cobweb-small",
+  "doormat-bat",
+  "doormat-pumpkin",
+  "barrel-dark",
+  "crate-pumpkins",
+  "bench-dark",
+  "stool-dark",
+  "black-cat-sitting",
+  "black-cat-sleeping",
+  "lantern-floor-off",
+  "lantern-floor-on",
+  "spider-decor",
+  "rug-cobweb",
+  "trash-bin-dark",
+  "picture-small-bat"
+ ]
+}

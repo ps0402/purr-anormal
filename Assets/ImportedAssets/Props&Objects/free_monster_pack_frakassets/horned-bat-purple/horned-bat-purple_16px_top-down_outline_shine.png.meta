@@ -1,0 +1,431 @@
+fileFormatVersion: 2
+guid: a95290e6139f16f45aafb9e6c380ee2c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3198670912140060988
+    second: horned-bat-purple_16px_top-down_outline_shine_0
+  - first:
+      213: 7904016918184552989
+    second: horned-bat-purple_16px_top-down_outline_shine_1
+  - first:
+      213: 2989222233497803428
+    second: horned-bat-purple_16px_top-down_outline_shine_2
+  - first:
+      213: -6034346486954478902
+    second: horned-bat-purple_16px_top-down_outline_shine_3
+  - first:
+      213: -2655366673942874205
+    second: horned-bat-purple_16px_top-down_outline_shine_4
+  - first:
+      213: -1774926712188260136
+    second: horned-bat-purple_16px_top-down_outline_shine_5
+  - first:
+      213: -3098562430566907041
+    second: horned-bat-purple_16px_top-down_outline_shine_6
+  - first:
+      213: 6879097691562252538
+    second: horned-bat-purple_16px_top-down_outline_shine_7
+  - first:
+      213: 5894600805157716402
+    second: horned-bat-purple_16px_top-down_outline_shine_8
+  - first:
+      213: -3684539749307474839
+    second: horned-bat-purple_16px_top-down_outline_shine_9
+  - first:
+      213: 7364757304236304673
+    second: horned-bat-purple_16px_top-down_outline_shine_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: horned-bat-purple_16px_top-down_outline_shine_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 7
+        width: 69
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c39ab7f4f36f36c20800000000000000
+      internalID: 3198670912140060988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: horned-bat-purple_16px_top-down_outline_shine_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 52
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1a61138285b0bd60800000000000000
+      internalID: 7904016918184552989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: horned-bat-purple_16px_top-down_outline_shine_2
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 1
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aa1656a8c9db7920800000000000000
+      internalID: 2989222233497803428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: horned-bat-purple_16px_top-down_outline_shine_3
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 149
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac2b37967d1b14ca0800000000000000
+      internalID: -6034346486954478902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: horned-bat-purple_16px_top-down_outline_shine_4
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 161
+        width: 10
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a7793b241e362bd0800000000000000
+      internalID: -2655366673942874205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: horned-bat-purple_16px_top-down_outline_shine_5
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 87
+        width: 36
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d0baa92f813e57e0800000000000000
+      internalID: -1774926712188260136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: horned-bat-purple_16px_top-down_outline_shine_6
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 149
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5340b3e2e1bff4d0800000000000000
+      internalID: -3098562430566907041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: horned-bat-purple_16px_top-down_outline_shine_7
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 168
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af817c847e6777f50800000000000000
+      internalID: 6879097691562252538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: horned-bat-purple_16px_top-down_outline_shine_8
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 7
+        width: 11
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b1482c8334ddc150800000000000000
+      internalID: 5894600805157716402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: horned-bat-purple_16px_top-down_outline_shine_9
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 161
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96c98b99e92eddcc0800000000000000
+      internalID: -3684539749307474839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: horned-bat-purple_16px_top-down_outline_shine_10
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 149
+        width: 10
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 129e7ff7fbfd43660800000000000000
+      internalID: 7364757304236304673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      horned-bat-purple_16px_top-down_outline_shine_0: 3198670912140060988
+      horned-bat-purple_16px_top-down_outline_shine_1: 7904016918184552989
+      horned-bat-purple_16px_top-down_outline_shine_10: 7364757304236304673
+      horned-bat-purple_16px_top-down_outline_shine_2: 2989222233497803428
+      horned-bat-purple_16px_top-down_outline_shine_3: -6034346486954478902
+      horned-bat-purple_16px_top-down_outline_shine_4: -2655366673942874205
+      horned-bat-purple_16px_top-down_outline_shine_5: -1774926712188260136
+      horned-bat-purple_16px_top-down_outline_shine_6: -3098562430566907041
+      horned-bat-purple_16px_top-down_outline_shine_7: 6879097691562252538
+      horned-bat-purple_16px_top-down_outline_shine_8: 5894600805157716402
+      horned-bat-purple_16px_top-down_outline_shine_9: -3684539749307474839
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3eea9514bab860944ac5ad29ac95a6c0, type: 3}
+  m_Name: GhostInstructions
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
+  lines:
+  - text: MEOW!
+    requiredAction: 3
+    panCameraToPortal: 0
+    panCameraToGhost: 0
+  - text: There's one of the ghosts!!!!
+    requiredAction: 3
+    panCameraToPortal: 0
+    panCameraToGhost: 1
+  - text: I don't think we can get by it....
+    requiredAction: 3
+    panCameraToPortal: 0
+    panCameraToGhost: 0
+  - text: If we get too close, the ghost can hurt us.
+    requiredAction: 3
+    panCameraToPortal: 0
+    panCameraToGhost: 0
+  - text: Maybe we can attack it.
+    requiredAction: 3
+    panCameraToPortal: 0
+    panCameraToGhost: 0
+  - text: We can also avoid its line-of-sight by jumping overhead or sneaking around.
+    requiredAction: 3
+    panCameraToPortal: 0
+    panCameraToGhost: 0
+  - text: To attack, press 'Enter.'
+    requiredAction: 4
+    panCameraToPortal: 0
+    panCameraToGhost: 0
+  - text: Meow! Back to the portal
+    requiredAction: 3
+    panCameraToPortal: 0
+    panCameraToGhost: 0

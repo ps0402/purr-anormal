@@ -1,0 +1,2433 @@
+fileFormatVersion: 2
+guid: 0e97bf48209f61d4e96890b956c98693
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5519075433700319075
+    second: floating-eye-purple_32px_scroller_outline_unlit_0
+  - first:
+      213: 7877487820382755068
+    second: floating-eye-purple_32px_scroller_outline_unlit_1
+  - first:
+      213: 385598048693969582
+    second: floating-eye-purple_32px_scroller_outline_unlit_2
+  - first:
+      213: -845089479031736918
+    second: floating-eye-purple_32px_scroller_outline_unlit_3
+  - first:
+      213: -318544548556036178
+    second: floating-eye-purple_32px_scroller_outline_unlit_4
+  - first:
+      213: 8533670306687209813
+    second: floating-eye-purple_32px_scroller_outline_unlit_5
+  - first:
+      213: -6991815842357912094
+    second: floating-eye-purple_32px_scroller_outline_unlit_6
+  - first:
+      213: -2937374819295774378
+    second: floating-eye-purple_32px_scroller_outline_unlit_7
+  - first:
+      213: -8568960561301691235
+    second: floating-eye-purple_32px_scroller_outline_unlit_8
+  - first:
+      213: -3157552710073188842
+    second: floating-eye-purple_32px_scroller_outline_unlit_9
+  - first:
+      213: -7408669920056517321
+    second: floating-eye-purple_32px_scroller_outline_unlit_10
+  - first:
+      213: 118148888651912203
+    second: floating-eye-purple_32px_scroller_outline_unlit_11
+  - first:
+      213: -1436312779563530937
+    second: floating-eye-purple_32px_scroller_outline_unlit_12
+  - first:
+      213: -7868449487645595291
+    second: floating-eye-purple_32px_scroller_outline_unlit_13
+  - first:
+      213: 5653537383068435401
+    second: floating-eye-purple_32px_scroller_outline_unlit_14
+  - first:
+      213: 121691530065461315
+    second: floating-eye-purple_32px_scroller_outline_unlit_15
+  - first:
+      213: 8384993462991250196
+    second: floating-eye-purple_32px_scroller_outline_unlit_16
+  - first:
+      213: -7180955838086221138
+    second: floating-eye-purple_32px_scroller_outline_unlit_17
+  - first:
+      213: 82718267290789904
+    second: floating-eye-purple_32px_scroller_outline_unlit_18
+  - first:
+      213: -3000515925525590061
+    second: floating-eye-purple_32px_scroller_outline_unlit_19
+  - first:
+      213: 2805456765485544968
+    second: floating-eye-purple_32px_scroller_outline_unlit_20
+  - first:
+      213: 4556191717728499475
+    second: floating-eye-purple_32px_scroller_outline_unlit_21
+  - first:
+      213: 1644463788374058664
+    second: floating-eye-purple_32px_scroller_outline_unlit_22
+  - first:
+      213: 2848599577058797032
+    second: floating-eye-purple_32px_scroller_outline_unlit_23
+  - first:
+      213: 135692053590711855
+    second: floating-eye-purple_32px_scroller_outline_unlit_24
+  - first:
+      213: 6856451800786090350
+    second: floating-eye-purple_32px_scroller_outline_unlit_25
+  - first:
+      213: -6153404244456888636
+    second: floating-eye-purple_32px_scroller_outline_unlit_26
+  - first:
+      213: -2102067932429552154
+    second: floating-eye-purple_32px_scroller_outline_unlit_27
+  - first:
+      213: -5081624281408889809
+    second: floating-eye-purple_32px_scroller_outline_unlit_28
+  - first:
+      213: -2476123045398489530
+    second: floating-eye-purple_32px_scroller_outline_unlit_29
+  - first:
+      213: -8681688468992807383
+    second: floating-eye-purple_32px_scroller_outline_unlit_30
+  - first:
+      213: 303540038257894322
+    second: floating-eye-purple_32px_scroller_outline_unlit_31
+  - first:
+      213: 5770580081367080311
+    second: floating-eye-purple_32px_scroller_outline_unlit_32
+  - first:
+      213: -578767531412523931
+    second: floating-eye-purple_32px_scroller_outline_unlit_33
+  - first:
+      213: -6849346209563952639
+    second: floating-eye-purple_32px_scroller_outline_unlit_34
+  - first:
+      213: 1526987443521490021
+    second: floating-eye-purple_32px_scroller_outline_unlit_35
+  - first:
+      213: -3216827645711987249
+    second: floating-eye-purple_32px_scroller_outline_unlit_36
+  - first:
+      213: -6859352687853351213
+    second: floating-eye-purple_32px_scroller_outline_unlit_37
+  - first:
+      213: -959829008104248936
+    second: floating-eye-purple_32px_scroller_outline_unlit_38
+  - first:
+      213: -8766163830578732477
+    second: floating-eye-purple_32px_scroller_outline_unlit_39
+  - first:
+      213: -3407839936508765333
+    second: floating-eye-purple_32px_scroller_outline_unlit_40
+  - first:
+      213: 9033556956001562764
+    second: floating-eye-purple_32px_scroller_outline_unlit_41
+  - first:
+      213: 2949295598044539308
+    second: floating-eye-purple_32px_scroller_outline_unlit_42
+  - first:
+      213: 2992568347061257679
+    second: floating-eye-purple_32px_scroller_outline_unlit_43
+  - first:
+      213: 9074911007008728977
+    second: floating-eye-purple_32px_scroller_outline_unlit_44
+  - first:
+      213: -7381848655801107382
+    second: floating-eye-purple_32px_scroller_outline_unlit_45
+  - first:
+      213: 5720684659607405584
+    second: floating-eye-purple_32px_scroller_outline_unlit_46
+  - first:
+      213: -3995547820573077173
+    second: floating-eye-purple_32px_scroller_outline_unlit_47
+  - first:
+      213: -4684577158797000001
+    second: floating-eye-purple_32px_scroller_outline_unlit_48
+  - first:
+      213: -5319246844335078778
+    second: floating-eye-purple_32px_scroller_outline_unlit_49
+  - first:
+      213: 237041161982769130
+    second: floating-eye-purple_32px_scroller_outline_unlit_50
+  - first:
+      213: 3605534257802040003
+    second: floating-eye-purple_32px_scroller_outline_unlit_51
+  - first:
+      213: 2900247039687874779
+    second: floating-eye-purple_32px_scroller_outline_unlit_52
+  - first:
+      213: 2723393487040225857
+    second: floating-eye-purple_32px_scroller_outline_unlit_53
+  - first:
+      213: -477518751405034660
+    second: floating-eye-purple_32px_scroller_outline_unlit_54
+  - first:
+      213: -5348975499521805904
+    second: floating-eye-purple_32px_scroller_outline_unlit_55
+  - first:
+      213: 1190091253443010442
+    second: floating-eye-purple_32px_scroller_outline_unlit_56
+  - first:
+      213: 5139275823574659405
+    second: floating-eye-purple_32px_scroller_outline_unlit_57
+  - first:
+      213: -5001507823735352255
+    second: floating-eye-purple_32px_scroller_outline_unlit_58
+  - first:
+      213: -7679098434487482915
+    second: floating-eye-purple_32px_scroller_outline_unlit_59
+  - first:
+      213: 2635758878720365238
+    second: floating-eye-purple_32px_scroller_outline_unlit_60
+  - first:
+      213: 3074142079593379888
+    second: floating-eye-purple_32px_scroller_outline_unlit_61
+  - first:
+      213: 1967273514150813418
+    second: floating-eye-purple_32px_scroller_outline_unlit_62
+  - first:
+      213: -1832412797323675247
+    second: floating-eye-purple_32px_scroller_outline_unlit_63
+  - first:
+      213: 8603103463221427216
+    second: floating-eye-purple_32px_scroller_outline_unlit_64
+  - first:
+      213: 7281415183025579252
+    second: floating-eye-purple_32px_scroller_outline_unlit_65
+  - first:
+      213: -5185515508187251565
+    second: floating-eye-purple_32px_scroller_outline_unlit_66
+  - first:
+      213: -6791762504381785836
+    second: floating-eye-purple_32px_scroller_outline_unlit_67
+  - first:
+      213: 8672218900100473375
+    second: floating-eye-purple_32px_scroller_outline_unlit_68
+  - first:
+      213: -9206812985026597034
+    second: floating-eye-purple_32px_scroller_outline_unlit_69
+  - first:
+      213: 7229033659759167415
+    second: floating-eye-purple_32px_scroller_outline_unlit_70
+  - first:
+      213: 1873723006943461714
+    second: floating-eye-purple_32px_scroller_outline_unlit_71
+  - first:
+      213: 8955960432005921890
+    second: floating-eye-purple_32px_scroller_outline_unlit_72
+  - first:
+      213: -6715642595458964750
+    second: floating-eye-purple_32px_scroller_outline_unlit_73
+  - first:
+      213: -8696594675769629047
+    second: floating-eye-purple_32px_scroller_outline_unlit_74
+  - first:
+      213: -3190111096595954350
+    second: floating-eye-purple_32px_scroller_outline_unlit_75
+  - first:
+      213: -8597558680821589242
+    second: floating-eye-purple_32px_scroller_outline_unlit_76
+  - first:
+      213: 602118424681747284
+    second: floating-eye-purple_32px_scroller_outline_unlit_77
+  - first:
+      213: -217358732252747044
+    second: floating-eye-purple_32px_scroller_outline_unlit_78
+  - first:
+      213: -6983343446078355506
+    second: floating-eye-purple_32px_scroller_outline_unlit_79
+  - first:
+      213: 303188842903396231
+    second: floating-eye-purple_32px_scroller_outline_unlit_80
+  - first:
+      213: -8521682625431700018
+    second: floating-eye-purple_32px_scroller_outline_unlit_81
+  - first:
+      213: 8028014958028517797
+    second: floating-eye-purple_32px_scroller_outline_unlit_82
+  - first:
+      213: 9028067412320776446
+    second: floating-eye-purple_32px_scroller_outline_unlit_83
+  - first:
+      213: 2269256972505829597
+    second: floating-eye-purple_32px_scroller_outline_unlit_84
+  - first:
+      213: 7343993593898850035
+    second: floating-eye-purple_32px_scroller_outline_unlit_85
+  - first:
+      213: 5495439177232314562
+    second: floating-eye-purple_32px_scroller_outline_unlit_86
+  - first:
+      213: 5119351331868940901
+    second: floating-eye-purple_32px_scroller_outline_unlit_87
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 356
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36fda4a9dd1b79c40800000000000000
+      internalID: 5519075433700319075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_1
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 357
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf851689f65725d60800000000000000
+      internalID: 7877487820382755068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_2
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 357
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea2ec7ed16be95500800000000000000
+      internalID: 385598048693969582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_3
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 356
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa5b4e6a893a544f0800000000000000
+      internalID: -845089479031736918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_4
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 358
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea72e2abb6d449bf0800000000000000
+      internalID: -318544548556036178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_5
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 358
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 551d36c3eefad6670800000000000000
+      internalID: 8533670306687209813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_6
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 357
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2edde4d198418fe90800000000000000
+      internalID: -6991815842357912094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_7
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 356
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 659b2bb2a295c37d0800000000000000
+      internalID: -2937374819295774378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_8
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 324
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d94e74115cfe41980800000000000000
+      internalID: -8568960561301691235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_9
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 325
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61ef3842a8e1e24d0800000000000000
+      internalID: -3157552710073188842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_10
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 326
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73dd8e4e5fd1f2990800000000000000
+      internalID: -7408669920056517321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_11
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 325
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0454bac9cfb3a100800000000000000
+      internalID: 118148888651912203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_12
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 330
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74503cb0321311ce0800000000000000
+      internalID: -1436312779563530937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_13
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 328
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 569a7cb31e6adc290800000000000000
+      internalID: -7868449487645595291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_14
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 326
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c38f22db46657e40800000000000000
+      internalID: 5653537383068435401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_15
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 324
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 340c9b54dc550b100800000000000000
+      internalID: 121691530065461315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_16
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 293
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 413e095012b7d5470800000000000000
+      internalID: 8384993462991250196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_17
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 292
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea27a1b26be185c90800000000000000
+      internalID: -7180955838086221138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_18
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 293
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 018ad4a63dfd52100800000000000000
+      internalID: 82718267290789904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_19
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 293
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3df0524c9a60c56d0800000000000000
+      internalID: -3000515925525590061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_20
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 300
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8067b73701cfee620800000000000000
+      internalID: 2805456765485544968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_21
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 302
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 317b8cf3a38da3f30800000000000000
+      internalID: 4556191717728499475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_22
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 296
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a667005a1f42d610800000000000000
+      internalID: 1644463788374058664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_23
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 293
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e5eae90932488720800000000000000
+      internalID: 2848599577058797032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_24
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 260
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e1e1d243312e100800000000000000
+      internalID: 135692053590711855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_25
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 260
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e693175f592072f50800000000000000
+      internalID: 6856451800786090350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_26
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 261
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c624c91177ba9aa0800000000000000
+      internalID: -6153404244456888636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_27
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 260
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e5fbc94a54f3d2e0800000000000000
+      internalID: -2102067932429552154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_28
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 264
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2c9f90c3a17a79b0800000000000000
+      internalID: -5081624281408889809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_29
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 265
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6465dd2953b03add0800000000000000
+      internalID: -2476123045398489530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_30
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 264
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92e2413c552748780800000000000000
+      internalID: -8681688468992807383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_31
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 260
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b3687b7e04663400800000000000000
+      internalID: 303540038257894322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_32
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 228
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77d54d99208351050800000000000000
+      internalID: 5770580081367080311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_33
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 231
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56470a22ffdc7f7f0800000000000000
+      internalID: -578767531412523931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_34
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 230
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10ab54b69eb32f0a0800000000000000
+      internalID: -6849346209563952639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_35
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 230
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56c84935df2f03510800000000000000
+      internalID: 1526987443521490021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_36
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 229
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcd4ea9bc488b53d0800000000000000
+      internalID: -3216827645711987249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_37
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 229
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3de4163a21faec0a0800000000000000
+      internalID: -6859352687853351213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_38
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 196
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 899a4de3a900ea2f0800000000000000
+      internalID: -959829008104248936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_39
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 199
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3422a73f074585680800000000000000
+      internalID: -8766163830578732477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_40
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 197
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b510d12abe4b0d0800000000000000
+      internalID: -3407839936508765333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_41
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 199
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c807bbc8034ad5d70800000000000000
+      internalID: 9033556956001562764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_42
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 196
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca9611b68b00ee820800000000000000
+      internalID: 2949295598044539308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_43
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 197
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc50aac6e0db78920800000000000000
+      internalID: 2992568347061257679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_44
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 165
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 197a90dda7f80fd70800000000000000
+      internalID: 9074911007008728977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_45
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 164
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4cb74d12c76e8990800000000000000
+      internalID: -7381848655801107382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_46
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 164
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0140def6364f36f40800000000000000
+      internalID: 5720684659607405584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_47
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 164
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b41d7af2d66fc88c0800000000000000
+      internalID: -3995547820573077173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_48
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 164
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb20ffed4e90dfeb0800000000000000
+      internalID: -4684577158797000001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_49
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 165
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6824aca7d2d3e26b0800000000000000
+      internalID: -5319246844335078778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_50
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 132
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae7f0215ea32a4300800000000000000
+      internalID: 237041161982769130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_51
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 132
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c2dac5fd4e690230800000000000000
+      internalID: 3605534257802040003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_52
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 135
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd85971015fbf3820800000000000000
+      internalID: 2900247039687874779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_53
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 132
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14225a282ff6bc520800000000000000
+      internalID: 2723393487040225857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_54
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 134
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c533ae0c9338f59f0800000000000000
+      internalID: -477518751405034660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_55
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 132
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b13cbe8f1f94c5b0800000000000000
+      internalID: -5348975499521805904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_56
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 100
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f15cb80bd048010800000000000000
+      internalID: 1190091253443010442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_57
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 101
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d41bbeae120625740800000000000000
+      internalID: 5139275823574659405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_58
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 101
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 144dae82223179ab0800000000000000
+      internalID: -5001507823735352255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_59
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 101
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd58d11d8ac5e6590800000000000000
+      internalID: -7679098434487482915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_60
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 101
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b295bf3cb8149420800000000000000
+      internalID: 2635758878720365238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_61
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 100
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0387e331feb89aa20800000000000000
+      internalID: 3074142079593379888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_62
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 99
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aee5efa86d82d4b10800000000000000
+      internalID: 1967273514150813418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_63
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 99
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19974a5f446f196e0800000000000000
+      internalID: -1832412797323675247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_64
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 68
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01cfe33c40d546770800000000000000
+      internalID: 8603103463221427216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_65
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 68
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f42066c788cc0560800000000000000
+      internalID: 7281415183025579252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_66
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 69
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39c383d8e195908b0800000000000000
+      internalID: -5185515508187251565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_67
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 69
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 419918f8cffceb1a0800000000000000
+      internalID: -6791762504381785836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_68
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 69
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12eaea6429e95870800000000000000
+      internalID: 8672218900100473375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_69
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 68
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65f2902be54da3080800000000000000
+      internalID: -9206812985026597034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_70
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 68
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b7894fffcfa25460800000000000000
+      internalID: 7229033659759167415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_71
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 68
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 251875cb52dc00a10800000000000000
+      internalID: 1873723006943461714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_72
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 37
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26cba2cef86f94c70800000000000000
+      internalID: 8955960432005921890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_73
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 37
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f2af23f3ae3dc2a0800000000000000
+      internalID: -6715642595458964750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_74
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 37
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 986a23b083d7f4780800000000000000
+      internalID: -8696594675769629047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_75
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 37
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 255cd5d0cd27ab3d0800000000000000
+      internalID: -3190111096595954350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_76
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 37
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60b9d0e7ee55fa880800000000000000
+      internalID: -8597558680821589242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_77
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 37
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4539fdf54872b5800800000000000000
+      internalID: 602118424681747284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_78
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 36
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdaee377269cbfcf0800000000000000
+      internalID: -217358732252747044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_79
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 36
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec782f7922e261f90800000000000000
+      internalID: -6983343446078355506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_80
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 4
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78f5e1175a4253400800000000000000
+      internalID: 303188842903396231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_81
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 5
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd768e4dc6ecb980800000000000000
+      internalID: -8521682625431700018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_82
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 6
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a1ffc0f11d396f60800000000000000
+      internalID: 8028014958028517797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_83
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 5
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef0f8af8a732a4d70800000000000000
+      internalID: 9028067412320776446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_84
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 5
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd0d94681350e7f10800000000000000
+      internalID: 2269256972505829597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_85
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 4
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f6d515734b1be560800000000000000
+      internalID: 7343993593898850035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_86
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 4
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c072bbc0d8b34c40800000000000000
+      internalID: 5495439177232314562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floating-eye-purple_32px_scroller_outline_unlit_87
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 4
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56a9870b9e69b0740800000000000000
+      internalID: 5119351331868940901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      floating-eye-purple_32px_scroller_outline_unlit_0: 5519075433700319075
+      floating-eye-purple_32px_scroller_outline_unlit_1: 7877487820382755068
+      floating-eye-purple_32px_scroller_outline_unlit_10: -7408669920056517321
+      floating-eye-purple_32px_scroller_outline_unlit_11: 118148888651912203
+      floating-eye-purple_32px_scroller_outline_unlit_12: -1436312779563530937
+      floating-eye-purple_32px_scroller_outline_unlit_13: -7868449487645595291
+      floating-eye-purple_32px_scroller_outline_unlit_14: 5653537383068435401
+      floating-eye-purple_32px_scroller_outline_unlit_15: 121691530065461315
+      floating-eye-purple_32px_scroller_outline_unlit_16: 8384993462991250196
+      floating-eye-purple_32px_scroller_outline_unlit_17: -7180955838086221138
+      floating-eye-purple_32px_scroller_outline_unlit_18: 82718267290789904
+      floating-eye-purple_32px_scroller_outline_unlit_19: -3000515925525590061
+      floating-eye-purple_32px_scroller_outline_unlit_2: 385598048693969582
+      floating-eye-purple_32px_scroller_outline_unlit_20: 2805456765485544968
+      floating-eye-purple_32px_scroller_outline_unlit_21: 4556191717728499475
+      floating-eye-purple_32px_scroller_outline_unlit_22: 1644463788374058664
+      floating-eye-purple_32px_scroller_outline_unlit_23: 2848599577058797032
+      floating-eye-purple_32px_scroller_outline_unlit_24: 135692053590711855
+      floating-eye-purple_32px_scroller_outline_unlit_25: 6856451800786090350
+      floating-eye-purple_32px_scroller_outline_unlit_26: -6153404244456888636
+      floating-eye-purple_32px_scroller_outline_unlit_27: -2102067932429552154
+      floating-eye-purple_32px_scroller_outline_unlit_28: -5081624281408889809
+      floating-eye-purple_32px_scroller_outline_unlit_29: -2476123045398489530
+      floating-eye-purple_32px_scroller_outline_unlit_3: -845089479031736918
+      floating-eye-purple_32px_scroller_outline_unlit_30: -8681688468992807383
+      floating-eye-purple_32px_scroller_outline_unlit_31: 303540038257894322
+      floating-eye-purple_32px_scroller_outline_unlit_32: 5770580081367080311
+      floating-eye-purple_32px_scroller_outline_unlit_33: -578767531412523931
+      floating-eye-purple_32px_scroller_outline_unlit_34: -6849346209563952639
+      floating-eye-purple_32px_scroller_outline_unlit_35: 1526987443521490021
+      floating-eye-purple_32px_scroller_outline_unlit_36: -3216827645711987249
+      floating-eye-purple_32px_scroller_outline_unlit_37: -6859352687853351213
+      floating-eye-purple_32px_scroller_outline_unlit_38: -959829008104248936
+      floating-eye-purple_32px_scroller_outline_unlit_39: -8766163830578732477
+      floating-eye-purple_32px_scroller_outline_unlit_4: -318544548556036178
+      floating-eye-purple_32px_scroller_outline_unlit_40: -3407839936508765333
+      floating-eye-purple_32px_scroller_outline_unlit_41: 9033556956001562764
+      floating-eye-purple_32px_scroller_outline_unlit_42: 2949295598044539308
+      floating-eye-purple_32px_scroller_outline_unlit_43: 2992568347061257679
+      floating-eye-purple_32px_scroller_outline_unlit_44: 9074911007008728977
+      floating-eye-purple_32px_scroller_outline_unlit_45: -7381848655801107382
+      floating-eye-purple_32px_scroller_outline_unlit_46: 5720684659607405584
+      floating-eye-purple_32px_scroller_outline_unlit_47: -3995547820573077173
+      floating-eye-purple_32px_scroller_outline_unlit_48: -4684577158797000001
+      floating-eye-purple_32px_scroller_outline_unlit_49: -5319246844335078778
+      floating-eye-purple_32px_scroller_outline_unlit_5: 8533670306687209813
+      floating-eye-purple_32px_scroller_outline_unlit_50: 237041161982769130
+      floating-eye-purple_32px_scroller_outline_unlit_51: 3605534257802040003
+      floating-eye-purple_32px_scroller_outline_unlit_52: 2900247039687874779
+      floating-eye-purple_32px_scroller_outline_unlit_53: 2723393487040225857
+      floating-eye-purple_32px_scroller_outline_unlit_54: -477518751405034660
+      floating-eye-purple_32px_scroller_outline_unlit_55: -5348975499521805904
+      floating-eye-purple_32px_scroller_outline_unlit_56: 1190091253443010442
+      floating-eye-purple_32px_scroller_outline_unlit_57: 5139275823574659405
+      floating-eye-purple_32px_scroller_outline_unlit_58: -5001507823735352255
+      floating-eye-purple_32px_scroller_outline_unlit_59: -7679098434487482915
+      floating-eye-purple_32px_scroller_outline_unlit_6: -6991815842357912094
+      floating-eye-purple_32px_scroller_outline_unlit_60: 2635758878720365238
+      floating-eye-purple_32px_scroller_outline_unlit_61: 3074142079593379888
+      floating-eye-purple_32px_scroller_outline_unlit_62: 1967273514150813418
+      floating-eye-purple_32px_scroller_outline_unlit_63: -1832412797323675247
+      floating-eye-purple_32px_scroller_outline_unlit_64: 8603103463221427216
+      floating-eye-purple_32px_scroller_outline_unlit_65: 7281415183025579252
+      floating-eye-purple_32px_scroller_outline_unlit_66: -5185515508187251565
+      floating-eye-purple_32px_scroller_outline_unlit_67: -6791762504381785836
+      floating-eye-purple_32px_scroller_outline_unlit_68: 8672218900100473375
+      floating-eye-purple_32px_scroller_outline_unlit_69: -9206812985026597034
+      floating-eye-purple_32px_scroller_outline_unlit_7: -2937374819295774378
+      floating-eye-purple_32px_scroller_outline_unlit_70: 7229033659759167415
+      floating-eye-purple_32px_scroller_outline_unlit_71: 1873723006943461714
+      floating-eye-purple_32px_scroller_outline_unlit_72: 8955960432005921890
+      floating-eye-purple_32px_scroller_outline_unlit_73: -6715642595458964750
+      floating-eye-purple_32px_scroller_outline_unlit_74: -8696594675769629047
+      floating-eye-purple_32px_scroller_outline_unlit_75: -3190111096595954350
+      floating-eye-purple_32px_scroller_outline_unlit_76: -8597558680821589242
+      floating-eye-purple_32px_scroller_outline_unlit_77: 602118424681747284
+      floating-eye-purple_32px_scroller_outline_unlit_78: -217358732252747044
+      floating-eye-purple_32px_scroller_outline_unlit_79: -6983343446078355506
+      floating-eye-purple_32px_scroller_outline_unlit_8: -8568960561301691235
+      floating-eye-purple_32px_scroller_outline_unlit_80: 303188842903396231
+      floating-eye-purple_32px_scroller_outline_unlit_81: -8521682625431700018
+      floating-eye-purple_32px_scroller_outline_unlit_82: 8028014958028517797
+      floating-eye-purple_32px_scroller_outline_unlit_83: 9028067412320776446
+      floating-eye-purple_32px_scroller_outline_unlit_84: 2269256972505829597
+      floating-eye-purple_32px_scroller_outline_unlit_85: 7343993593898850035
+      floating-eye-purple_32px_scroller_outline_unlit_86: 5495439177232314562
+      floating-eye-purple_32px_scroller_outline_unlit_87: 5119351331868940901
+      floating-eye-purple_32px_scroller_outline_unlit_9: -3157552710073188842
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

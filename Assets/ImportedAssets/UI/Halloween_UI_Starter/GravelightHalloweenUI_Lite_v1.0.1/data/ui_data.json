@@ -1,0 +1,98 @@
+{
+ "buttons": {
+  "pumpkin": {
+   "note": "pumpkin orange, rib grooves at both ends (primary / start)",
+   "states": {
+    "normal": {
+     "sprite": "button_pumpkin_normal",
+     "content": {
+      "left": 4,
+      "top": 3,
+      "right": 4,
+      "bottom": 3
+     },
+     "label_slot": "outline",
+     "label_color": {
+      "pumpkin": "#140c18"
+     }
+    },
+    "hover": {
+     "sprite": "button_pumpkin_hover",
+     "content": {
+      "left": 4,
+      "top": 2,
+      "right": 4,
+      "bottom": 4
+     },
+     "label_slot": "outline",
+     "label_color": {
+      "pumpkin": "#140c18"
+     }
+    },
+    "pressed": {
+     "sprite": "button_pumpkin_pressed",
+     "content": {
+      "left": 4,
+      "top": 4,
+      "right": 4,
+      "bottom": 2
+     },
+     "label_slot": "outline",
+     "label_color": {
+      "pumpkin": "#140c18"
+     }
+    },
+    "disabled": {
+     "sprite": "button_pumpkin_disabled",
+     "content": {
+      "left": 4,
+      "top": 3,
+      "right": 4,
+      "bottom": 3
+     },
+     "label_slot": "light",
+     "label_color": {
+      "pumpkin": "#6c4f7c"
+     }
+    }
+   }
+  }
+ },
+ "bars": {
+  "pumpkin_hp": {
+   "kind": "horizontal",
+   "parts": {
+    "frame": "bar_pumpkin_hp_frame",
+    "fill": "bar_pumpkin_hp_fill",
+    "ghost": "bar_pumpkin_hp_ghost",
+    "flash": "bar_pumpkin_hp_flash"
+   },
+   "how": "frame stretched to the bar size; fill and ghost drawn at fill_inset, height = inner height, width = value * inner width; ghost first (damage trail), fill on top; swap frame -> flash for 1-2 frames on hit",
+   "fill_inset": [
+    11,
+    4,
+    2,
+    4
+   ],
+   "min_frame_size": [
+    23,
+    12
+   ],
+   "fill_color": "pumpkin",
+   "note": "pumpkin HP: jack-o'-lantern cap on the left, 4 px fill",
+   "fill_min_width": 3,
+   "fill_size": [
+    8,
+    4
+   ]
+  }
+ },
+ "cursors": {
+  "cursor_bone_pointer": {
+   "hotspot": [
+    5,
+    0
+   ]
+  }
+ }
+}

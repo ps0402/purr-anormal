@@ -1,0 +1,190 @@
+{
+ "_about": {
+  "font": "Glyphbit Icons (sold separately: https://coohell.itch.io/hudsmith-icon-font)",
+  "match": "exact = the icon shows the same input; related = closest icon (e.g. generic stick icon for a stick-direction prompt); null = no icon in the font",
+  "pua": "Private Use Area code point of the icon in Glyphbit Icons",
+  "key": "printable ASCII character that types the icon in Glyphbit Icons (if any)",
+  "unicode": "standard Unicode characters that also render the icon (if any)"
+ },
+ "prompts": {
+  "key_w": {
+   "icon": "key_w",
+   "match": "exact",
+   "pua": "U+E097",
+   "char": "",
+   "key": null,
+   "unicode": []
+  },
+  "key_a": {
+   "icon": "key_a",
+   "match": "exact",
+   "pua": "U+E098",
+   "char": "",
+   "key": null,
+   "unicode": []
+  },
+  "key_s": {
+   "icon": "key_s",
+   "match": "exact",
+   "pua": "U+E099",
+   "char": "",
+   "key": null,
+   "unicode": []
+  },
+  "key_d": {
+   "icon": "key_d",
+   "match": "exact",
+   "pua": "U+E09A",
+   "char": "",
+   "key": null,
+   "unicode": []
+  },
+  "key_up": {
+   "icon": "arrow_up",
+   "match": "related",
+   "pua": "U+E0A6",
+   "char": "",
+   "key": null,
+   "unicode": [
+    "U+2191"
+   ]
+  },
+  "key_down": {
+   "icon": "arrow_down",
+   "match": "related",
+   "pua": "U+E0A8",
+   "char": "",
+   "key": null,
+   "unicode": [
+    "U+2193"
+   ]
+  },
+  "key_left": {
+   "icon": "arrow_left",
+   "match": "related",
+   "pua": "U+E0A5",
+   "char": "",
+   "key": null,
+   "unicode": [
+    "U+2190"
+   ]
+  },
+  "key_right": {
+   "icon": "arrow_right",
+   "match": "related",
+   "pua": "U+E0A7",
+   "char": "",
+   "key": null,
+   "unicode": [
+    "U+2192"
+   ]
+  },
+  "key_space": {
+   "icon": "key_space",
+   "match": "exact",
+   "pua": "U+E0A0",
+   "char": "",
+   "key": "_",
+   "unicode": []
+  },
+  "key_enter": {
+   "icon": "key_enter",
+   "match": "exact",
+   "pua": "U+E09F",
+   "char": "",
+   "key": null,
+   "unicode": [
+    "U+23CE"
+   ]
+  },
+  "key_esc": null,
+  "mouse_left": {
+   "icon": "mouse_left",
+   "match": "exact",
+   "pua": "U+E091",
+   "char": "",
+   "key": null,
+   "unicode": []
+  },
+  "mouse_right": {
+   "icon": "mouse_right",
+   "match": "exact",
+   "pua": "U+E092",
+   "char": "",
+   "key": null,
+   "unicode": []
+  },
+  "pad_a": {
+   "icon": "button_a",
+   "match": "exact",
+   "pua": "U+E078",
+   "char": "",
+   "key": "A",
+   "unicode": []
+  },
+  "pad_b": {
+   "icon": "button_b",
+   "match": "exact",
+   "pua": "U+E079",
+   "char": "",
+   "key": "B",
+   "unicode": []
+  },
+  "pad_x": {
+   "icon": "button_x",
+   "match": "exact",
+   "pua": "U+E07A",
+   "char": "",
+   "key": "X",
+   "unicode": []
+  },
+  "pad_y": {
+   "icon": "button_y",
+   "match": "exact",
+   "pua": "U+E07B",
+   "char": "",
+   "key": "Y",
+   "unicode": []
+  },
+  "dpad": {
+   "icon": "dpad",
+   "match": "exact",
+   "pua": "U+E088",
+   "char": "",
+   "key": "5",
+   "unicode": []
+  },
+  "dpad_up": {
+   "icon": "dpad_up",
+   "match": "exact",
+   "pua": "U+E089",
+   "char": "",
+   "key": "8",
+   "unicode": []
+  },
+  "dpad_down": {
+   "icon": "dpad_down",
+   "match": "exact",
+   "pua": "U+E08A",
+   "char": "",
+   "key": "2",
+   "unicode": []
+  },
+  "dpad_left": {
+   "icon": "dpad_left",
+   "match": "exact",
+   "pua": "U+E08B",
+   "char": "",
+   "key": "4",
+   "unicode": []
+  },
+  "dpad_right": {
+   "icon": "dpad_right",
+   "match": "exact",
+   "pua": "U+E08C",
+   "char": "",
+   "key": "6",
+   "unicode": []
+  }
+ }
+}

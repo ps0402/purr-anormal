@@ -1,0 +1,1159 @@
+fileFormatVersion: 2
+guid: 4bf503ed704cf9c48bc3a7f98c3d8913
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6670504897694799624
+    second: neighbor-knight_0
+  - first:
+      213: -5914830616833828628
+    second: neighbor-knight_1
+  - first:
+      213: -3620122763486468964
+    second: neighbor-knight_2
+  - first:
+      213: 7293528450448363594
+    second: neighbor-knight_3
+  - first:
+      213: -8573160779537051058
+    second: neighbor-knight_4
+  - first:
+      213: 3766405820603636944
+    second: neighbor-knight_5
+  - first:
+      213: 8529093561768516224
+    second: neighbor-knight_6
+  - first:
+      213: 4223882742037003925
+    second: neighbor-knight_7
+  - first:
+      213: -3817640970380782945
+    second: neighbor-knight_8
+  - first:
+      213: -4179225341384403873
+    second: neighbor-knight_9
+  - first:
+      213: -4573350212769154200
+    second: neighbor-knight_10
+  - first:
+      213: -6684972356449213125
+    second: neighbor-knight_11
+  - first:
+      213: 6682345434635617681
+    second: neighbor-knight_12
+  - first:
+      213: -2951026293864623395
+    second: neighbor-knight_13
+  - first:
+      213: -5390724428542185489
+    second: neighbor-knight_14
+  - first:
+      213: 2562398380148458768
+    second: neighbor-knight_15
+  - first:
+      213: 3173884718323524819
+    second: neighbor-knight_16
+  - first:
+      213: -8058240767131330227
+    second: neighbor-knight_17
+  - first:
+      213: -4867182052599035035
+    second: neighbor-knight_18
+  - first:
+      213: 6662301053032667523
+    second: neighbor-knight_19
+  - first:
+      213: 7644152665357457178
+    second: neighbor-knight_20
+  - first:
+      213: 7147669096170717059
+    second: neighbor-knight_21
+  - first:
+      213: -7034324717958126701
+    second: neighbor-knight_22
+  - first:
+      213: 158352707389872450
+    second: neighbor-knight_23
+  - first:
+      213: 364425154691634404
+    second: neighbor-knight_24
+  - first:
+      213: -6271892184958277779
+    second: neighbor-knight_25
+  - first:
+      213: 9143235237275477311
+    second: neighbor-knight_26
+  - first:
+      213: -1064224588910022991
+    second: neighbor-knight_27
+  - first:
+      213: -9102905384219283141
+    second: neighbor-knight_28
+  - first:
+      213: 7892297252379205543
+    second: neighbor-knight_29
+  - first:
+      213: 5911351082432075067
+    second: neighbor-knight_30
+  - first:
+      213: -1316113109616374422
+    second: neighbor-knight_31
+  - first:
+      213: 1047206199847488969
+    second: neighbor-knight_32
+  - first:
+      213: 2886473438276456169
+    second: neighbor-knight_33
+  - first:
+      213: -7228230147887185037
+    second: neighbor-knight_34
+  - first:
+      213: 8670832120522638073
+    second: neighbor-knight_35
+  - first:
+      213: -2954398692182498427
+    second: neighbor-knight_36
+  - first:
+      213: 5586276202823191221
+    second: neighbor-knight_37
+  - first:
+      213: 6332822880782423040
+    second: neighbor-knight_38
+  - first:
+      213: 1561653185654558240
+    second: neighbor-knight_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: neighbor-knight_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 675
+        width: 50
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8071a93dcd4629c50800000000000000
+      internalID: 6670504897694799624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-knight_1
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 675
+        width: 50
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce8d30164ec4aeda0800000000000000
+      internalID: -5914830616833828628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-knight_2
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 675
+        width: 50
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c94651fd68db2cdc0800000000000000
+      internalID: -3620122763486468964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-knight_3
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 675
+        width: 50
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a401e20ab71d73560800000000000000
+      internalID: 7293528450448363594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-knight_4
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 579
+        width: 46
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e42126d81b3060980800000000000000
+      internalID: -8573160779537051058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-knight_5
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 579
+        width: 46
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dc1b097326f44430800000000000000
+      internalID: 3766405820603636944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-knight_6
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 579
+        width: 46
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08a9845c76d6d5670800000000000000
+      internalID: 8529093561768516224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-knight_7
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 579
+        width: 46
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59eb40c89fe3e9a30800000000000000
+      internalID: 4223882742037003925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-knight_8
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 483
+        width: 46
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f92d970a3c3050bc0800000000000000
+      internalID: -3817640970380782945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-knight_9
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 483
+        width: 46
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f54d87ac1b86006c0800000000000000
+      internalID: -4179225341384403873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-knight_10
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 483
+        width: 46
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86bff6e46323880c0800000000000000
+      internalID: -4573350212769154200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-knight_11
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 483
+        width: 46
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b35e9807f053a33a0800000000000000
+      internalID: -6684972356449213125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-knight_12
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 387
+        width: 50
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 195c8e9a4c57cbc50800000000000000
+      internalID: 6682345434635617681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-knight_13
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 387
+        width: 50
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd29c5f8839db07d0800000000000000
+      internalID: -2951026293864623395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-knight_14
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 387
+        width: 50
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fefe8ba81bc4035b0800000000000000
+      internalID: -5390724428542185489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-knight_15
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 387
+        width: 50
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01509c520c77f8320800000000000000
+      internalID: 2562398380148458768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-knight_16
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 287
+        width: 50
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d4e6b9d557eb0c20800000000000000
+      internalID: 3173884718323524819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-knight_17
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 291
+        width: 50
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d49d09877b06b2090800000000000000
+      internalID: -8058240767131330227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-knight_18
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 291
+        width: 50
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56b8da9e5bb447cb0800000000000000
+      internalID: -4867182052599035035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-knight_19
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 287
+        width: 50
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38919b4628f357c50800000000000000
+      internalID: 6662301053032667523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-knight_20
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 291
+        width: 50
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a179c73495c751a60800000000000000
+      internalID: 7644152665357457178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-knight_21
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 291
+        width: 50
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38ffa494c2f913360800000000000000
+      internalID: 7147669096170717059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-knight_22
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 195
+        width: 50
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3932b5f30fe016e90800000000000000
+      internalID: -7034324717958126701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-knight_23
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 195
+        width: 46
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 249d139c2f4923200800000000000000
+      internalID: 158352707389872450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-knight_24
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 195
+        width: 46
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e49c945fb2be0500800000000000000
+      internalID: 364425154691634404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-knight_25
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 195
+        width: 46
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d676306a943c5f8a0800000000000000
+      internalID: -6271892184958277779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-knight_26
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 195
+        width: 46
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f35a3af510c43ee70800000000000000
+      internalID: 9143235237275477311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-knight_27
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 195
+        width: 46
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1be28c8ff5d1b31f0800000000000000
+      internalID: -1064224588910022991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-knight_28
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 99
+        width: 50
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b317e9548cbfba180800000000000000
+      internalID: -9102905384219283141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-knight_29
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 99
+        width: 46
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7af9add2982178d60800000000000000
+      internalID: 7892297252379205543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-knight_30
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 99
+        width: 46
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b351cf26d76590250800000000000000
+      internalID: 5911351082432075067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-knight_31
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 99
+        width: 46
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6dc411991a3cbde0800000000000000
+      internalID: -1316113109616374422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-knight_32
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 99
+        width: 46
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cd0f7c8d7c688e00800000000000000
+      internalID: 1047206199847488969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-knight_33
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 99
+        width: 46
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ee81168c40de0820800000000000000
+      internalID: 2886473438276456169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-knight_34
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 0
+        width: 50
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3734a603afa20bb90800000000000000
+      internalID: -7228230147887185037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-knight_35
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 0
+        width: 50
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f28cc2afdbf45870800000000000000
+      internalID: 8670832120522638073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-knight_36
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 0
+        width: 50
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5836593ea0edff6d0800000000000000
+      internalID: -2954398692182498427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-knight_37
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 0
+        width: 50
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ba8e7eeb90768d40800000000000000
+      internalID: 5586276202823191221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-knight_38
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 0
+        width: 50
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 004908a7bd4b2e750800000000000000
+      internalID: 6332822880782423040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neighbor-knight_39
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 0
+        width: 50
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02e0c416c4b1ca510800000000000000
+      internalID: 1561653185654558240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      neighbor-knight_0: 6670504897694799624
+      neighbor-knight_1: -5914830616833828628
+      neighbor-knight_10: -4573350212769154200
+      neighbor-knight_11: -6684972356449213125
+      neighbor-knight_12: 6682345434635617681
+      neighbor-knight_13: -2951026293864623395
+      neighbor-knight_14: -5390724428542185489
+      neighbor-knight_15: 2562398380148458768
+      neighbor-knight_16: 3173884718323524819
+      neighbor-knight_17: -8058240767131330227
+      neighbor-knight_18: -4867182052599035035
+      neighbor-knight_19: 6662301053032667523
+      neighbor-knight_2: -3620122763486468964
+      neighbor-knight_20: 7644152665357457178
+      neighbor-knight_21: 7147669096170717059
+      neighbor-knight_22: -7034324717958126701
+      neighbor-knight_23: 158352707389872450
+      neighbor-knight_24: 364425154691634404
+      neighbor-knight_25: -6271892184958277779
+      neighbor-knight_26: 9143235237275477311
+      neighbor-knight_27: -1064224588910022991
+      neighbor-knight_28: -9102905384219283141
+      neighbor-knight_29: 7892297252379205543
+      neighbor-knight_3: 7293528450448363594
+      neighbor-knight_30: 5911351082432075067
+      neighbor-knight_31: -1316113109616374422
+      neighbor-knight_32: 1047206199847488969
+      neighbor-knight_33: 2886473438276456169
+      neighbor-knight_34: -7228230147887185037
+      neighbor-knight_35: 8670832120522638073
+      neighbor-knight_36: -2954398692182498427
+      neighbor-knight_37: 5586276202823191221
+      neighbor-knight_38: 6332822880782423040
+      neighbor-knight_39: 1561653185654558240
+      neighbor-knight_4: -8573160779537051058
+      neighbor-knight_5: 3766405820603636944
+      neighbor-knight_6: 8529093561768516224
+      neighbor-knight_7: 4223882742037003925
+      neighbor-knight_8: -3817640970380782945
+      neighbor-knight_9: -4179225341384403873
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,38 @@
+{
+ "note": "every sprite uses only these 14 slots + transparent; palettes map slot -> colour (same slot order as the Slatework UI Kit)",
+ "slot_roles": [
+  "outline",
+  "shadow",
+  "base",
+  "light",
+  "highlight",
+  "bone (white)",
+  "pumpkin (gold)",
+  "pumpkin-dark (gold-dark)",
+  "blood (red)",
+  "blood-dark (red-dark)",
+  "slime (green)",
+  "slime-dark (green-dark)",
+  "ghost (blue)",
+  "ghost-dark (blue-dark)"
+ ],
+ "pumpkin": {
+  "title": "Pumpkin Night",
+  "slots": {
+   "outline": "#140c18",
+   "shadow": "#2b1d36",
+   "base": "#45304f",
+   "light": "#6c4f7c",
+   "highlight": "#a88cbc",
+   "white": "#f2e6cc",
+   "gold": "#f28c28",
+   "gold-dark": "#a8501e",
+   "red": "#c8323c",
+   "red-dark": "#6e1a26",
+   "green": "#8bd450",
+   "green-dark": "#3e7a33",
+   "blue": "#8fd6d0",
+   "blue-dark": "#3a6f78"
+  }
+ }
+}

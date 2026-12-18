@@ -1,0 +1,2329 @@
+fileFormatVersion: 2
+guid: ae663d0f284f9d34ebe2f7310005de08
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7601664670377335847
+    second: player-wizard_0
+  - first:
+      213: -673822329136278130
+    second: player-wizard_1
+  - first:
+      213: 3709744053149747908
+    second: player-wizard_2
+  - first:
+      213: -8455956554848781976
+    second: player-wizard_3
+  - first:
+      213: 145759235696184757
+    second: player-wizard_4
+  - first:
+      213: 125412701481330534
+    second: player-wizard_5
+  - first:
+      213: -4732618227200161851
+    second: player-wizard_6
+  - first:
+      213: -6560506397813423161
+    second: player-wizard_7
+  - first:
+      213: 433754601816711467
+    second: player-wizard_8
+  - first:
+      213: 2170237434498181226
+    second: player-wizard_9
+  - first:
+      213: 3668717537124023753
+    second: player-wizard_10
+  - first:
+      213: -5295720120138958400
+    second: player-wizard_11
+  - first:
+      213: 1138820722333103898
+    second: player-wizard_12
+  - first:
+      213: -3131019826061085709
+    second: player-wizard_13
+  - first:
+      213: -7238074728360280436
+    second: player-wizard_14
+  - first:
+      213: 6325338127523627611
+    second: player-wizard_15
+  - first:
+      213: 3473754745333843450
+    second: player-wizard_16
+  - first:
+      213: 2373193056911646153
+    second: player-wizard_17
+  - first:
+      213: 45250210691985914
+    second: player-wizard_18
+  - first:
+      213: -8728260912035812781
+    second: player-wizard_19
+  - first:
+      213: -7467145818350943145
+    second: player-wizard_20
+  - first:
+      213: -1215207673114144716
+    second: player-wizard_21
+  - first:
+      213: -5192779776084069697
+    second: player-wizard_22
+  - first:
+      213: 3506088896752308787
+    second: player-wizard_23
+  - first:
+      213: 1035729400233960723
+    second: player-wizard_24
+  - first:
+      213: 5691275619320374099
+    second: player-wizard_25
+  - first:
+      213: 3964670123792417492
+    second: player-wizard_26
+  - first:
+      213: -4437878218403907067
+    second: player-wizard_27
+  - first:
+      213: 1334103701680006711
+    second: player-wizard_28
+  - first:
+      213: 9075803928449536195
+    second: player-wizard_29
+  - first:
+      213: 1068942979191247211
+    second: player-wizard_30
+  - first:
+      213: 5668227552148275349
+    second: player-wizard_31
+  - first:
+      213: 3388045032333212271
+    second: player-wizard_32
+  - first:
+      213: -58242951083609731
+    second: player-wizard_33
+  - first:
+      213: 1356508302516875686
+    second: player-wizard_34
+  - first:
+      213: 1114999007658755586
+    second: player-wizard_35
+  - first:
+      213: 4610808251627659717
+    second: player-wizard_36
+  - first:
+      213: 4019031896740263906
+    second: player-wizard_37
+  - first:
+      213: 734052629604538139
+    second: player-wizard_38
+  - first:
+      213: -4465448945850839469
+    second: player-wizard_39
+  - first:
+      213: 5822015906872479051
+    second: player-wizard_40
+  - first:
+      213: 2374041250323879127
+    second: player-wizard_41
+  - first:
+      213: -6262096320322071308
+    second: player-wizard_42
+  - first:
+      213: 1872481959961005575
+    second: player-wizard_43
+  - first:
+      213: 2725739875857677327
+    second: player-wizard_44
+  - first:
+      213: 3224453330422558405
+    second: player-wizard_45
+  - first:
+      213: -2413144539380909157
+    second: player-wizard_46
+  - first:
+      213: 603233114183471570
+    second: player-wizard_47
+  - first:
+      213: -4945799028037063828
+    second: player-wizard_48
+  - first:
+      213: 3054201061966538272
+    second: player-wizard_49
+  - first:
+      213: 3805662451679055458
+    second: player-wizard_50
+  - first:
+      213: -5568860656519329322
+    second: player-wizard_51
+  - first:
+      213: -4804795517486311295
+    second: player-wizard_52
+  - first:
+      213: -940255797755157858
+    second: player-wizard_53
+  - first:
+      213: 3119054956746043800
+    second: player-wizard_54
+  - first:
+      213: -9212186292012444666
+    second: player-wizard_55
+  - first:
+      213: 5335976012896465190
+    second: player-wizard_56
+  - first:
+      213: 778666855012558765
+    second: player-wizard_57
+  - first:
+      213: 3484807036331154459
+    second: player-wizard_58
+  - first:
+      213: 6493520685309400802
+    second: player-wizard_59
+  - first:
+      213: -3297713001451795270
+    second: player-wizard_60
+  - first:
+      213: -3084938801630997042
+    second: player-wizard_61
+  - first:
+      213: 3743623773232855924
+    second: player-wizard_62
+  - first:
+      213: -6065236930566021431
+    second: player-wizard_63
+  - first:
+      213: -6012621863257224771
+    second: player-wizard_64
+  - first:
+      213: 2194590051297166785
+    second: player-wizard_65
+  - first:
+      213: -4911647076825134976
+    second: player-wizard_66
+  - first:
+      213: 6780117082101168518
+    second: player-wizard_67
+  - first:
+      213: -6826359229295441797
+    second: player-wizard_68
+  - first:
+      213: 5579333956825274657
+    second: player-wizard_69
+  - first:
+      213: 9172393003070696093
+    second: player-wizard_70
+  - first:
+      213: -8878924083900543492
+    second: player-wizard_71
+  - first:
+      213: 5852849854862425854
+    second: player-wizard_72
+  - first:
+      213: 8068092811330535712
+    second: player-wizard_73
+  - first:
+      213: -8819658466015116712
+    second: player-wizard_74
+  - first:
+      213: -4771711345074130142
+    second: player-wizard_75
+  - first:
+      213: -3615120411852967518
+    second: player-wizard_76
+  - first:
+      213: -7651346177535321167
+    second: player-wizard_77
+  - first:
+      213: -5968439806395655439
+    second: player-wizard_78
+  - first:
+      213: 3604966811351166315
+    second: player-wizard_79
+  - first:
+      213: 728403124408280878
+    second: player-wizard_80
+  - first:
+      213: 8161267197793308245
+    second: player-wizard_81
+  - first:
+      213: -8526934336980093830
+    second: player-wizard_82
+  - first:
+      213: -8806890774790469270
+    second: player-wizard_83
+  - first:
+      213: -5073549067899383681
+    second: player-wizard_84
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: player-wizard_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 744
+        width: 65
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72c5a7b0eb98e7960800000000000000
+      internalID: 7601664670377335847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_1
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 720
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e851b16692a16a6f0800000000000000
+      internalID: -673822329136278130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_2
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 720
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cacb9faf88ab7330800000000000000
+      internalID: 3709744053149747908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 696
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8693a10a05866aa80800000000000000
+      internalID: -8455956554848781976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_4
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 696
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bd476aa047d50200800000000000000
+      internalID: 145759235696184757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_5
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 720
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 667ed12003e8db100800000000000000
+      internalID: 125412701481330534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_6
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 720
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c7023efbcc525eb0800000000000000
+      internalID: -4732618227200161851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 65
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c347a3b03664f4a0800000000000000
+      internalID: -6560506397813423161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_8
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 696
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b21e9f02381050600800000000000000
+      internalID: 433754601816711467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_9
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 696
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a68e481c27b3e1e10800000000000000
+      internalID: 2170237434498181226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 647
+        width: 96
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cdf58d8927e9e230800000000000000
+      internalID: 3668717537124023753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_11
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 624
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c97a31db92d186b0800000000000000
+      internalID: -5295720120138958400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_12
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 624
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a17b489c967edcf00800000000000000
+      internalID: 1138820722333103898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_13
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 624
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f37cea9e026c84d0800000000000000
+      internalID: -3131019826061085709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_14
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 624
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8e7a5e22613d8b90800000000000000
+      internalID: -7238074728360280436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_15
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 624
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b52c74f838d18c750800000000000000
+      internalID: 6325338127523627611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_16
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 624
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af583704981453030800000000000000
+      internalID: 3473754745333843450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 600
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cd54a4f2864fe020800000000000000
+      internalID: 2373193056911646153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 551
+        width: 96
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af1be4ea3d2c0a000800000000000000
+      internalID: 45250210691985914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_19
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 600
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35aad2fd1fcfed680800000000000000
+      internalID: -8728260912035812781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_20
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 600
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 754062bd07e5f5890800000000000000
+      internalID: -7467145818350943145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_21
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 600
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 430d3bb4f07b22fe0800000000000000
+      internalID: -1215207673114144716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_22
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 600
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb23da16e4a8fe7b0800000000000000
+      internalID: -5192779776084069697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_23
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 600
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 332dcd9864128a030800000000000000
+      internalID: 3506088896752308787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 528
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 315af58e666af5e00800000000000000
+      internalID: 1035729400233960723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_25
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 504
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 353ae68a5097bfe40800000000000000
+      internalID: 5691275619320374099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_26
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 528
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d2404cc876550730800000000000000
+      internalID: 3964670123792417492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_27
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 504
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50a7793f54d7962c0800000000000000
+      internalID: -4437878218403907067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_28
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 528
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 736ab209f30b38210800000000000000
+      internalID: 1334103701680006711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_29
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 528
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c05456569bb3fd70800000000000000
+      internalID: 9075803928449536195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_30
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 504
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6197dfd9f5a5de00800000000000000
+      internalID: 1068942979191247211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_31
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 528
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59041e75de699ae40800000000000000
+      internalID: 5668227552148275349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_32
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 504
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6a7f3b9101c40f20800000000000000
+      internalID: 3388045032333212271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_33
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 528
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d71bdf53854113ff0800000000000000
+      internalID: -58242951083609731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 504
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a1f2623d1943d210800000000000000
+      internalID: 1356508302516875686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 479
+        width: 96
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 206c960a0b5497f00800000000000000
+      internalID: 1114999007658755586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_36
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 504
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c1e4bdfca1ecff30800000000000000
+      internalID: 4610808251627659717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_37
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 455
+        width: 96
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e7fa22673876c730800000000000000
+      internalID: 4019031896740263906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_38
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 432
+        width: 96
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b17150a3af0ef2a00800000000000000
+      internalID: 734052629604538139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 408
+        width: 96
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35e0bebb7d98702c0800000000000000
+      internalID: -4465448945850839469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 383
+        width: 96
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4dcec5fe94fbc050800000000000000
+      internalID: 5822015906872479051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_41
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 360
+        width: 65
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d4ddaf50f942f020800000000000000
+      internalID: 2374041250323879127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 336
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f41ced13909819a0800000000000000
+      internalID: -6262096320322071308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_43
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 336
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70e8dc7fb646cf910800000000000000
+      internalID: 1872481959961005575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_44
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 336
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0c3d9ab9f5c3d520800000000000000
+      internalID: 2725739875857677327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_45
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 336
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ce69aa583f8fbc20800000000000000
+      internalID: 3224453330422558405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_46
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 312
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9bf68aa3d9c28ed0800000000000000
+      internalID: -2413144539380909157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_47
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 312
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d198af325d1f5800800000000000000
+      internalID: 603233114183471570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_48
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 312
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6be06becfdfc5bb0800000000000000
+      internalID: -4945799028037063828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_49
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 312
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 026e22b1fa3b26a20800000000000000
+      internalID: 3054201061966538272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_50
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 289
+        width: 65
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26e4f5726dd60d430800000000000000
+      internalID: 3805662451679055458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_51
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 264
+        width: 96
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d9448cecbe67b2b0800000000000000
+      internalID: -5568860656519329322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_52
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 240
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 188d6d90fefe15db0800000000000000
+      internalID: -4804795517486311295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_53
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 240
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e926dc8655a83f2f0800000000000000
+      internalID: -940255797755157858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_54
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 240
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 891f4cb25fb194b20800000000000000
+      internalID: 3119054956746043800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_55
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 240
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60410eb206db72080800000000000000
+      internalID: -9212186292012444666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_56
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 240
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 621f2ba99e13d0a40800000000000000
+      internalID: 5335976012896465190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_57
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 240
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da7e46b01616eca00800000000000000
+      internalID: 778666855012558765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_58
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 216
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1cdc4749858c5030800000000000000
+      internalID: 3484807036331154459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_59
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 96
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e6948db8ae9d1a50800000000000000
+      internalID: 6493520685309400802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_60
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 216
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abc47494f7b2c32d0800000000000000
+      internalID: -3297713001451795270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_61
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 216
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec517fe21881035d0800000000000000
+      internalID: -3084938801630997042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_62
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 216
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47b7048bcf504f330800000000000000
+      internalID: 3743623773232855924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_63
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 216
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ce180b8523f3dba0800000000000000
+      internalID: -6065236930566021431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_64
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 216
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db94ec78540ee8ca0800000000000000
+      internalID: -6012621863257224771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_65
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 168
+        width: 96
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c58c233600c47e10800000000000000
+      internalID: 2194590051297166785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_66
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 144
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08880c3b10356dbb0800000000000000
+      internalID: -4911647076825134976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_67
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 144
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 689b2364090d71e50800000000000000
+      internalID: 6780117082101168518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_68
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 144
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b78c2a4d276e341a0800000000000000
+      internalID: -6826359229295441797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_69
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 144
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12958d35ca6cd6d40800000000000000
+      internalID: 5579333956825274657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_70
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 120
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9aae40c6d2ea4f70800000000000000
+      internalID: 9172393003070696093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_71
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 120
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfd82779699b7c480800000000000000
+      internalID: -8878924083900543492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_72
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 120
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efe75caeeef793150800000000000000
+      internalID: 5852849854862425854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_73
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 144
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0214d325aaf97ff60800000000000000
+      internalID: 8068092811330535712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_74
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 120
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85207ec8a574a9580800000000000000
+      internalID: -8819658466015116712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_75
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 144
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 223b72230d977cdb0800000000000000
+      internalID: -4771711345074130142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_76
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 96
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a17d3f932384ddc0800000000000000
+      internalID: -3615120411852967518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_77
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 120
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bbd67aa035f0d590800000000000000
+      internalID: -7651346177535321167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_78
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 120
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa5c744e97db2da0800000000000000
+      internalID: -5968439806395655439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_79
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 71
+        width: 96
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6da8a9073a670230800000000000000
+      internalID: 3604966811351166315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_80
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 47
+        width: 81
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e27e3ab48cecb1a00800000000000000
+      internalID: 728403124408280878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_81
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 48
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55e8481b645a24170800000000000000
+      internalID: 8161267197793308245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_82
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 24
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a74783de56e3aa980800000000000000
+      internalID: -8526934336980093830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_83
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 96
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6903f05083a7c580800000000000000
+      internalID: -8806890774790469270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-wizard_84
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 23
+        width: 81
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f70d759e0022799b0800000000000000
+      internalID: -5073549067899383681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      player-wizard_0: 7601664670377335847
+      player-wizard_1: -673822329136278130
+      player-wizard_10: 3668717537124023753
+      player-wizard_11: -5295720120138958400
+      player-wizard_12: 1138820722333103898
+      player-wizard_13: -3131019826061085709
+      player-wizard_14: -7238074728360280436
+      player-wizard_15: 6325338127523627611
+      player-wizard_16: 3473754745333843450
+      player-wizard_17: 2373193056911646153
+      player-wizard_18: 45250210691985914
+      player-wizard_19: -8728260912035812781
+      player-wizard_2: 3709744053149747908
+      player-wizard_20: -7467145818350943145
+      player-wizard_21: -1215207673114144716
+      player-wizard_22: -5192779776084069697
+      player-wizard_23: 3506088896752308787
+      player-wizard_24: 1035729400233960723
+      player-wizard_25: 5691275619320374099
+      player-wizard_26: 3964670123792417492
+      player-wizard_27: -4437878218403907067
+      player-wizard_28: 1334103701680006711
+      player-wizard_29: 9075803928449536195
+      player-wizard_3: -8455956554848781976
+      player-wizard_30: 1068942979191247211
+      player-wizard_31: 5668227552148275349
+      player-wizard_32: 3388045032333212271
+      player-wizard_33: -58242951083609731
+      player-wizard_34: 1356508302516875686
+      player-wizard_35: 1114999007658755586
+      player-wizard_36: 4610808251627659717
+      player-wizard_37: 4019031896740263906
+      player-wizard_38: 734052629604538139
+      player-wizard_39: -4465448945850839469
+      player-wizard_4: 145759235696184757
+      player-wizard_40: 5822015906872479051
+      player-wizard_41: 2374041250323879127
+      player-wizard_42: -6262096320322071308
+      player-wizard_43: 1872481959961005575
+      player-wizard_44: 2725739875857677327
+      player-wizard_45: 3224453330422558405
+      player-wizard_46: -2413144539380909157
+      player-wizard_47: 603233114183471570
+      player-wizard_48: -4945799028037063828
+      player-wizard_49: 3054201061966538272
+      player-wizard_5: 125412701481330534
+      player-wizard_50: 3805662451679055458
+      player-wizard_51: -5568860656519329322
+      player-wizard_52: -4804795517486311295
+      player-wizard_53: -940255797755157858
+      player-wizard_54: 3119054956746043800
+      player-wizard_55: -9212186292012444666
+      player-wizard_56: 5335976012896465190
+      player-wizard_57: 778666855012558765
+      player-wizard_58: 3484807036331154459
+      player-wizard_59: 6493520685309400802
+      player-wizard_6: -4732618227200161851
+      player-wizard_60: -3297713001451795270
+      player-wizard_61: -3084938801630997042
+      player-wizard_62: 3743623773232855924
+      player-wizard_63: -6065236930566021431
+      player-wizard_64: -6012621863257224771
+      player-wizard_65: 2194590051297166785
+      player-wizard_66: -4911647076825134976
+      player-wizard_67: 6780117082101168518
+      player-wizard_68: -6826359229295441797
+      player-wizard_69: 5579333956825274657
+      player-wizard_7: -6560506397813423161
+      player-wizard_70: 9172393003070696093
+      player-wizard_71: -8878924083900543492
+      player-wizard_72: 5852849854862425854
+      player-wizard_73: 8068092811330535712
+      player-wizard_74: -8819658466015116712
+      player-wizard_75: -4771711345074130142
+      player-wizard_76: -3615120411852967518
+      player-wizard_77: -7651346177535321167
+      player-wizard_78: -5968439806395655439
+      player-wizard_79: 3604966811351166315
+      player-wizard_8: 433754601816711467
+      player-wizard_80: 728403124408280878
+      player-wizard_81: 8161267197793308245
+      player-wizard_82: -8526934336980093830
+      player-wizard_83: -8806890774790469270
+      player-wizard_84: -5073549067899383681
+      player-wizard_9: 2170237434498181226
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

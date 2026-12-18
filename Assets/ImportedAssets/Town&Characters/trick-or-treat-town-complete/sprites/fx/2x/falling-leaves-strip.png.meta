@@ -1,0 +1,795 @@
+fileFormatVersion: 2
+guid: d50303c563432614eab88f6ef0f6b843
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7210936324905780351
+    second: falling-leaves-strip_0
+  - first:
+      213: -8815450879240217210
+    second: falling-leaves-strip_1
+  - first:
+      213: -2543969134056936167
+    second: falling-leaves-strip_2
+  - first:
+      213: -8371227070195954530
+    second: falling-leaves-strip_3
+  - first:
+      213: -6654729933591127779
+    second: falling-leaves-strip_4
+  - first:
+      213: 9015065479924825094
+    second: falling-leaves-strip_5
+  - first:
+      213: 4515313580328108906
+    second: falling-leaves-strip_6
+  - first:
+      213: 17303319339490505
+    second: falling-leaves-strip_7
+  - first:
+      213: -8779302302708715032
+    second: falling-leaves-strip_8
+  - first:
+      213: 6675254599971559054
+    second: falling-leaves-strip_9
+  - first:
+      213: -6702134295399606100
+    second: falling-leaves-strip_10
+  - first:
+      213: 7627471780055102603
+    second: falling-leaves-strip_11
+  - first:
+      213: -6366499780702057877
+    second: falling-leaves-strip_12
+  - first:
+      213: 3329075127346398842
+    second: falling-leaves-strip_13
+  - first:
+      213: -2089572507205163885
+    second: falling-leaves-strip_14
+  - first:
+      213: 5874653855895166723
+    second: falling-leaves-strip_15
+  - first:
+      213: -8636596392676688693
+    second: falling-leaves-strip_16
+  - first:
+      213: 2541343531020055560
+    second: falling-leaves-strip_17
+  - first:
+      213: -255472777816850388
+    second: falling-leaves-strip_18
+  - first:
+      213: -6295596317794043810
+    second: falling-leaves-strip_19
+  - first:
+      213: 1285061587971248699
+    second: falling-leaves-strip_20
+  - first:
+      213: -7276798862458269153
+    second: falling-leaves-strip_21
+  - first:
+      213: -1368998528130899966
+    second: falling-leaves-strip_22
+  - first:
+      213: -2015240820300137665
+    second: falling-leaves-strip_23
+  - first:
+      213: 6402270682813088759
+    second: falling-leaves-strip_24
+  - first:
+      213: 830353811792487888
+    second: falling-leaves-strip_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: falling-leaves-strip_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 27
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18bb7002e9b9deb90800000000000000
+      internalID: -7210936324905780351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: falling-leaves-strip_1
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 21
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68d5bffa12a39a580800000000000000
+      internalID: -8815450879240217210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: falling-leaves-strip_2
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 23
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91d6af41d8102bcd0800000000000000
+      internalID: -2543969134056936167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: falling-leaves-strip_3
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 25
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9c06d2155d63db80800000000000000
+      internalID: -8371227070195954530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: falling-leaves-strip_4
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 21
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1954283266a5a3a0800000000000000
+      internalID: -6654729933591127779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: falling-leaves-strip_5
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 27
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60c3ec54a42fb1d70800000000000000
+      internalID: 9015065479924825094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: falling-leaves-strip_6
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 17
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6344f437cd99ae30800000000000000
+      internalID: 4515313580328108906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: falling-leaves-strip_7
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 17
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cc5aaaf6497d3000800000000000000
+      internalID: 17303319339490505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: falling-leaves-strip_8
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 13
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e137470217a92680800000000000000
+      internalID: -8779302302708715032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: falling-leaves-strip_9
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 19
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e86d89011b443ac50800000000000000
+      internalID: 6675254599971559054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: falling-leaves-strip_10
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 19
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca85eb52e5c3df2a0800000000000000
+      internalID: -6702134295399606100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: falling-leaves-strip_11
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 13
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8430800c293ad960800000000000000
+      internalID: 7627471780055102603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: falling-leaves-strip_12
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 15
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6ac6ac3e26a5a7a0800000000000000
+      internalID: -6366499780702057877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: falling-leaves-strip_13
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 15
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a76021ca030433e20800000000000000
+      internalID: 3329075127346398842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: falling-leaves-strip_14
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 9
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3942d9f20e85003e0800000000000000
+      internalID: -2089572507205163885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: falling-leaves-strip_15
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 5
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30f92038e86f68150800000000000000
+      internalID: 5874653855895166723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: falling-leaves-strip_16
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 11
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bccf51ae655a42880800000000000000
+      internalID: -8636596392676688693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: falling-leaves-strip_17
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 11
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 804ffa21a7aa44320800000000000000
+      internalID: 2541343531020055560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: falling-leaves-strip_18
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 5
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c20c174bcd0647cf0800000000000000
+      internalID: -255472777816850388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: falling-leaves-strip_19
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 7
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e58f0a4218c81a8a0800000000000000
+      internalID: -6295596317794043810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: falling-leaves-strip_20
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 1
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b329689a4b475d110800000000000000
+      internalID: 1285061587971248699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: falling-leaves-strip_21
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 1
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12553d1dfd930b90800000000000000
+      internalID: -7276798862458269153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: falling-leaves-strip_22
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 0
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 200a9b88717500de0800000000000000
+      internalID: -1368998528130899966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: falling-leaves-strip_23
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 0
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3bb421b62d6804e0800000000000000
+      internalID: -2015240820300137665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: falling-leaves-strip_24
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 0
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f3c8fce34f69d850800000000000000
+      internalID: 6402270682813088759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: falling-leaves-strip_25
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 0
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d568c57462068b00800000000000000
+      internalID: 830353811792487888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      falling-leaves-strip_0: -7210936324905780351
+      falling-leaves-strip_1: -8815450879240217210
+      falling-leaves-strip_10: -6702134295399606100
+      falling-leaves-strip_11: 7627471780055102603
+      falling-leaves-strip_12: -6366499780702057877
+      falling-leaves-strip_13: 3329075127346398842
+      falling-leaves-strip_14: -2089572507205163885
+      falling-leaves-strip_15: 5874653855895166723
+      falling-leaves-strip_16: -8636596392676688693
+      falling-leaves-strip_17: 2541343531020055560
+      falling-leaves-strip_18: -255472777816850388
+      falling-leaves-strip_19: -6295596317794043810
+      falling-leaves-strip_2: -2543969134056936167
+      falling-leaves-strip_20: 1285061587971248699
+      falling-leaves-strip_21: -7276798862458269153
+      falling-leaves-strip_22: -1368998528130899966
+      falling-leaves-strip_23: -2015240820300137665
+      falling-leaves-strip_24: 6402270682813088759
+      falling-leaves-strip_25: 830353811792487888
+      falling-leaves-strip_3: -8371227070195954530
+      falling-leaves-strip_4: -6654729933591127779
+      falling-leaves-strip_5: 9015065479924825094
+      falling-leaves-strip_6: 4515313580328108906
+      falling-leaves-strip_7: 17303319339490505
+      falling-leaves-strip_8: -8779302302708715032
+      falling-leaves-strip_9: 6675254599971559054
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

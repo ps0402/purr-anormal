@@ -1,0 +1,2433 @@
+fileFormatVersion: 2
+guid: 095b54180335bf8499fd65fd32d28129
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8644327766338678771
+    second: sandworm-pink_16px_top-down_shadow_0
+  - first:
+      213: -8934419994742415829
+    second: sandworm-pink_16px_top-down_shadow_1
+  - first:
+      213: 8435955376471503549
+    second: sandworm-pink_16px_top-down_shadow_2
+  - first:
+      213: 2160481756843533329
+    second: sandworm-pink_16px_top-down_shadow_3
+  - first:
+      213: -3450592164428396645
+    second: sandworm-pink_16px_top-down_shadow_4
+  - first:
+      213: -5694773369551232913
+    second: sandworm-pink_16px_top-down_shadow_5
+  - first:
+      213: 8844693896808057792
+    second: sandworm-pink_16px_top-down_shadow_6
+  - first:
+      213: -747883310630680300
+    second: sandworm-pink_16px_top-down_shadow_7
+  - first:
+      213: 4084667597466433768
+    second: sandworm-pink_16px_top-down_shadow_8
+  - first:
+      213: -4327044264428579920
+    second: sandworm-pink_16px_top-down_shadow_9
+  - first:
+      213: 1663952168287993900
+    second: sandworm-pink_16px_top-down_shadow_10
+  - first:
+      213: -6239481766330806297
+    second: sandworm-pink_16px_top-down_shadow_11
+  - first:
+      213: 9081745136722698340
+    second: sandworm-pink_16px_top-down_shadow_12
+  - first:
+      213: 8622380665361571946
+    second: sandworm-pink_16px_top-down_shadow_13
+  - first:
+      213: 3471424032986814331
+    second: sandworm-pink_16px_top-down_shadow_14
+  - first:
+      213: 4058216456070468933
+    second: sandworm-pink_16px_top-down_shadow_15
+  - first:
+      213: 9213945932920199777
+    second: sandworm-pink_16px_top-down_shadow_16
+  - first:
+      213: 3307320576280656914
+    second: sandworm-pink_16px_top-down_shadow_17
+  - first:
+      213: -3078948413008932964
+    second: sandworm-pink_16px_top-down_shadow_18
+  - first:
+      213: 1133003961211903795
+    second: sandworm-pink_16px_top-down_shadow_19
+  - first:
+      213: 162004168134636142
+    second: sandworm-pink_16px_top-down_shadow_20
+  - first:
+      213: 898251743218317369
+    second: sandworm-pink_16px_top-down_shadow_21
+  - first:
+      213: 1864447558582637698
+    second: sandworm-pink_16px_top-down_shadow_22
+  - first:
+      213: -7207668934412665277
+    second: sandworm-pink_16px_top-down_shadow_23
+  - first:
+      213: -8772739708939159061
+    second: sandworm-pink_16px_top-down_shadow_24
+  - first:
+      213: -649256908849564401
+    second: sandworm-pink_16px_top-down_shadow_25
+  - first:
+      213: -3807827595442421251
+    second: sandworm-pink_16px_top-down_shadow_26
+  - first:
+      213: -5763617963582487875
+    second: sandworm-pink_16px_top-down_shadow_27
+  - first:
+      213: 703033719789178936
+    second: sandworm-pink_16px_top-down_shadow_28
+  - first:
+      213: 8491298239641539492
+    second: sandworm-pink_16px_top-down_shadow_29
+  - first:
+      213: 9042169857400338432
+    second: sandworm-pink_16px_top-down_shadow_30
+  - first:
+      213: 9111092431426850144
+    second: sandworm-pink_16px_top-down_shadow_31
+  - first:
+      213: -3949271359814900865
+    second: sandworm-pink_16px_top-down_shadow_32
+  - first:
+      213: -7685860787461759983
+    second: sandworm-pink_16px_top-down_shadow_33
+  - first:
+      213: 5355488799475365231
+    second: sandworm-pink_16px_top-down_shadow_34
+  - first:
+      213: 2927568247330163067
+    second: sandworm-pink_16px_top-down_shadow_35
+  - first:
+      213: -8479567864251126831
+    second: sandworm-pink_16px_top-down_shadow_36
+  - first:
+      213: 1111963930831387126
+    second: sandworm-pink_16px_top-down_shadow_37
+  - first:
+      213: -6507960000839091714
+    second: sandworm-pink_16px_top-down_shadow_38
+  - first:
+      213: 5456621476899517379
+    second: sandworm-pink_16px_top-down_shadow_39
+  - first:
+      213: -2648101532252759191
+    second: sandworm-pink_16px_top-down_shadow_40
+  - first:
+      213: -527422791269774460
+    second: sandworm-pink_16px_top-down_shadow_41
+  - first:
+      213: 3462921052401362395
+    second: sandworm-pink_16px_top-down_shadow_42
+  - first:
+      213: -5716691245080819457
+    second: sandworm-pink_16px_top-down_shadow_43
+  - first:
+      213: -9150641632025914767
+    second: sandworm-pink_16px_top-down_shadow_44
+  - first:
+      213: 4457609646551253667
+    second: sandworm-pink_16px_top-down_shadow_45
+  - first:
+      213: -7101798131964188611
+    second: sandworm-pink_16px_top-down_shadow_46
+  - first:
+      213: -2368010237557676436
+    second: sandworm-pink_16px_top-down_shadow_47
+  - first:
+      213: 2615733868753508415
+    second: sandworm-pink_16px_top-down_shadow_48
+  - first:
+      213: 2348692242792398048
+    second: sandworm-pink_16px_top-down_shadow_49
+  - first:
+      213: 5115294036486693712
+    second: sandworm-pink_16px_top-down_shadow_50
+  - first:
+      213: -3608847580134566288
+    second: sandworm-pink_16px_top-down_shadow_51
+  - first:
+      213: -4170763303033580557
+    second: sandworm-pink_16px_top-down_shadow_52
+  - first:
+      213: -8005806029426687449
+    second: sandworm-pink_16px_top-down_shadow_53
+  - first:
+      213: -9207841160465161795
+    second: sandworm-pink_16px_top-down_shadow_54
+  - first:
+      213: 4370518332301367007
+    second: sandworm-pink_16px_top-down_shadow_55
+  - first:
+      213: -57306508196347899
+    second: sandworm-pink_16px_top-down_shadow_56
+  - first:
+      213: 2968447991770043365
+    second: sandworm-pink_16px_top-down_shadow_57
+  - first:
+      213: 645861607984212501
+    second: sandworm-pink_16px_top-down_shadow_58
+  - first:
+      213: 5746236316598576510
+    second: sandworm-pink_16px_top-down_shadow_59
+  - first:
+      213: 1158497454332831372
+    second: sandworm-pink_16px_top-down_shadow_60
+  - first:
+      213: -9187911999719856223
+    second: sandworm-pink_16px_top-down_shadow_61
+  - first:
+      213: -7080693844604254505
+    second: sandworm-pink_16px_top-down_shadow_62
+  - first:
+      213: -8777367745909737507
+    second: sandworm-pink_16px_top-down_shadow_63
+  - first:
+      213: -8349666444140034982
+    second: sandworm-pink_16px_top-down_shadow_64
+  - first:
+      213: 3651623934442527488
+    second: sandworm-pink_16px_top-down_shadow_65
+  - first:
+      213: -5851837399268298850
+    second: sandworm-pink_16px_top-down_shadow_66
+  - first:
+      213: -2996370144540909280
+    second: sandworm-pink_16px_top-down_shadow_67
+  - first:
+      213: -4193713187909817692
+    second: sandworm-pink_16px_top-down_shadow_68
+  - first:
+      213: 7430023634290123388
+    second: sandworm-pink_16px_top-down_shadow_69
+  - first:
+      213: 2275296782220697872
+    second: sandworm-pink_16px_top-down_shadow_70
+  - first:
+      213: -5816757741456531781
+    second: sandworm-pink_16px_top-down_shadow_71
+  - first:
+      213: -7676043411171262238
+    second: sandworm-pink_16px_top-down_shadow_72
+  - first:
+      213: -2423719249700109782
+    second: sandworm-pink_16px_top-down_shadow_73
+  - first:
+      213: 4279415597343050354
+    second: sandworm-pink_16px_top-down_shadow_74
+  - first:
+      213: 1341097955229330947
+    second: sandworm-pink_16px_top-down_shadow_75
+  - first:
+      213: -1538822680482170215
+    second: sandworm-pink_16px_top-down_shadow_76
+  - first:
+      213: 2175403376752209284
+    second: sandworm-pink_16px_top-down_shadow_77
+  - first:
+      213: -2579448443006537237
+    second: sandworm-pink_16px_top-down_shadow_78
+  - first:
+      213: 7998073218634960302
+    second: sandworm-pink_16px_top-down_shadow_79
+  - first:
+      213: -683517962440334066
+    second: sandworm-pink_16px_top-down_shadow_80
+  - first:
+      213: -2547150419695774850
+    second: sandworm-pink_16px_top-down_shadow_81
+  - first:
+      213: -4220474547302885854
+    second: sandworm-pink_16px_top-down_shadow_82
+  - first:
+      213: 7935899981235050869
+    second: sandworm-pink_16px_top-down_shadow_83
+  - first:
+      213: 844579795008813710
+    second: sandworm-pink_16px_top-down_shadow_84
+  - first:
+      213: 7284854121761747836
+    second: sandworm-pink_16px_top-down_shadow_85
+  - first:
+      213: -2763087416667528768
+    second: sandworm-pink_16px_top-down_shadow_86
+  - first:
+      213: -4579080364973669091
+    second: sandworm-pink_16px_top-down_shadow_87
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 178
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ffa9aacd42d6f770800000000000000
+      internalID: 8644327766338678771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_1
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 178
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2e1b33f950920480800000000000000
+      internalID: -8934419994742415829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_2
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 178
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db271a328b8821570800000000000000
+      internalID: 8435955376471503549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_3
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 178
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 114ee5c06b29bfd10800000000000000
+      internalID: 2160481756843533329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_4
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 178
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b97cf7e55b80d10d0800000000000000
+      internalID: -3450592164428396645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_5
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 178
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f606b87eac918f0b0800000000000000
+      internalID: -5694773369551232913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_6
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 178
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cb4f4aec3aaeba70800000000000000
+      internalID: 8844693896808057792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_7
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 178
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4194a68671cfe95f0800000000000000
+      internalID: -747883310630680300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_8
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 162
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e8f884d987afa830800000000000000
+      internalID: 4084667597466433768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_9
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 162
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3d75bca2043f3c0800000000000000
+      internalID: -4327044264428579920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_10
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 162
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c200c0a5eab871710800000000000000
+      internalID: 1663952168287993900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_11
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 162
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ef43574468e869a0800000000000000
+      internalID: -6239481766330806297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_12
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 162
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 460ecfea517d80e70800000000000000
+      internalID: 9081745136722698340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_13
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 162
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a60a2152889d8a770800000000000000
+      internalID: 8622380665361571946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_14
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 162
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b77deeef3c9fc2030800000000000000
+      internalID: 3471424032986814331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_15
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 162
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54599bd8d5ea15830800000000000000
+      internalID: 4058216456070468933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_16
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 146
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16a1d5722038edf70800000000000000
+      internalID: 9213945932920199777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_17
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 146
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21c7c8b8a86f5ed20800000000000000
+      internalID: 3307320576280656914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_18
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 146
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9f89d83bb06545d0800000000000000
+      internalID: -3078948413008932964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_19
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 146
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33f552d891d39bf00800000000000000
+      internalID: 1133003961211903795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_20
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 146
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e623ccdbeed8f3200800000000000000
+      internalID: 162004168134636142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_21
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 146
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9383769833b377c00800000000000000
+      internalID: 898251743218317369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_22
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 146
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28499af1d29dfd910800000000000000
+      internalID: 1864447558582637698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_23
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 146
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34ef6b1ca4739fb90800000000000000
+      internalID: -7207668934412665277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_24
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 130
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be9b7b5f6b7f04680800000000000000
+      internalID: -8772739708939159061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_25
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 130
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f05bd0408406df6f0800000000000000
+      internalID: -649256908849564401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_26
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 130
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df189b70af0e72bc0800000000000000
+      internalID: -3807827595442421251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_27
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 130
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db20b93cff38300b0800000000000000
+      internalID: -5763617963582487875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_28
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 130
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 830d72d717da1c900800000000000000
+      internalID: 703033719789178936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_29
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 130
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a3dbb792c627d570800000000000000
+      internalID: 8491298239641539492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_30
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 130
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 008771de39d3c7d70800000000000000
+      internalID: 9042169857400338432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_31
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 130
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06d82f23b4a117e70800000000000000
+      internalID: 9111092431426850144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_32
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 114
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f73eb945f9e5139c0800000000000000
+      internalID: -3949271359814900865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_33
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 114
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11cdc32d556565590800000000000000
+      internalID: -7685860787461759983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_34
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 114
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f65ff4340b4825a40800000000000000
+      internalID: 5355488799475365231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_35
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 114
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b79c3dd5fcfc0a820800000000000000
+      internalID: 2927568247330163067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_36
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 114
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1db6e7244f5825a80800000000000000
+      internalID: -8479567864251126831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_37
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 114
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f9704cbd4d7e6f00800000000000000
+      internalID: 1111963930831387126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_38
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 98
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef9f8812cd41fa5a0800000000000000
+      internalID: -6507960000839091714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_39
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 98
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c3fc54a250d9bb40800000000000000
+      internalID: 5456621476899517379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_40
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 98
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96b18e8cfad004bd0800000000000000
+      internalID: -2648101532252759191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_41
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 98
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48b8be704c73ea8f0800000000000000
+      internalID: -527422791269774460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_42
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 98
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd5ea9d8954ce0030800000000000000
+      internalID: 3462921052401362395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_43
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 98
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff84f56d99b3aa0b0800000000000000
+      internalID: -5716691245080819457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_44
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 82
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 172d138fae3620180800000000000000
+      internalID: -9150641632025914767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_45
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 82
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a2ca0a2b5c9cdd30800000000000000
+      internalID: 4457609646551253667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_46
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 82
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d38edb5d938517d90800000000000000
+      internalID: -7101798131964188611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_47
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 82
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c66e2e53c33232fd0800000000000000
+      internalID: -2368010237557676436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_48
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 82
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f38d20a4814fc4420800000000000000
+      internalID: 2615733868753508415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_49
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 82
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ec3b52a62b389020800000000000000
+      internalID: 2348692242792398048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_50
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 66
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 053a67ef2dc2df640800000000000000
+      internalID: 5115294036486693712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_51
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 66
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0761d811f3ccaedc0800000000000000
+      internalID: -3608847580134566288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_52
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 66
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f3d270afd87e16c0800000000000000
+      internalID: -4170763303033580557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_53
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 66
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 722875335d9a5e090800000000000000
+      internalID: -8005806029426687449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_54
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 66
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db1e042ff3d273080800000000000000
+      internalID: -9207841160465161795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_55
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 66
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd6d729644337ac30800000000000000
+      internalID: 4370518332301367007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_56
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 50
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50083afc808643ff0800000000000000
+      internalID: -57306508196347899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_57
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 50
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e3dca398bb023920800000000000000
+      internalID: 2968447991770043365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_58
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 50
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51a26f5e5bf86f800800000000000000
+      internalID: 645861607984212501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_59
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 50
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e75ae4e2c7bbebf40800000000000000
+      internalID: 5746236316598576510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_60
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 50
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c86e3b6fb4fc31010800000000000000
+      internalID: 1158497454332831372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_61
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 50
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a7262547bafd7080800000000000000
+      internalID: -9187911999719856223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_62
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 50
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d68115a6725cbd90800000000000000
+      internalID: -7080693844604254505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_63
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 50
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd734122a86803680800000000000000
+      internalID: -8777367745909737507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_64
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 34
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a54c8048b96002c80800000000000000
+      internalID: -8349666444140034982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_65
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 34
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00bd2c90f9c2da230800000000000000
+      internalID: 3651623934442527488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_66
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 34
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9f6445c3e81acea0800000000000000
+      internalID: -5851837399268298850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_67
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 34
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 021ad0f9a31ca66d0800000000000000
+      internalID: -2996370144540909280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_68
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 34
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aaa3c82310fcc5c0800000000000000
+      internalID: -4193713187909817692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_69
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 34
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c72ae92212fbc1760800000000000000
+      internalID: 7430023634290123388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_70
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 34
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 011aade4e5a739f10800000000000000
+      internalID: 2275296782220697872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_71
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 34
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbedaf317a9b64fa0800000000000000
+      internalID: -5816757741456531781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_72
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 18
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e0c8acdf27397590800000000000000
+      internalID: -7676043411171262238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_73
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 18
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a22495e0f283d5ed0800000000000000
+      internalID: -2423719249700109782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_74
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 18
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27a06edffc9836b30800000000000000
+      internalID: 4279415597343050354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_75
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 18
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30e627e1c798c9210800000000000000
+      internalID: 1341097955229330947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_76
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 18
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99abb85dce005aae0800000000000000
+      internalID: -1538822680482170215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_77
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 18
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48d208a68d5903e10800000000000000
+      internalID: 2175403376752209284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_78
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 18
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be1392ebe45f33cd0800000000000000
+      internalID: -2579448443006537237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_79
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 18
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ead4d4c773ddefe60800000000000000
+      internalID: 7998073218634960302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_80
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 2
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e05252bd808a386f0800000000000000
+      internalID: -683517962440334066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_81
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 2
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e73db8c4034b6acd0800000000000000
+      internalID: -2547150419695774850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_82
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 2
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2261f60a2ccdd65c0800000000000000
+      internalID: -4220474547302885854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_83
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 2
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5795b8a9cfaf12e60800000000000000
+      internalID: 7935899981235050869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_84
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 2
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8af8f949dc88bb00800000000000000
+      internalID: 844579795008813710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_85
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 2
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7336281a30091560800000000000000
+      internalID: 7284854121761747836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_86
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 2
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c12e2e42aa87a9d0800000000000000
+      internalID: -2763087416667528768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandworm-pink_16px_top-down_shadow_87
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 2
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1547c74ba6d370c0800000000000000
+      internalID: -4579080364973669091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sandworm-pink_16px_top-down_shadow_0: 8644327766338678771
+      sandworm-pink_16px_top-down_shadow_1: -8934419994742415829
+      sandworm-pink_16px_top-down_shadow_10: 1663952168287993900
+      sandworm-pink_16px_top-down_shadow_11: -6239481766330806297
+      sandworm-pink_16px_top-down_shadow_12: 9081745136722698340
+      sandworm-pink_16px_top-down_shadow_13: 8622380665361571946
+      sandworm-pink_16px_top-down_shadow_14: 3471424032986814331
+      sandworm-pink_16px_top-down_shadow_15: 4058216456070468933
+      sandworm-pink_16px_top-down_shadow_16: 9213945932920199777
+      sandworm-pink_16px_top-down_shadow_17: 3307320576280656914
+      sandworm-pink_16px_top-down_shadow_18: -3078948413008932964
+      sandworm-pink_16px_top-down_shadow_19: 1133003961211903795
+      sandworm-pink_16px_top-down_shadow_2: 8435955376471503549
+      sandworm-pink_16px_top-down_shadow_20: 162004168134636142
+      sandworm-pink_16px_top-down_shadow_21: 898251743218317369
+      sandworm-pink_16px_top-down_shadow_22: 1864447558582637698
+      sandworm-pink_16px_top-down_shadow_23: -7207668934412665277
+      sandworm-pink_16px_top-down_shadow_24: -8772739708939159061
+      sandworm-pink_16px_top-down_shadow_25: -649256908849564401
+      sandworm-pink_16px_top-down_shadow_26: -3807827595442421251
+      sandworm-pink_16px_top-down_shadow_27: -5763617963582487875
+      sandworm-pink_16px_top-down_shadow_28: 703033719789178936
+      sandworm-pink_16px_top-down_shadow_29: 8491298239641539492
+      sandworm-pink_16px_top-down_shadow_3: 2160481756843533329
+      sandworm-pink_16px_top-down_shadow_30: 9042169857400338432
+      sandworm-pink_16px_top-down_shadow_31: 9111092431426850144
+      sandworm-pink_16px_top-down_shadow_32: -3949271359814900865
+      sandworm-pink_16px_top-down_shadow_33: -7685860787461759983
+      sandworm-pink_16px_top-down_shadow_34: 5355488799475365231
+      sandworm-pink_16px_top-down_shadow_35: 2927568247330163067
+      sandworm-pink_16px_top-down_shadow_36: -8479567864251126831
+      sandworm-pink_16px_top-down_shadow_37: 1111963930831387126
+      sandworm-pink_16px_top-down_shadow_38: -6507960000839091714
+      sandworm-pink_16px_top-down_shadow_39: 5456621476899517379
+      sandworm-pink_16px_top-down_shadow_4: -3450592164428396645
+      sandworm-pink_16px_top-down_shadow_40: -2648101532252759191
+      sandworm-pink_16px_top-down_shadow_41: -527422791269774460
+      sandworm-pink_16px_top-down_shadow_42: 3462921052401362395
+      sandworm-pink_16px_top-down_shadow_43: -5716691245080819457
+      sandworm-pink_16px_top-down_shadow_44: -9150641632025914767
+      sandworm-pink_16px_top-down_shadow_45: 4457609646551253667
+      sandworm-pink_16px_top-down_shadow_46: -7101798131964188611
+      sandworm-pink_16px_top-down_shadow_47: -2368010237557676436
+      sandworm-pink_16px_top-down_shadow_48: 2615733868753508415
+      sandworm-pink_16px_top-down_shadow_49: 2348692242792398048
+      sandworm-pink_16px_top-down_shadow_5: -5694773369551232913
+      sandworm-pink_16px_top-down_shadow_50: 5115294036486693712
+      sandworm-pink_16px_top-down_shadow_51: -3608847580134566288
+      sandworm-pink_16px_top-down_shadow_52: -4170763303033580557
+      sandworm-pink_16px_top-down_shadow_53: -8005806029426687449
+      sandworm-pink_16px_top-down_shadow_54: -9207841160465161795
+      sandworm-pink_16px_top-down_shadow_55: 4370518332301367007
+      sandworm-pink_16px_top-down_shadow_56: -57306508196347899
+      sandworm-pink_16px_top-down_shadow_57: 2968447991770043365
+      sandworm-pink_16px_top-down_shadow_58: 645861607984212501
+      sandworm-pink_16px_top-down_shadow_59: 5746236316598576510
+      sandworm-pink_16px_top-down_shadow_6: 8844693896808057792
+      sandworm-pink_16px_top-down_shadow_60: 1158497454332831372
+      sandworm-pink_16px_top-down_shadow_61: -9187911999719856223
+      sandworm-pink_16px_top-down_shadow_62: -7080693844604254505
+      sandworm-pink_16px_top-down_shadow_63: -8777367745909737507
+      sandworm-pink_16px_top-down_shadow_64: -8349666444140034982
+      sandworm-pink_16px_top-down_shadow_65: 3651623934442527488
+      sandworm-pink_16px_top-down_shadow_66: -5851837399268298850
+      sandworm-pink_16px_top-down_shadow_67: -2996370144540909280
+      sandworm-pink_16px_top-down_shadow_68: -4193713187909817692
+      sandworm-pink_16px_top-down_shadow_69: 7430023634290123388
+      sandworm-pink_16px_top-down_shadow_7: -747883310630680300
+      sandworm-pink_16px_top-down_shadow_70: 2275296782220697872
+      sandworm-pink_16px_top-down_shadow_71: -5816757741456531781
+      sandworm-pink_16px_top-down_shadow_72: -7676043411171262238
+      sandworm-pink_16px_top-down_shadow_73: -2423719249700109782
+      sandworm-pink_16px_top-down_shadow_74: 4279415597343050354
+      sandworm-pink_16px_top-down_shadow_75: 1341097955229330947
+      sandworm-pink_16px_top-down_shadow_76: -1538822680482170215
+      sandworm-pink_16px_top-down_shadow_77: 2175403376752209284
+      sandworm-pink_16px_top-down_shadow_78: -2579448443006537237
+      sandworm-pink_16px_top-down_shadow_79: 7998073218634960302
+      sandworm-pink_16px_top-down_shadow_8: 4084667597466433768
+      sandworm-pink_16px_top-down_shadow_80: -683517962440334066
+      sandworm-pink_16px_top-down_shadow_81: -2547150419695774850
+      sandworm-pink_16px_top-down_shadow_82: -4220474547302885854
+      sandworm-pink_16px_top-down_shadow_83: 7935899981235050869
+      sandworm-pink_16px_top-down_shadow_84: 844579795008813710
+      sandworm-pink_16px_top-down_shadow_85: 7284854121761747836
+      sandworm-pink_16px_top-down_shadow_86: -2763087416667528768
+      sandworm-pink_16px_top-down_shadow_87: -4579080364973669091
+      sandworm-pink_16px_top-down_shadow_9: -4327044264428579920
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

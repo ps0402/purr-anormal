@@ -1,0 +1,743 @@
+fileFormatVersion: 2
+guid: 80dafda5b6bf4b14783bf7fdee6e5473
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -38063406627792682
+    second: gravelight_halloween_ui_pumpkin_0
+  - first:
+      213: 7154469383881351542
+    second: gravelight_halloween_ui_pumpkin_1
+  - first:
+      213: 8125288148928025724
+    second: gravelight_halloween_ui_pumpkin_2
+  - first:
+      213: 4037219641679869371
+    second: gravelight_halloween_ui_pumpkin_3
+  - first:
+      213: -8837211890595553635
+    second: gravelight_halloween_ui_pumpkin_4
+  - first:
+      213: -8777697288978034444
+    second: gravelight_halloween_ui_pumpkin_5
+  - first:
+      213: 7537890313927373630
+    second: gravelight_halloween_ui_pumpkin_6
+  - first:
+      213: 1205140744682938441
+    second: gravelight_halloween_ui_pumpkin_7
+  - first:
+      213: -5232958696220466587
+    second: gravelight_halloween_ui_pumpkin_8
+  - first:
+      213: -2158601118101970223
+    second: gravelight_halloween_ui_pumpkin_9
+  - first:
+      213: -8278205423327586888
+    second: gravelight_halloween_ui_pumpkin_10
+  - first:
+      213: 1782063067698210992
+    second: gravelight_halloween_ui_pumpkin_11
+  - first:
+      213: 1893882339287807157
+    second: gravelight_halloween_ui_pumpkin_12
+  - first:
+      213: 6531736856670123028
+    second: gravelight_halloween_ui_pumpkin_13
+  - first:
+      213: -5101336145817334235
+    second: gravelight_halloween_ui_pumpkin_14
+  - first:
+      213: -4483918944246170958
+    second: gravelight_halloween_ui_pumpkin_15
+  - first:
+      213: -8381528357985943632
+    second: gravelight_halloween_ui_pumpkin_16
+  - first:
+      213: 2634785379167098579
+    second: gravelight_halloween_ui_pumpkin_17
+  - first:
+      213: 4116744820684759775
+    second: gravelight_halloween_ui_pumpkin_18
+  - first:
+      213: -6749753317980856395
+    second: gravelight_halloween_ui_pumpkin_19
+  - first:
+      213: -2209086053535058260
+    second: gravelight_halloween_ui_pumpkin_20
+  - first:
+      213: 5530334012357457003
+    second: gravelight_halloween_ui_pumpkin_21
+  - first:
+      213: -4215285544190140006
+    second: gravelight_halloween_ui_pumpkin_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: gravelight_halloween_ui_pumpkin_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 102
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d852098885c87ff0800000000000000
+      internalID: -38063406627792682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gravelight_halloween_ui_pumpkin_1
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 102
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 671e7a6aff7c94360800000000000000
+      internalID: 7154469383881351542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gravelight_halloween_ui_pumpkin_2
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 102
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c74db869582d2c070800000000000000
+      internalID: 8125288148928025724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gravelight_halloween_ui_pumpkin_3
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 104
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb5fe8ebfd5170830800000000000000
+      internalID: 4037219641679869371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gravelight_halloween_ui_pumpkin_4
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 103
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9e91386b9aeb5580800000000000000
+      internalID: -8837211890595553635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gravelight_halloween_ui_pumpkin_5
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 102
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f01e8862da5f2680800000000000000
+      internalID: -8777697288978034444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gravelight_halloween_ui_pumpkin_6
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 101
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e33bf759d47fb9860800000000000000
+      internalID: 7537890313927373630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gravelight_halloween_ui_pumpkin_7
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 102
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9402d274f1589b010800000000000000
+      internalID: 1205140744682938441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gravelight_halloween_ui_pumpkin_8
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 102
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 562ec7b8acbc067b0800000000000000
+      internalID: -5232958696220466587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gravelight_halloween_ui_pumpkin_9
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 102
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d265c748bb1b02e0800000000000000
+      internalID: -2158601118101970223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gravelight_halloween_ui_pumpkin_10
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 102
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b5d8dcf608ed1d80800000000000000
+      internalID: -8278205423327586888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gravelight_halloween_ui_pumpkin_11
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 103
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b8ae751be82bb810800000000000000
+      internalID: 1782063067698210992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gravelight_halloween_ui_pumpkin_12
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 59
+        width: 36
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b4b2af04fb684a10800000000000000
+      internalID: 1893882339287807157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gravelight_halloween_ui_pumpkin_13
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 65
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4143624801465aa50800000000000000
+      internalID: 6531736856670123028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gravelight_halloween_ui_pumpkin_14
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 39
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52e82bcadc96439b0800000000000000
+      internalID: -5101336145817334235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gravelight_halloween_ui_pumpkin_15
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 39
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2baff8e1a7be5c1c0800000000000000
+      internalID: -4483918944246170958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gravelight_halloween_ui_pumpkin_16
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 39
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bf726b9d54deab80800000000000000
+      internalID: -8381528357985943632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gravelight_halloween_ui_pumpkin_17
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 39
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d6d5a8b753a09420800000000000000
+      internalID: 2634785379167098579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gravelight_halloween_ui_pumpkin_18
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 24
+        width: 32
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd228db5a9d912930800000000000000
+      internalID: 4116744820684759775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gravelight_halloween_ui_pumpkin_19
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 31
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bf9c387e1f0452a0800000000000000
+      internalID: -6749753317980856395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gravelight_halloween_ui_pumpkin_20
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 31
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca6f5c440ffb751e0800000000000000
+      internalID: -2209086053535058260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gravelight_halloween_ui_pumpkin_21
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 24
+        width: 32
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b64b3d7bb71bfbc40800000000000000
+      internalID: 5530334012357457003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gravelight_halloween_ui_pumpkin_22
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 3
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9125bf812c4085c0800000000000000
+      internalID: -4215285544190140006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      gravelight_halloween_ui_pumpkin_0: -38063406627792682
+      gravelight_halloween_ui_pumpkin_1: 7154469383881351542
+      gravelight_halloween_ui_pumpkin_10: -8278205423327586888
+      gravelight_halloween_ui_pumpkin_11: 1782063067698210992
+      gravelight_halloween_ui_pumpkin_12: 1893882339287807157
+      gravelight_halloween_ui_pumpkin_13: 6531736856670123028
+      gravelight_halloween_ui_pumpkin_14: -5101336145817334235
+      gravelight_halloween_ui_pumpkin_15: -4483918944246170958
+      gravelight_halloween_ui_pumpkin_16: -8381528357985943632
+      gravelight_halloween_ui_pumpkin_17: 2634785379167098579
+      gravelight_halloween_ui_pumpkin_18: 4116744820684759775
+      gravelight_halloween_ui_pumpkin_19: -6749753317980856395
+      gravelight_halloween_ui_pumpkin_2: 8125288148928025724
+      gravelight_halloween_ui_pumpkin_20: -2209086053535058260
+      gravelight_halloween_ui_pumpkin_21: 5530334012357457003
+      gravelight_halloween_ui_pumpkin_22: -4215285544190140006
+      gravelight_halloween_ui_pumpkin_3: 4037219641679869371
+      gravelight_halloween_ui_pumpkin_4: -8837211890595553635
+      gravelight_halloween_ui_pumpkin_5: -8777697288978034444
+      gravelight_halloween_ui_pumpkin_6: 7537890313927373630
+      gravelight_halloween_ui_pumpkin_7: 1205140744682938441
+      gravelight_halloween_ui_pumpkin_8: -5232958696220466587
+      gravelight_halloween_ui_pumpkin_9: -2158601118101970223
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

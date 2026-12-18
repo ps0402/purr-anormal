@@ -1,0 +1,2329 @@
+fileFormatVersion: 2
+guid: e5f8e08881e6fff4f955215ca2caf909
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4317327241161165069
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_0
+  - first:
+      213: 2460948755684255607
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_1
+  - first:
+      213: 1404947370759401094
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_2
+  - first:
+      213: -5736799149961319532
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_3
+  - first:
+      213: -5350021973067514052
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_4
+  - first:
+      213: 6551760265191973383
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_5
+  - first:
+      213: 1406816129278968738
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_6
+  - first:
+      213: -1115908908516789705
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_7
+  - first:
+      213: 413055248628116527
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_8
+  - first:
+      213: -9207642539227534233
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_9
+  - first:
+      213: 3285908857533385977
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_10
+  - first:
+      213: -8188621843000347418
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_11
+  - first:
+      213: -974327590325769860
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_12
+  - first:
+      213: -2872792949417300007
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_13
+  - first:
+      213: -3562327409395643843
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_14
+  - first:
+      213: -5623033235429418624
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_15
+  - first:
+      213: 6900904387519923683
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_16
+  - first:
+      213: -493317992510247631
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_17
+  - first:
+      213: -7613376515030537751
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_18
+  - first:
+      213: -8774941123709745052
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_19
+  - first:
+      213: 5915106520634499419
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_20
+  - first:
+      213: 6912969540967086722
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_21
+  - first:
+      213: -1431790812134357704
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_22
+  - first:
+      213: -3486533503798186465
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_23
+  - first:
+      213: -4995257424974975973
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_24
+  - first:
+      213: 6879712746520732633
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_25
+  - first:
+      213: -2138285143636353662
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_26
+  - first:
+      213: 7911617388924249177
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_27
+  - first:
+      213: -1693545899286940585
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_28
+  - first:
+      213: -3792360351787622035
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_29
+  - first:
+      213: 7340521337644218101
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_30
+  - first:
+      213: -2326293589478498733
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_31
+  - first:
+      213: 5515655257120822413
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_32
+  - first:
+      213: -1004616564825895375
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_33
+  - first:
+      213: -4303494577964290999
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_34
+  - first:
+      213: 4792331324549596347
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_35
+  - first:
+      213: -6150930038589597096
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_36
+  - first:
+      213: 2697315722482530225
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_37
+  - first:
+      213: 1077292889501626298
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_38
+  - first:
+      213: -4804942509742972175
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_39
+  - first:
+      213: 825858617904008816
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_40
+  - first:
+      213: 1992898261911655724
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_41
+  - first:
+      213: 1611391695424128965
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_42
+  - first:
+      213: 160596232189300102
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_43
+  - first:
+      213: 77495789363597336
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_44
+  - first:
+      213: -8240377835425317875
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_45
+  - first:
+      213: 4724608681582957329
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_46
+  - first:
+      213: -5064807780042369303
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_47
+  - first:
+      213: 8879631792735294563
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_48
+  - first:
+      213: 159742954319142400
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_49
+  - first:
+      213: -4317768041328761493
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_50
+  - first:
+      213: -8840355137771481607
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_51
+  - first:
+      213: 8263092791076898081
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_52
+  - first:
+      213: 3606676412890975754
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_53
+  - first:
+      213: 695025743937901606
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_54
+  - first:
+      213: -8601755317952635941
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_55
+  - first:
+      213: 1769616266243600569
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_56
+  - first:
+      213: -3723416764644981794
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_57
+  - first:
+      213: 6533257395769184544
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_58
+  - first:
+      213: -8366631422824349829
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_59
+  - first:
+      213: -170515164984140937
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_60
+  - first:
+      213: 2519162105610293717
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_61
+  - first:
+      213: -6497168854381128943
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_62
+  - first:
+      213: 2119540519860911615
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_63
+  - first:
+      213: -9089244605903706949
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_64
+  - first:
+      213: -5667939574274453200
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_65
+  - first:
+      213: 7618646371297768431
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_66
+  - first:
+      213: 8848943855106266401
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_67
+  - first:
+      213: 2643271955259055524
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_68
+  - first:
+      213: 4046287734248764187
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_69
+  - first:
+      213: 1062813470991911942
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_70
+  - first:
+      213: 5422782100158343425
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_71
+  - first:
+      213: -4212184783520638248
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_72
+  - first:
+      213: -3258380601066650003
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_73
+  - first:
+      213: 7385087126948546598
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_74
+  - first:
+      213: 3484029487132585458
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_75
+  - first:
+      213: -8154934347717045028
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_76
+  - first:
+      213: 3154116496820421654
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_77
+  - first:
+      213: -3723985422091605189
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_78
+  - first:
+      213: 2409204020562082727
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_79
+  - first:
+      213: 8877158780816892654
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_80
+  - first:
+      213: 3087666181210086995
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_81
+  - first:
+      213: 8182337405519016240
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_82
+  - first:
+      213: 234448126246914983
+    second: dragon-whelp-green_32px_top-down_no-outline_lit_83
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 359
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d09478c604a3aeb30800000000000000
+      internalID: 4317327241161165069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_1
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 360
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 777eff8cadb072220800000000000000
+      internalID: 2460948755684255607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_2
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 360
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68eab32a0306f7310800000000000000
+      internalID: 1404947370759401094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_3
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 360
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49beac6619bc260b0800000000000000
+      internalID: -5736799149961319532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_4
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 358
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3fb6c27c57e0c5b0800000000000000
+      internalID: -5350021973067514052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_5
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 355
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 702694c9f378cea50800000000000000
+      internalID: 6551760265191973383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_6
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 356
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a386f1e0d3068310800000000000000
+      internalID: 1406816129278968738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_7
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 358
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 732b92292ce7380f0800000000000000
+      internalID: -1115908908516789705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_8
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 359
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2ce6176f877bb500800000000000000
+      internalID: 413055248628116527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_9
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 327
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76c219e05e1e73080800000000000000
+      internalID: -9207642539227534233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_10
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 327
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fc469942b4e99d20800000000000000
+      internalID: 3285908857533385977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_11
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 327
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e4b5f7a1db2c5e80800000000000000
+      internalID: -8188621843000347418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_12
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 327
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7925c3083e7a72f0800000000000000
+      internalID: -974327590325769860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_13
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 326
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9df2cb0880ac128d0800000000000000
+      internalID: -2872792949417300007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_14
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 326
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ac55d5812109ec0800000000000000
+      internalID: -3562327409395643843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_15
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 326
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08993028019f6f1b0800000000000000
+      internalID: -5623033235429418624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_16
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 326
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e54f075affe4cf50800000000000000
+      internalID: 6900904387519923683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_17
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 326
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13d2e1746e16729f0800000000000000
+      internalID: -493317992510247631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_18
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 293
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e9ad40a56ad75690800000000000000
+      internalID: -7613376515030537751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_19
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 292
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46840542a85293680800000000000000
+      internalID: -8774941123709745052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_20
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 294
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b51240b7a0ea61250800000000000000
+      internalID: 5915106520634499419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_21
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 294
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a3078cb2dcfef50800000000000000
+      internalID: 6912969540967086722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_22
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 292
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8354012a7d1412ce0800000000000000
+      internalID: -1431790812134357704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_23
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 293
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1e6c9030485d9fc0800000000000000
+      internalID: -3486533503798186465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_24
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 291
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1cebb686d74daab0800000000000000
+      internalID: -4995257424974975973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_25
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 291
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d3681dea46a97f50800000000000000
+      internalID: 6879712746520732633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_26
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 291
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28d5f01bdf84352e0800000000000000
+      internalID: -2138285143636353662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_27
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 263
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95422a10916bbcd60800000000000000
+      internalID: 7911617388924249177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_28
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 263
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 754be263af05f78e0800000000000000
+      internalID: -1693545899286940585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_29
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 263
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d616c635a54de5bc0800000000000000
+      internalID: -3792360351787622035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_30
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 263
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f6757cc345ced560800000000000000
+      internalID: 7340521337644218101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_31
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 262
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35e9ddb3e4857bfd0800000000000000
+      internalID: -2326293589478498733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_32
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 262
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d84d330bb3b8b8c40800000000000000
+      internalID: 5515655257120822413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_33
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 262
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13e44169e82ee02f0800000000000000
+      internalID: -1004616564825895375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_34
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 262
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94c6e937b7ae644c0800000000000000
+      internalID: -4303494577964290999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_35
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 262
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb481c5e2f7c18240800000000000000
+      internalID: 4792331324549596347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_36
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 231
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85a569b08b183aaa0800000000000000
+      internalID: -6150930038589597096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_37
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 233
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b7b5adcb5ace6520800000000000000
+      internalID: 2697315722482530225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_38
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 233
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abf6ccddc2053fe00800000000000000
+      internalID: 1077292889501626298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_39
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 233
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f2a89cbe3a615db0800000000000000
+      internalID: -4804942509742972175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_40
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 232
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07e0dd2990a067b00800000000000000
+      internalID: 825858617904008816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_41
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 232
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c25dcbe096238ab10800000000000000
+      internalID: 1992898261911655724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_42
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 199
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c705cf9530dc5610800000000000000
+      internalID: 1611391695424128965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_43
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 200
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68dc8eb1c6d8a3200800000000000000
+      internalID: 160596232189300102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_44
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 199
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8101b948202531100800000000000000
+      internalID: 77495789363597336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_45
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 199
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0cb870a40c44ad80800000000000000
+      internalID: -8240377835425317875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_46
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 199
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1139a78509e219140800000000000000
+      internalID: 4724608681582957329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_47
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 199
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e690f6982036b9b0800000000000000
+      internalID: -5064807780042369303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_48
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 165
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3649046b11aca3b70800000000000000
+      internalID: 8879631792735294563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_49
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 164
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00e509fde55873200800000000000000
+      internalID: 159742954319142400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_50
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 162
+        width: 14
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b65a01ac7d43414c0800000000000000
+      internalID: -4317768041328761493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_51
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 164
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f5d4d427dfb05580800000000000000
+      internalID: -8840355137771481607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_52
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 163
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 125ca3e1d176ca270800000000000000
+      internalID: 8263092791076898081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_53
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 165
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0e852aa61d7d0230800000000000000
+      internalID: 3606676412890975754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_54
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 135
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6249b215b3a35a900800000000000000
+      internalID: 695025743937901606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_55
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 136
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdb1b94cc1d60a880800000000000000
+      internalID: -8601755317952635941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_56
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 135
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b0f33a4e90fe8810800000000000000
+      internalID: 1769616266243600569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_57
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 135
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed30a981e24c35cc0800000000000000
+      internalID: -3723416764644981794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_58
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 135
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 021140d9cfacaaa50800000000000000
+      internalID: 6533257395769184544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_59
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 135
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7ffeeb9c01c3eb80800000000000000
+      internalID: -8366631422824349829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_60
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 103
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77b9d426c5532adf0800000000000000
+      internalID: -170515164984140937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_61
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 103
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d1d684869cd5f220800000000000000
+      internalID: 2519162105610293717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_62
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 103
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11391e4b95b65d5a0800000000000000
+      internalID: -6497168854381128943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_63
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 103
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffd3b5d7fde1a6d10800000000000000
+      internalID: 2119540519860911615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_64
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 104
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb4697410348cd180800000000000000
+      internalID: -9089244605903706949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_65
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 104
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0311efabcfe6751b0800000000000000
+      internalID: -5667939574274453200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_66
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 71
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe3b586628edab960800000000000000
+      internalID: 7618646371297768431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_67
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 70
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1251cf07d83cdca70800000000000000
+      internalID: 8848943855106266401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_68
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 70
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4add7f1b6d9cea420800000000000000
+      internalID: 2643271955259055524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_69
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 71
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b13fae2914d472830800000000000000
+      internalID: 4046287734248764187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_70
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 71
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60c09f8883fdfbe00800000000000000
+      internalID: 1062813470991911942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_71
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 71
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 109e846c697914b40800000000000000
+      internalID: 5422782100158343425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_72
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 37
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8da52f9a1405b85c0800000000000000
+      internalID: -4212184783520638248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_73
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 37
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6606626b18e7c2d0800000000000000
+      internalID: -3258380601066650003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_74
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 37
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62804153d991d7660800000000000000
+      internalID: 7385087126948546598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_75
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 37
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fd268ffb52c95030800000000000000
+      internalID: 3484029487132585458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_76
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 37
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd491bdda6ad3de80800000000000000
+      internalID: -8154934347717045028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_77
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 36
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6144e2d1e3ca5cb20800000000000000
+      internalID: 3154116496820421654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_78
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 7
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3b2f773dfeb15cc0800000000000000
+      internalID: -3723985422091605189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_79
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 6
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7abbb0dca463f6120800000000000000
+      internalID: 2409204020562082727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_80
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 6
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee2a451c0e0023b70800000000000000
+      internalID: 8877158780816892654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_81
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 7
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35e930c580899da20800000000000000
+      internalID: 3087666181210086995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_82
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 7
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0313a58b4808d8170800000000000000
+      internalID: 8182337405519016240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-whelp-green_32px_top-down_no-outline_lit_83
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 7
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ab0433245de04300800000000000000
+      internalID: 234448126246914983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      dragon-whelp-green_32px_top-down_no-outline_lit_0: 4317327241161165069
+      dragon-whelp-green_32px_top-down_no-outline_lit_1: 2460948755684255607
+      dragon-whelp-green_32px_top-down_no-outline_lit_10: 3285908857533385977
+      dragon-whelp-green_32px_top-down_no-outline_lit_11: -8188621843000347418
+      dragon-whelp-green_32px_top-down_no-outline_lit_12: -974327590325769860
+      dragon-whelp-green_32px_top-down_no-outline_lit_13: -2872792949417300007
+      dragon-whelp-green_32px_top-down_no-outline_lit_14: -3562327409395643843
+      dragon-whelp-green_32px_top-down_no-outline_lit_15: -5623033235429418624
+      dragon-whelp-green_32px_top-down_no-outline_lit_16: 6900904387519923683
+      dragon-whelp-green_32px_top-down_no-outline_lit_17: -493317992510247631
+      dragon-whelp-green_32px_top-down_no-outline_lit_18: -7613376515030537751
+      dragon-whelp-green_32px_top-down_no-outline_lit_19: -8774941123709745052
+      dragon-whelp-green_32px_top-down_no-outline_lit_2: 1404947370759401094
+      dragon-whelp-green_32px_top-down_no-outline_lit_20: 5915106520634499419
+      dragon-whelp-green_32px_top-down_no-outline_lit_21: 6912969540967086722
+      dragon-whelp-green_32px_top-down_no-outline_lit_22: -1431790812134357704
+      dragon-whelp-green_32px_top-down_no-outline_lit_23: -3486533503798186465
+      dragon-whelp-green_32px_top-down_no-outline_lit_24: -4995257424974975973
+      dragon-whelp-green_32px_top-down_no-outline_lit_25: 6879712746520732633
+      dragon-whelp-green_32px_top-down_no-outline_lit_26: -2138285143636353662
+      dragon-whelp-green_32px_top-down_no-outline_lit_27: 7911617388924249177
+      dragon-whelp-green_32px_top-down_no-outline_lit_28: -1693545899286940585
+      dragon-whelp-green_32px_top-down_no-outline_lit_29: -3792360351787622035
+      dragon-whelp-green_32px_top-down_no-outline_lit_3: -5736799149961319532
+      dragon-whelp-green_32px_top-down_no-outline_lit_30: 7340521337644218101
+      dragon-whelp-green_32px_top-down_no-outline_lit_31: -2326293589478498733
+      dragon-whelp-green_32px_top-down_no-outline_lit_32: 5515655257120822413
+      dragon-whelp-green_32px_top-down_no-outline_lit_33: -1004616564825895375
+      dragon-whelp-green_32px_top-down_no-outline_lit_34: -4303494577964290999
+      dragon-whelp-green_32px_top-down_no-outline_lit_35: 4792331324549596347
+      dragon-whelp-green_32px_top-down_no-outline_lit_36: -6150930038589597096
+      dragon-whelp-green_32px_top-down_no-outline_lit_37: 2697315722482530225
+      dragon-whelp-green_32px_top-down_no-outline_lit_38: 1077292889501626298
+      dragon-whelp-green_32px_top-down_no-outline_lit_39: -4804942509742972175
+      dragon-whelp-green_32px_top-down_no-outline_lit_4: -5350021973067514052
+      dragon-whelp-green_32px_top-down_no-outline_lit_40: 825858617904008816
+      dragon-whelp-green_32px_top-down_no-outline_lit_41: 1992898261911655724
+      dragon-whelp-green_32px_top-down_no-outline_lit_42: 1611391695424128965
+      dragon-whelp-green_32px_top-down_no-outline_lit_43: 160596232189300102
+      dragon-whelp-green_32px_top-down_no-outline_lit_44: 77495789363597336
+      dragon-whelp-green_32px_top-down_no-outline_lit_45: -8240377835425317875
+      dragon-whelp-green_32px_top-down_no-outline_lit_46: 4724608681582957329
+      dragon-whelp-green_32px_top-down_no-outline_lit_47: -5064807780042369303
+      dragon-whelp-green_32px_top-down_no-outline_lit_48: 8879631792735294563
+      dragon-whelp-green_32px_top-down_no-outline_lit_49: 159742954319142400
+      dragon-whelp-green_32px_top-down_no-outline_lit_5: 6551760265191973383
+      dragon-whelp-green_32px_top-down_no-outline_lit_50: -4317768041328761493
+      dragon-whelp-green_32px_top-down_no-outline_lit_51: -8840355137771481607
+      dragon-whelp-green_32px_top-down_no-outline_lit_52: 8263092791076898081
+      dragon-whelp-green_32px_top-down_no-outline_lit_53: 3606676412890975754
+      dragon-whelp-green_32px_top-down_no-outline_lit_54: 695025743937901606
+      dragon-whelp-green_32px_top-down_no-outline_lit_55: -8601755317952635941
+      dragon-whelp-green_32px_top-down_no-outline_lit_56: 1769616266243600569
+      dragon-whelp-green_32px_top-down_no-outline_lit_57: -3723416764644981794
+      dragon-whelp-green_32px_top-down_no-outline_lit_58: 6533257395769184544
+      dragon-whelp-green_32px_top-down_no-outline_lit_59: -8366631422824349829
+      dragon-whelp-green_32px_top-down_no-outline_lit_6: 1406816129278968738
+      dragon-whelp-green_32px_top-down_no-outline_lit_60: -170515164984140937
+      dragon-whelp-green_32px_top-down_no-outline_lit_61: 2519162105610293717
+      dragon-whelp-green_32px_top-down_no-outline_lit_62: -6497168854381128943
+      dragon-whelp-green_32px_top-down_no-outline_lit_63: 2119540519860911615
+      dragon-whelp-green_32px_top-down_no-outline_lit_64: -9089244605903706949
+      dragon-whelp-green_32px_top-down_no-outline_lit_65: -5667939574274453200
+      dragon-whelp-green_32px_top-down_no-outline_lit_66: 7618646371297768431
+      dragon-whelp-green_32px_top-down_no-outline_lit_67: 8848943855106266401
+      dragon-whelp-green_32px_top-down_no-outline_lit_68: 2643271955259055524
+      dragon-whelp-green_32px_top-down_no-outline_lit_69: 4046287734248764187
+      dragon-whelp-green_32px_top-down_no-outline_lit_7: -1115908908516789705
+      dragon-whelp-green_32px_top-down_no-outline_lit_70: 1062813470991911942
+      dragon-whelp-green_32px_top-down_no-outline_lit_71: 5422782100158343425
+      dragon-whelp-green_32px_top-down_no-outline_lit_72: -4212184783520638248
+      dragon-whelp-green_32px_top-down_no-outline_lit_73: -3258380601066650003
+      dragon-whelp-green_32px_top-down_no-outline_lit_74: 7385087126948546598
+      dragon-whelp-green_32px_top-down_no-outline_lit_75: 3484029487132585458
+      dragon-whelp-green_32px_top-down_no-outline_lit_76: -8154934347717045028
+      dragon-whelp-green_32px_top-down_no-outline_lit_77: 3154116496820421654
+      dragon-whelp-green_32px_top-down_no-outline_lit_78: -3723985422091605189
+      dragon-whelp-green_32px_top-down_no-outline_lit_79: 2409204020562082727
+      dragon-whelp-green_32px_top-down_no-outline_lit_8: 413055248628116527
+      dragon-whelp-green_32px_top-down_no-outline_lit_80: 8877158780816892654
+      dragon-whelp-green_32px_top-down_no-outline_lit_81: 3087666181210086995
+      dragon-whelp-green_32px_top-down_no-outline_lit_82: 8182337405519016240
+      dragon-whelp-green_32px_top-down_no-outline_lit_83: 234448126246914983
+      dragon-whelp-green_32px_top-down_no-outline_lit_9: -9207642539227534233
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

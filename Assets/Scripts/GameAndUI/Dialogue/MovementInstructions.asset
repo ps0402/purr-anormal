@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3eea9514bab860944ac5ad29ac95a6c0, type: 3}
+  m_Name: MovementInstructions
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
+  lines:
+  - text: 'Meow...
+
+      Listen closely, and use ''W'' to go to the next instruction. '
+    requiredAction: 3
+    panCameraToPortal: 0
+    panCameraToGhost: 0
+  - text: If you ever need to step away from the game, press 'P' or 'Esc' to pause. If you want to unpause, press 'P' or 'Esc' again.
+    requiredAction: 6
+    panCameraToPortal: 0
+    panCameraToGhost: 0
+  - text: 'You may find that you need to be in two places at once throughout our adventure. '
+    requiredAction: 3
+    panCameraToPortal: 0
+    panCameraToGhost: 0
+  - text: 'Lucky for you, there are two of us! And contrary to popular belief, we each have our own brain cell. '
+    requiredAction: 3
+    panCameraToPortal: 0
+    panCameraToGhost: 0
+  - text: Press the 'Tab' key on your keyboard to switch between my sister and I.
+    requiredAction: 5
+    panCameraToPortal: 0
+    panCameraToGhost: 0
+  - text: 'Hey, good job!
+
+      Now, lets practice that move one more time.'
+    requiredAction: 5
+    panCameraToPortal: 0
+    panCameraToGhost: 0
+  - text: Meowwwwwwwwwww
+    requiredAction: 3
+    panCameraToPortal: 0
+    panCameraToGhost: 0
+  - text: 'Sorry, I meant lets try moving around. Use ''A'' or ''D'' to run. '
+    requiredAction: 1
+    panCameraToPortal: 0
+    panCameraToGhost: 0
+  - text: 'Sweet. If I keep going to the right, I might need to jump.  '
+    requiredAction: 3
+    panCameraToPortal: 0
+    panCameraToGhost: 0
+  - text: Use the space bar to help me jump, press it twice for a double jump, and hold it for a biiiiiiig jump.
+    requiredAction: 2
+    panCameraToPortal: 0
+    panCameraToGhost: 0
+  - text: 'Press ''W'' once you''re done testing out my jumping abilities. '
+    requiredAction: 3
+    panCameraToPortal: 0
+    panCameraToGhost: 0
+  - text: 'Now, do you see that portal up there?  '
+    requiredAction: 3
+    panCameraToPortal: 1
+    panCameraToGhost: 0
+  - text: 'Either me or my sister needs to get to it in order to start our adventure.  '
+    requiredAction: 3
+    panCameraToPortal: 0
+    panCameraToGhost: 0
+  - text: Good luck!
+    requiredAction: 3
+    panCameraToPortal: 0
+    panCameraToGhost: 0

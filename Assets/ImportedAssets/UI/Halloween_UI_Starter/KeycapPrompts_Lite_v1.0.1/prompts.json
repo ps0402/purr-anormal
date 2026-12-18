@@ -1,0 +1,215 @@
+{
+ "pack": "Keycap Prompts Lite",
+ "version": "1.0",
+ "count": 22,
+ "states": [
+  "normal"
+ ],
+ "palettes": [
+  "Slate & Gold"
+ ],
+ "themes": [
+  "dark",
+  "light"
+ ],
+ "prompts": [
+  {
+   "name": "key_w",
+   "category": "keyboard",
+   "group": "letters",
+   "label": "Key W",
+   "w": 16,
+   "h": 16,
+   "legend": "W"
+  },
+  {
+   "name": "key_a",
+   "category": "keyboard",
+   "group": "letters",
+   "label": "Key A",
+   "w": 16,
+   "h": 16,
+   "legend": "A"
+  },
+  {
+   "name": "key_s",
+   "category": "keyboard",
+   "group": "letters",
+   "label": "Key S",
+   "w": 16,
+   "h": 16,
+   "legend": "S"
+  },
+  {
+   "name": "key_d",
+   "category": "keyboard",
+   "group": "letters",
+   "label": "Key D",
+   "w": 16,
+   "h": 16,
+   "legend": "D"
+  },
+  {
+   "name": "key_up",
+   "category": "keyboard",
+   "group": "arrows",
+   "label": "Arrow Up",
+   "w": 16,
+   "h": 16,
+   "legend": "↑"
+  },
+  {
+   "name": "key_down",
+   "category": "keyboard",
+   "group": "arrows",
+   "label": "Arrow Down",
+   "w": 16,
+   "h": 16,
+   "legend": "↓"
+  },
+  {
+   "name": "key_left",
+   "category": "keyboard",
+   "group": "arrows",
+   "label": "Arrow Left",
+   "w": 16,
+   "h": 16,
+   "legend": "←"
+  },
+  {
+   "name": "key_right",
+   "category": "keyboard",
+   "group": "arrows",
+   "label": "Arrow Right",
+   "w": 16,
+   "h": 16,
+   "legend": "→"
+  },
+  {
+   "name": "key_space",
+   "category": "keyboard",
+   "group": "control",
+   "label": "Space",
+   "w": 48,
+   "h": 16,
+   "legend": "SPACE"
+  },
+  {
+   "name": "key_enter",
+   "category": "keyboard",
+   "group": "control",
+   "label": "Enter",
+   "w": 32,
+   "h": 16,
+   "legend": "ENTER"
+  },
+  {
+   "name": "key_esc",
+   "category": "keyboard",
+   "group": "control",
+   "label": "Escape",
+   "w": 16,
+   "h": 16,
+   "legend": "ESC"
+  },
+  {
+   "name": "mouse_left",
+   "category": "mouse",
+   "group": "mouse",
+   "label": "Left click",
+   "w": 16,
+   "h": 16,
+   "legend": ""
+  },
+  {
+   "name": "mouse_right",
+   "category": "mouse",
+   "group": "mouse",
+   "label": "Right click",
+   "w": 16,
+   "h": 16,
+   "legend": ""
+  },
+  {
+   "name": "pad_a",
+   "category": "gamepad",
+   "group": "face",
+   "label": "Face button A",
+   "w": 16,
+   "h": 16,
+   "legend": "A"
+  },
+  {
+   "name": "pad_b",
+   "category": "gamepad",
+   "group": "face",
+   "label": "Face button B",
+   "w": 16,
+   "h": 16,
+   "legend": "B"
+  },
+  {
+   "name": "pad_x",
+   "category": "gamepad",
+   "group": "face",
+   "label": "Face button X",
+   "w": 16,
+   "h": 16,
+   "legend": "X"
+  },
+  {
+   "name": "pad_y",
+   "category": "gamepad",
+   "group": "face",
+   "label": "Face button Y",
+   "w": 16,
+   "h": 16,
+   "legend": "Y"
+  },
+  {
+   "name": "dpad",
+   "category": "gamepad",
+   "group": "dpad",
+   "label": "D-pad",
+   "w": 16,
+   "h": 16,
+   "legend": ""
+  },
+  {
+   "name": "dpad_up",
+   "category": "gamepad",
+   "group": "dpad",
+   "label": "D-pad up",
+   "w": 16,
+   "h": 16,
+   "legend": ""
+  },
+  {
+   "name": "dpad_down",
+   "category": "gamepad",
+   "group": "dpad",
+   "label": "D-pad down",
+   "w": 16,
+   "h": 16,
+   "legend": ""
+  },
+  {
+   "name": "dpad_left",
+   "category": "gamepad",
+   "group": "dpad",
+   "label": "D-pad left",
+   "w": 16,
+   "h": 16,
+   "legend": ""
+  },
+  {
+   "name": "dpad_right",
+   "category": "gamepad",
+   "group": "dpad",
+   "label": "D-pad right",
+   "w": 16,
+   "h": 16,
+   "legend": ""
+  }
+ ]
+}

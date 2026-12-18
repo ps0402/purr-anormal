@@ -1,0 +1,769 @@
+fileFormatVersion: 2
+guid: 261484b38eb8b5547859050367d544f1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3630225898654569269
+    second: clay-urn-blue_64px_scroller_lines_0
+  - first:
+      213: 7468219881772206106
+    second: clay-urn-blue_64px_scroller_lines_1
+  - first:
+      213: 60289733759023298
+    second: clay-urn-blue_64px_scroller_lines_2
+  - first:
+      213: -4437436639139722582
+    second: clay-urn-blue_64px_scroller_lines_3
+  - first:
+      213: -3832801413785784728
+    second: clay-urn-blue_64px_scroller_lines_4
+  - first:
+      213: 3514320901259822814
+    second: clay-urn-blue_64px_scroller_lines_5
+  - first:
+      213: 6611441298357678216
+    second: clay-urn-blue_64px_scroller_lines_6
+  - first:
+      213: -5830856461343403826
+    second: clay-urn-blue_64px_scroller_lines_7
+  - first:
+      213: -6488795882329314243
+    second: clay-urn-blue_64px_scroller_lines_8
+  - first:
+      213: 5153307949020484301
+    second: clay-urn-blue_64px_scroller_lines_9
+  - first:
+      213: 9220271208736171334
+    second: clay-urn-blue_64px_scroller_lines_10
+  - first:
+      213: -63258827493922254
+    second: clay-urn-blue_64px_scroller_lines_11
+  - first:
+      213: 6567893872487560657
+    second: clay-urn-blue_64px_scroller_lines_12
+  - first:
+      213: -1898582625163503998
+    second: clay-urn-blue_64px_scroller_lines_13
+  - first:
+      213: -9177121999149250174
+    second: clay-urn-blue_64px_scroller_lines_14
+  - first:
+      213: -2461080851173580800
+    second: clay-urn-blue_64px_scroller_lines_15
+  - first:
+      213: -7797417660045063460
+    second: clay-urn-blue_64px_scroller_lines_16
+  - first:
+      213: -5274284385389914525
+    second: clay-urn-blue_64px_scroller_lines_17
+  - first:
+      213: -4242857826516633312
+    second: clay-urn-blue_64px_scroller_lines_18
+  - first:
+      213: 4406260951089126788
+    second: clay-urn-blue_64px_scroller_lines_19
+  - first:
+      213: 7597825890191183395
+    second: clay-urn-blue_64px_scroller_lines_20
+  - first:
+      213: -7742946847665713187
+    second: clay-urn-blue_64px_scroller_lines_21
+  - first:
+      213: -3296162386851591372
+    second: clay-urn-blue_64px_scroller_lines_22
+  - first:
+      213: 1945064053607641892
+    second: clay-urn-blue_64px_scroller_lines_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: clay-urn-blue_64px_scroller_lines_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1
+        width: 44
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5339ab79837216230800000000000000
+      internalID: 3630225898654569269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clay-urn-blue_64px_scroller_lines_1
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 1
+        width: 42
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a18ca850a6274a760800000000000000
+      internalID: 7468219881772206106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clay-urn-blue_64px_scroller_lines_2
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 1
+        width: 42
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c83f44813136d000800000000000000
+      internalID: 60289733759023298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clay-urn-blue_64px_scroller_lines_3
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 1
+        width: 42
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaa06c223ee0b62c0800000000000000
+      internalID: -4437436639139722582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clay-urn-blue_64px_scroller_lines_4
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 1
+        width: 42
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86eeea4db672fcac0800000000000000
+      internalID: -3832801413785784728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clay-urn-blue_64px_scroller_lines_5
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 1
+        width: 42
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed682527d3065c030800000000000000
+      internalID: 3514320901259822814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clay-urn-blue_64px_scroller_lines_6
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 1
+        width: 42
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 880f4f9f4de80cb50800000000000000
+      internalID: 6611441298357678216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clay-urn-blue_64px_scroller_lines_7
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 1
+        width: 42
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec0d55d01f2a41fa0800000000000000
+      internalID: -5830856461343403826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clay-urn-blue_64px_scroller_lines_8
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 1
+        width: 42
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3c6ebd268a23f5a0800000000000000
+      internalID: -6488795882329314243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clay-urn-blue_64px_scroller_lines_9
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 1
+        width: 42
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc21097b64a348740800000000000000
+      internalID: 5153307949020484301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clay-urn-blue_64px_scroller_lines_10
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 1
+        width: 42
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6452b7130dbf4ff70800000000000000
+      internalID: 9220271208736171334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clay-urn-blue_64px_scroller_lines_11
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 1
+        width: 42
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23a215a7e624f1ff0800000000000000
+      internalID: -63258827493922254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clay-urn-blue_64px_scroller_lines_12
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 1
+        width: 44
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d5f518cda8d52b50800000000000000
+      internalID: 6567893872487560657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clay-urn-blue_64px_scroller_lines_13
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 1
+        width: 42
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 286966a5921e6a5e0800000000000000
+      internalID: -1898582625163503998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clay-urn-blue_64px_scroller_lines_14
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 1
+        width: 42
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 289494c0a2054a080800000000000000
+      internalID: -9177121999149250174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clay-urn-blue_64px_scroller_lines_15
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 1
+        width: 42
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0006846510c78ddd0800000000000000
+      internalID: -2461080851173580800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clay-urn-blue_64px_scroller_lines_16
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 1
+        width: 42
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cda08af53f10ac390800000000000000
+      internalID: -7797417660045063460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clay-urn-blue_64px_scroller_lines_17
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 1
+        width: 42
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 366d17cbb4afdc6b0800000000000000
+      internalID: -5274284385389914525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clay-urn-blue_64px_scroller_lines_18
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 1
+        width: 42
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0297df159475e15c0800000000000000
+      internalID: -4242857826516633312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clay-urn-blue_64px_scroller_lines_19
+      rect:
+        serializedVersion: 2
+        x: 1227
+        y: 1
+        width: 42
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48d97595dfe262d30800000000000000
+      internalID: 4406260951089126788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clay-urn-blue_64px_scroller_lines_20
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 1
+        width: 42
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32e8c126466e07960800000000000000
+      internalID: 7597825890191183395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clay-urn-blue_64px_scroller_lines_21
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 1
+        width: 42
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddf872eadd68b8490800000000000000
+      internalID: -7742946847665713187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clay-urn-blue_64px_scroller_lines_22
+      rect:
+        serializedVersion: 2
+        x: 1419
+        y: 1
+        width: 42
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43b05b1e5cda142d0800000000000000
+      internalID: -3296162386851591372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clay-urn-blue_64px_scroller_lines_23
+      rect:
+        serializedVersion: 2
+        x: 1483
+        y: 1
+        width: 42
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4233aac83714efa10800000000000000
+      internalID: 1945064053607641892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      clay-urn-blue_64px_scroller_lines_0: 3630225898654569269
+      clay-urn-blue_64px_scroller_lines_1: 7468219881772206106
+      clay-urn-blue_64px_scroller_lines_10: 9220271208736171334
+      clay-urn-blue_64px_scroller_lines_11: -63258827493922254
+      clay-urn-blue_64px_scroller_lines_12: 6567893872487560657
+      clay-urn-blue_64px_scroller_lines_13: -1898582625163503998
+      clay-urn-blue_64px_scroller_lines_14: -9177121999149250174
+      clay-urn-blue_64px_scroller_lines_15: -2461080851173580800
+      clay-urn-blue_64px_scroller_lines_16: -7797417660045063460
+      clay-urn-blue_64px_scroller_lines_17: -5274284385389914525
+      clay-urn-blue_64px_scroller_lines_18: -4242857826516633312
+      clay-urn-blue_64px_scroller_lines_19: 4406260951089126788
+      clay-urn-blue_64px_scroller_lines_2: 60289733759023298
+      clay-urn-blue_64px_scroller_lines_20: 7597825890191183395
+      clay-urn-blue_64px_scroller_lines_21: -7742946847665713187
+      clay-urn-blue_64px_scroller_lines_22: -3296162386851591372
+      clay-urn-blue_64px_scroller_lines_23: 1945064053607641892
+      clay-urn-blue_64px_scroller_lines_3: -4437436639139722582
+      clay-urn-blue_64px_scroller_lines_4: -3832801413785784728
+      clay-urn-blue_64px_scroller_lines_5: 3514320901259822814
+      clay-urn-blue_64px_scroller_lines_6: 6611441298357678216
+      clay-urn-blue_64px_scroller_lines_7: -5830856461343403826
+      clay-urn-blue_64px_scroller_lines_8: -6488795882329314243
+      clay-urn-blue_64px_scroller_lines_9: 5153307949020484301
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

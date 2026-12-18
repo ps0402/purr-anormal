@@ -1,0 +1,2329 @@
+fileFormatVersion: 2
+guid: 22983ce51181a5142838c7db53d9bc77
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8984578439129513106
+    second: player-witch_0
+  - first:
+      213: 5671541314061431123
+    second: player-witch_1
+  - first:
+      213: -3759232419718455966
+    second: player-witch_2
+  - first:
+      213: 4288727004108981414
+    second: player-witch_3
+  - first:
+      213: 835709508839965985
+    second: player-witch_4
+  - first:
+      213: 8800623923791388391
+    second: player-witch_5
+  - first:
+      213: 4933581030248012808
+    second: player-witch_6
+  - first:
+      213: 7037065741173857503
+    second: player-witch_7
+  - first:
+      213: -3489328580476773269
+    second: player-witch_8
+  - first:
+      213: 1439617234931288186
+    second: player-witch_9
+  - first:
+      213: 4187942945400193809
+    second: player-witch_10
+  - first:
+      213: 5917070015047405325
+    second: player-witch_11
+  - first:
+      213: 2988749544754376190
+    second: player-witch_12
+  - first:
+      213: 8182369875198214869
+    second: player-witch_13
+  - first:
+      213: -8878102048810209654
+    second: player-witch_14
+  - first:
+      213: 8691725461284002071
+    second: player-witch_15
+  - first:
+      213: 259506706257298981
+    second: player-witch_16
+  - first:
+      213: -3185031987887202452
+    second: player-witch_17
+  - first:
+      213: -1079141538756158892
+    second: player-witch_18
+  - first:
+      213: 9149880689111606473
+    second: player-witch_19
+  - first:
+      213: 2715022821829803381
+    second: player-witch_20
+  - first:
+      213: -7931999792227968289
+    second: player-witch_21
+  - first:
+      213: -8639765233577986312
+    second: player-witch_22
+  - first:
+      213: -1086032623579874097
+    second: player-witch_23
+  - first:
+      213: -4106298541543332127
+    second: player-witch_24
+  - first:
+      213: 894541919336447558
+    second: player-witch_25
+  - first:
+      213: 672178766866900742
+    second: player-witch_26
+  - first:
+      213: -8775496664322109675
+    second: player-witch_27
+  - first:
+      213: 4840076517414773198
+    second: player-witch_28
+  - first:
+      213: -6016190391679129382
+    second: player-witch_29
+  - first:
+      213: 4752334370959826275
+    second: player-witch_30
+  - first:
+      213: -832506060620502131
+    second: player-witch_31
+  - first:
+      213: -7812578634527924629
+    second: player-witch_32
+  - first:
+      213: 4554811879664935717
+    second: player-witch_33
+  - first:
+      213: -1671931915415485198
+    second: player-witch_34
+  - first:
+      213: 2398274400805818731
+    second: player-witch_35
+  - first:
+      213: 6112492898390694766
+    second: player-witch_36
+  - first:
+      213: -8462614139500590602
+    second: player-witch_37
+  - first:
+      213: -2783570394087702211
+    second: player-witch_38
+  - first:
+      213: -7706124265467702610
+    second: player-witch_39
+  - first:
+      213: 4480426056326896723
+    second: player-witch_40
+  - first:
+      213: 8075113722085345058
+    second: player-witch_41
+  - first:
+      213: -8115808922225776504
+    second: player-witch_42
+  - first:
+      213: -6054318993236308778
+    second: player-witch_43
+  - first:
+      213: 2522727291729886403
+    second: player-witch_44
+  - first:
+      213: 2031939603834141037
+    second: player-witch_45
+  - first:
+      213: -5851594889289308105
+    second: player-witch_46
+  - first:
+      213: -2726760039553464709
+    second: player-witch_47
+  - first:
+      213: -1885727932496103156
+    second: player-witch_48
+  - first:
+      213: 2834331381481833724
+    second: player-witch_49
+  - first:
+      213: -1785479365785607786
+    second: player-witch_50
+  - first:
+      213: 3593610482465334533
+    second: player-witch_51
+  - first:
+      213: -4575449553978094776
+    second: player-witch_52
+  - first:
+      213: 1304838741147520039
+    second: player-witch_53
+  - first:
+      213: -6582722303062920090
+    second: player-witch_54
+  - first:
+      213: -1343897293257404395
+    second: player-witch_55
+  - first:
+      213: -611025463538193582
+    second: player-witch_56
+  - first:
+      213: -8269249085435182402
+    second: player-witch_57
+  - first:
+      213: -6261927228766355345
+    second: player-witch_58
+  - first:
+      213: 4924121420722426394
+    second: player-witch_59
+  - first:
+      213: -6925196854705147532
+    second: player-witch_60
+  - first:
+      213: 3483959346554087798
+    second: player-witch_61
+  - first:
+      213: 3588003050551648971
+    second: player-witch_62
+  - first:
+      213: -3145528793145441638
+    second: player-witch_63
+  - first:
+      213: -2477421417139919918
+    second: player-witch_64
+  - first:
+      213: 8691146157356144310
+    second: player-witch_65
+  - first:
+      213: -964423418256674562
+    second: player-witch_66
+  - first:
+      213: 2167432315122056664
+    second: player-witch_67
+  - first:
+      213: 2646574338587753216
+    second: player-witch_68
+  - first:
+      213: 8189131473497060872
+    second: player-witch_69
+  - first:
+      213: 5205644334397615893
+    second: player-witch_70
+  - first:
+      213: 3356359054661901624
+    second: player-witch_71
+  - first:
+      213: -8866775861390688474
+    second: player-witch_72
+  - first:
+      213: -1043741918835725705
+    second: player-witch_73
+  - first:
+      213: 4209059745024599267
+    second: player-witch_74
+  - first:
+      213: 7817488771250742305
+    second: player-witch_75
+  - first:
+      213: -1445832369149629722
+    second: player-witch_76
+  - first:
+      213: -6679234544943018053
+    second: player-witch_77
+  - first:
+      213: -1505582955151078352
+    second: player-witch_78
+  - first:
+      213: 4906668037770186254
+    second: player-witch_79
+  - first:
+      213: 7436316537556938304
+    second: player-witch_80
+  - first:
+      213: 6585517632737910216
+    second: player-witch_81
+  - first:
+      213: 4617437504433493394
+    second: player-witch_82
+  - first:
+      213: -3738744110241480990
+    second: player-witch_83
+  - first:
+      213: -8579768466322137468
+    second: player-witch_84
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: player-witch_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 744
+        width: 65
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29cb2f0fc72afac70800000000000000
+      internalID: 8984578439129513106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_1
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 720
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3517599a6cc55be40800000000000000
+      internalID: 5671541314061431123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_2
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 720
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26d9c82180684dbc0800000000000000
+      internalID: -3759232419718455966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 696
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a48a82dc7e948b30800000000000000
+      internalID: 4288727004108981414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_4
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 696
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12582d9de59099b00800000000000000
+      internalID: 835709508839965985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_5
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 720
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eed36bb4d8122a70800000000000000
+      internalID: 8800623923791388391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_6
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 720
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80cd98acec9977440800000000000000
+      internalID: 4933581030248012808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 65
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdc1db3f10ea8a160800000000000000
+      internalID: 7037065741173857503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_8
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 696
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6c5010b42a639fc0800000000000000
+      internalID: -3489328580476773269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_9
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 696
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a780c9c6f3c8af310800000000000000
+      internalID: 1439617234931288186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 647
+        width: 96
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1138e209bef8e1a30800000000000000
+      internalID: 4187942945400193809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_11
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 624
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f040624d7ad1250800000000000000
+      internalID: 5917070015047405325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_12
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 624
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efde1b930eb2a7920800000000000000
+      internalID: 2988749544754376190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_13
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 624
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d20c08ac0e9d8170800000000000000
+      internalID: 8182369875198214869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_14
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 624
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8eeffc8935aac480800000000000000
+      internalID: -8878102048810209654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_15
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 624
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7191d0d91463f9870800000000000000
+      internalID: 8691725461284002071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_16
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 624
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5264c4379f3f99300800000000000000
+      internalID: 259506706257298981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 600
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6f1ab3384e7cc3d0800000000000000
+      internalID: -3185031987887202452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 551
+        width: 96
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45a1210fc7e1601f0800000000000000
+      internalID: -1079141538756158892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_19
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 600
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c424b33208eafe70800000000000000
+      internalID: 9149880689111606473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_20
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 600
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57d7e342fd2bda520800000000000000
+      internalID: 2715022821829803381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_21
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 600
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fda97c9e630ebe190800000000000000
+      internalID: -7931999792227968289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_22
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 600
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f670d5ab43691880800000000000000
+      internalID: -8639765233577986312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_23
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 600
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcc39093513ade0f0800000000000000
+      internalID: -1086032623579874097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 528
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e6ea998b3f7307c0800000000000000
+      internalID: -4106298541543332127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_25
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 504
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64ebebad22d0a6c00800000000000000
+      internalID: 894541919336447558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_26
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 528
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60769a0f60f045900800000000000000
+      internalID: 672178766866900742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_27
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 504
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51f8473474c273680800000000000000
+      internalID: -8775496664322109675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_28
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 528
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec1a732e2f76b2340800000000000000
+      internalID: 4840076517414773198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_29
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 528
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad8e8d2c6b2328ca0800000000000000
+      internalID: -6016190391679129382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_30
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 504
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36d90f27eeea3f140800000000000000
+      internalID: 4752334370959826275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_31
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 528
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8bea5f06285274f0800000000000000
+      internalID: -832506060620502131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_32
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 504
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6e182def15249390800000000000000
+      internalID: -7812578634527924629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_33
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 528
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 523682aa541f53f30800000000000000
+      internalID: 4554811879664935717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 504
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f4850df7ca1cc8e0800000000000000
+      internalID: -1671931915415485198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 479
+        width: 96
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6191f56cd1684120800000000000000
+      internalID: 2398274400805818731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_36
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 504
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6bdcacd7efe3d450800000000000000
+      internalID: 6112492898390694766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_37
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 455
+        width: 96
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f98ed7e641ce8a80800000000000000
+      internalID: -8462614139500590602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_38
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 432
+        width: 96
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d31cb1d7975ce59d0800000000000000
+      internalID: -2783570394087702211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 408
+        width: 96
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea297c13fc85e0590800000000000000
+      internalID: -7706124265467702610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 383
+        width: 96
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35cd4c982cbad2e30800000000000000
+      internalID: 4480426056326896723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_41
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 360
+        width: 65
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22787cd7521901070800000000000000
+      internalID: 8075113722085345058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 336
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88869cdd8cade5f80800000000000000
+      internalID: -8115808922225776504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_43
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 336
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dccf3be3fcbafba0800000000000000
+      internalID: -6054318993236308778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_44
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 336
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cc3eb81b17820320800000000000000
+      internalID: 2522727291729886403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_45
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 336
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d69f493dd46e23c10800000000000000
+      internalID: 2031939603834141037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_46
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 312
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7386b668375facea0800000000000000
+      internalID: -5851594889289308105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_47
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 312
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b768fa6e03a982ad0800000000000000
+      internalID: -2726760039553464709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_48
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 312
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c09b988bf6c84d5e0800000000000000
+      internalID: -1885727932496103156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_49
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 312
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf487f0ef51955720800000000000000
+      internalID: 2834331381481833724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_50
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 289
+        width: 65
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6912f880af3b837e0800000000000000
+      internalID: -1785479365785607786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_51
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 264
+        width: 96
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 505677ca1b11fd130800000000000000
+      internalID: 3593610482465334533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_52
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 240
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84b8a675fdcb080c0800000000000000
+      internalID: -4575449553978094776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_53
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 240
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72c0447fbe7bb1210800000000000000
+      internalID: 1304838741147520039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_54
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 240
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 664b4ee21f875a4a0800000000000000
+      internalID: -6582722303062920090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_55
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 240
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51098c43884895de0800000000000000
+      internalID: -1343897293257404395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_56
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 240
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25b661904933587f0800000000000000
+      internalID: -611025463538193582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_57
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 240
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb28967e4c9bd3d80800000000000000
+      internalID: -8269249085435182402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_58
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 216
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f600900dc5a2919a0800000000000000
+      internalID: -6261927228766355345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_59
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 96
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a125d01d75ef55440800000000000000
+      internalID: 4924121420722426394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_60
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 216
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 471b5a3e622c4ef90800000000000000
+      internalID: -6925196854705147532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_61
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 216
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 679224f1192895030800000000000000
+      internalID: 3483959346554087798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_62
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 216
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc22621b3c52bc130800000000000000
+      internalID: 3588003050551648971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_63
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 216
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a928dc57a36d854d0800000000000000
+      internalID: -3145528793145441638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_64
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 216
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d32e68d85e6e9dd0800000000000000
+      internalID: -2477421417139919918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_65
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 168
+        width: 96
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b6d638e1672d9870800000000000000
+      internalID: 8691146157356144310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_66
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 144
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef03eb5c20ead92f0800000000000000
+      internalID: -964423418256674562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_67
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 144
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dd7d810534441e10800000000000000
+      internalID: 2167432315122056664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_68
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 144
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00bff2bb6558ab420800000000000000
+      internalID: 2646574338587753216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_69
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 144
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80673c0ffa3a5a170800000000000000
+      internalID: 8189131473497060872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_70
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 120
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51f6bc201f92e3840800000000000000
+      internalID: 5205644334397615893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_71
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 120
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83dd9c707ce249e20800000000000000
+      internalID: 3356359054661901624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_72
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 120
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62fbcce0552e2f480800000000000000
+      internalID: -8866775861390688474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_73
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 144
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77aac9a3142e381f0800000000000000
+      internalID: -1043741918835725705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_74
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 120
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e4669c9985996a30800000000000000
+      internalID: 4209059745024599267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_75
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 144
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 124610e5e9c4d7c60800000000000000
+      internalID: 7817488771250742305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_76
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 96
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea2310ee1f5febe0800000000000000
+      internalID: -1445832369149629722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_77
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 120
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbf4729c1979e43a0800000000000000
+      internalID: -6679234544943018053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_78
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 120
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03c465a77481b1be0800000000000000
+      internalID: -1505582955151078352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_79
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 71
+        width: 96
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0e0e0e659cf71440800000000000000
+      internalID: 4906668037770186254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_80
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 47
+        width: 81
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04ea17add7a133760800000000000000
+      internalID: 7436316537556938304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_81
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 48
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cd1a693565746b50800000000000000
+      internalID: 6585517632737910216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_82
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 24
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 295135032fe641040800000000000000
+      internalID: 4617437504433493394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_83
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 96
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eef8fa5a005d1cc0800000000000000
+      internalID: -3738744110241480990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-witch_84
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 23
+        width: 81
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48e55c5990a8ee880800000000000000
+      internalID: -8579768466322137468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      player-witch_0: 8984578439129513106
+      player-witch_1: 5671541314061431123
+      player-witch_10: 4187942945400193809
+      player-witch_11: 5917070015047405325
+      player-witch_12: 2988749544754376190
+      player-witch_13: 8182369875198214869
+      player-witch_14: -8878102048810209654
+      player-witch_15: 8691725461284002071
+      player-witch_16: 259506706257298981
+      player-witch_17: -3185031987887202452
+      player-witch_18: -1079141538756158892
+      player-witch_19: 9149880689111606473
+      player-witch_2: -3759232419718455966
+      player-witch_20: 2715022821829803381
+      player-witch_21: -7931999792227968289
+      player-witch_22: -8639765233577986312
+      player-witch_23: -1086032623579874097
+      player-witch_24: -4106298541543332127
+      player-witch_25: 894541919336447558
+      player-witch_26: 672178766866900742
+      player-witch_27: -8775496664322109675
+      player-witch_28: 4840076517414773198
+      player-witch_29: -6016190391679129382
+      player-witch_3: 4288727004108981414
+      player-witch_30: 4752334370959826275
+      player-witch_31: -832506060620502131
+      player-witch_32: -7812578634527924629
+      player-witch_33: 4554811879664935717
+      player-witch_34: -1671931915415485198
+      player-witch_35: 2398274400805818731
+      player-witch_36: 6112492898390694766
+      player-witch_37: -8462614139500590602
+      player-witch_38: -2783570394087702211
+      player-witch_39: -7706124265467702610
+      player-witch_4: 835709508839965985
+      player-witch_40: 4480426056326896723
+      player-witch_41: 8075113722085345058
+      player-witch_42: -8115808922225776504
+      player-witch_43: -6054318993236308778
+      player-witch_44: 2522727291729886403
+      player-witch_45: 2031939603834141037
+      player-witch_46: -5851594889289308105
+      player-witch_47: -2726760039553464709
+      player-witch_48: -1885727932496103156
+      player-witch_49: 2834331381481833724
+      player-witch_5: 8800623923791388391
+      player-witch_50: -1785479365785607786
+      player-witch_51: 3593610482465334533
+      player-witch_52: -4575449553978094776
+      player-witch_53: 1304838741147520039
+      player-witch_54: -6582722303062920090
+      player-witch_55: -1343897293257404395
+      player-witch_56: -611025463538193582
+      player-witch_57: -8269249085435182402
+      player-witch_58: -6261927228766355345
+      player-witch_59: 4924121420722426394
+      player-witch_6: 4933581030248012808
+      player-witch_60: -6925196854705147532
+      player-witch_61: 3483959346554087798
+      player-witch_62: 3588003050551648971
+      player-witch_63: -3145528793145441638
+      player-witch_64: -2477421417139919918
+      player-witch_65: 8691146157356144310
+      player-witch_66: -964423418256674562
+      player-witch_67: 2167432315122056664
+      player-witch_68: 2646574338587753216
+      player-witch_69: 8189131473497060872
+      player-witch_7: 7037065741173857503
+      player-witch_70: 5205644334397615893
+      player-witch_71: 3356359054661901624
+      player-witch_72: -8866775861390688474
+      player-witch_73: -1043741918835725705
+      player-witch_74: 4209059745024599267
+      player-witch_75: 7817488771250742305
+      player-witch_76: -1445832369149629722
+      player-witch_77: -6679234544943018053
+      player-witch_78: -1505582955151078352
+      player-witch_79: 4906668037770186254
+      player-witch_8: -3489328580476773269
+      player-witch_80: 7436316537556938304
+      player-witch_81: 6585517632737910216
+      player-witch_82: 4617437504433493394
+      player-witch_83: -3738744110241480990
+      player-witch_84: -8579768466322137468
+      player-witch_9: 1439617234931288186
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
