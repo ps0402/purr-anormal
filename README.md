@@ -26,6 +26,20 @@ In this puzzle platformer, work together to fight ghosts & solve puzzles to set 
 1.	Go to the following link: https://play.unity.com/en/games/a9540407-5ec6-4899-82c7-5e7eb356be18/purr-anormalwebbuildfinal
 2.	Hit "Play" to begin
 
+### Alternate Local Web Build:
+
+Note: will not run without local server hosting through Python or Visual Studio Code or another host. **For this reason, the above Web Link Build is our suggested format for user convenience.**
+
+*Visual Studio Code Example-*
+1. Download the zipped file 
+2. Attempt to unzip and open it 
+3. Open Visual Studio Code 
+4. Install Live Server extension by Ritwick Dey 
+5. Go to File -> Open Folder
+6. Select the desktop web build folder 
+7. Right-click "index.html" 
+8. Select Open with Live Server 
+
 ### Windows Build:
 1.	Download the zipped file
 a.	If security error, go to Windows Security Settings
