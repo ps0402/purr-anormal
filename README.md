@@ -44,4 +44,17 @@ e.	Try the download again
 4.	Navigate to Privacy & Security
 5.	Scroll down to find the request to open Purr-anormal Grave Danger
 6.	Click Open Anyway
+   
 The macOS build is compatible with both Intel and Apple Silicon devices.
+
+## Controls
+
+| Action | Key |
+| --- | --- |
+| Move Left | A |
+| Move Right | D |
+| Jump | Space |
+| Interact | W |
+| Switch Character | Tab |
+| Attack | Enter |
+| Pause | P or Esc |
