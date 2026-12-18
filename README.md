@@ -18,16 +18,17 @@ In this puzzle platformer, work together to fight ghosts & solve puzzles to set 
 ## Play the Game
 | Platform | Access |
 | --- | --- |
+| All | [View Builds & Instructions](https://drive.google.com/drive/folders/13pkUgXvLbOc8A90-poO5d0m0O59c84RU?usp=sharing) |
 | Web | [Play on Unity Play](https://play.unity.com/en/games/a9540407-5ec6-4899-82c7-5e7eb356be18/purr-anormalwebbuildfinal) |
-|     | [Download Web Build](https://play.unity.com/en/games/a9540407-5ec6-4899-82c7-5e7eb356be18/purr-anormalwebbuildfinal) |
+|     | [Download Web Build](https://drive.google.com/file/d/1G7L6eBeQqGPIZECwy-fHJdHm8URXG4yg/view?usp=drive_link) |
 | Windows | [Download Windows Build](https://drive.google.com/file/d/1WQY3E5IVNZbi0CWIMsVBgE9vVM13usd0/view?usp=drive_link) |
 | macOS | [Download macOS Build](https://drive.google.com/file/d/1CIICJNNhMfdbfvP8QOmoDbrN3pf2oVZ5/view?usp=drive_link) |
 
 ### Web Build:
-1.	Go to the following link: 
+1.	Click on "[Play on Unity Play](https://play.unity.com/en/games/a9540407-5ec6-4899-82c7-5e7eb356be18/purr-anormalwebbuildfinal)" in the table above. 
 2.	Hit "Play" to begin
 
-### Alternate Local Web Build:
+#### Alternate Local Web Build:
 
 Note: will not run without local server hosting through Python or Visual Studio Code or another host. **For this reason, the above Web Link Build is our suggested format for user convenience.**
 
