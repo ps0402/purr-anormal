@@ -19,11 +19,12 @@ In this puzzle platformer, work together to fight ghosts & solve puzzles to set 
 | Platform | Access |
 | --- | --- |
 | Web | [Play on Unity Play](https://play.unity.com/en/games/a9540407-5ec6-4899-82c7-5e7eb356be18/purr-anormalwebbuildfinal) |
+|     | [Download Web Build](https://play.unity.com/en/games/a9540407-5ec6-4899-82c7-5e7eb356be18/purr-anormalwebbuildfinal) |
 | Windows | [Download Windows Build](https://drive.google.com/file/d/1WQY3E5IVNZbi0CWIMsVBgE9vVM13usd0/view?usp=drive_link) |
 | macOS | [Download macOS Build](https://drive.google.com/file/d/1CIICJNNhMfdbfvP8QOmoDbrN3pf2oVZ5/view?usp=drive_link) |
 
 ### Web Build:
-1.	Go to the following link: https://play.unity.com/en/games/a9540407-5ec6-4899-82c7-5e7eb356be18/purr-anormalwebbuildfinal
+1.	Go to the following link: 
 2.	Hit "Play" to begin
 
 ### Alternate Local Web Build:
@@ -42,14 +43,14 @@ Note: will not run without local server hosting through Python or Visual Studio 
 
 ### Windows Build:
 1.	Download the zipped file
-a.	If security error, go to Windows Security Settings
-b.	Navigate to Virus & Threat Protection
-c.	Underneath "Quick Scan" button, select "allowed threats" 
-d.	Find the file you attempted to download and bypass any errors
-e.	Try the download again
-2.	Attempt to unzip and open it
-3.	Find application "Purr-anormal Grave Danger"
-4.	Double click and run the above application
+    - If security error, go to Windows Security Settings
+    - Navigate to Virus & Threat Protection
+    - Underneath "Quick Scan" button, select "allowed threats"
+    - Find the file you attempted to download and bypass any errors
+    - Try the download again
+2. Attempt to unzip and open it
+3. Find application "Purr-anormal Grave Danger"
+4. Double click and run the above application
 
 ### macOS Build:
 1.	Download the zipped file
