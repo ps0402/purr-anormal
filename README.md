@@ -8,10 +8,11 @@ University of Washington Bothell | Fall 2026
 ---
 
 ## About the Game
+
 Join cat siblings Bibi and Percy on their quest to take back their beloved hometown!
+
 In this puzzle platformer, work together to fight ghosts & solve puzzles to set things right.
 
----
 
 ## Play the Game
 | Platform | Access |
